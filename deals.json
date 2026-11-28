@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T15:17:54Z",
+  "updated_at": "2026-11-28T15:32:54Z",
   "deals": [
+    {
+      "title": "🔥🔥 442₹ Gear Agent Graphic Printed Large Ergonomic Water Resistant Structured Backpacks .. Loottt fasttt 💥💥💥 Loot : Detergent & Dishwash Concentrate Combo (2*1L) 467 : 490 : *Add 8L Water to Make 10L *Blue For Detergent ",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HMX2JQX3?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T15:32:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514595.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HMX2JQX3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HMX2JQX3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 498₹ acer Clearview Transparent Wireless Mouse with Triple-Mode Connectivity",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07ML45D4L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07ML45D4L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "SNITCH Loop Medium Size Blue Polypropylene Hard Travel Suitcase @2,099₹",
-      "price": 2099,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GXZXYL2G?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T10:01:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GXZXYL2G.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GXZXYL2G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GXZXYL2G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
