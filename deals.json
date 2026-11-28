@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T14:02:47Z",
+  "updated_at": "2026-11-28T14:17:48Z",
   "deals": [
+    {
+      "title": ". Himalaya Baby Diaper (XS 180) 1,075",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H6BNSVRK?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T14:17:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H6BNSVRK.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H6BNSVRK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H6BNSVRK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "98",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09BB6DTW9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09BB6DTW9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "2064",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DGQDHWB7?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T07:54:42Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0DGQDHWB7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DGQDHWB7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DGQDHWB7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
