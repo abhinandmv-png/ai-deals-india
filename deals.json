@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T14:17:48Z",
+  "updated_at": "2026-11-28T14:32:48Z",
   "deals": [
+    {
+      "title": ". PU Leather Office Desk Mat 399",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09FK6PSLS?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T14:32:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09FK6PSLS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09FK6PSLS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09FK6PSLS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Himalaya Baby Diaper (XS 180) 1,075",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GPJN33JQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GPJN33JQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "ASUS Vivobook Go 15 (2026) 8GB RAM | 512GB SSD @54990₹ with bank offers",
-      "price": 54990,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09BB6DTW9?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T07:55:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09BB6DTW9.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09BB6DTW9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09BB6DTW9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
