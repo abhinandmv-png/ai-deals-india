@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T13:08:43Z",
+  "updated_at": "2026-11-28T13:08:54Z",
   "deals": [
+    {
+      "title": "🔥🔥 122₹ Pond's, Detan, Face Wash, 100gm, for all Skin Types",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C6QHP7VK?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T13:08:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514572.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C6QHP7VK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C6QHP7VK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "90 Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HM87GFP5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HM87GFP5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. MRP Error 🔥 179 Pack of 3 Cars 🔥 Hot Wheels 1:64 Scale Die-Cast Toy Cars -Pack of 1 (Assorted Model, Color May Vary, Come Random Car)",
-      "price": null,
-      "original_price": null,
-      "category": "Toys",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HJGMPMCH?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T06:45:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513480.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HJGMPMCH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HJGMPMCH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
