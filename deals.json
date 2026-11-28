@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T16:02:58Z",
+  "updated_at": "2026-11-28T16:47:49Z",
   "deals": [
+    {
+      "title": ". Butterfly 4 Jar Mixer Grinder + Chopper 3,198",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B096JW58MZ?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T16:47:49Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B096JW58MZ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B096JW58MZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B096JW58MZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". FAAASSSTTT 🔥 MRP ERROR 39091 Pentax K-5 16.3 MP Digital SLR with 3-Inch LCD",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09XV79MNV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09XV79MNV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". PUMA Men Flex Addict Sneaker 1246",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BVMFN544?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T11:00:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513514.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BVMFN544.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BVMFN544.01.LZZZZZZZ.jpg"
       ]
     }
   ]
