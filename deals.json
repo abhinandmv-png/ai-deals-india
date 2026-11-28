@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T14:46:17Z",
+  "updated_at": "2026-11-28T14:47:48Z",
   "deals": [
+    {
+      "title": ". French Connection Sunray Gun Round Dial 1284 Apply 12% Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FHWS726S?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T14:47:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FHWS726S.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FHWS726S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FHWS726S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Michael Kors Lennox Rose Gold Watch @8554* ₹950 Off With SBI/Axis/ICICI CC",
       "price": 8554,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BB83849L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BB83849L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Intex Beast 5X Newly Launched Bluetooth Speaker | 360° Iconic Surround Sound | Rhythmic RGB LED Light | TWS Feature | Type-C Fast Charging | Upto 5 Hrs Playback | BT 5.4 for Party & Travel (Blue) @ 799₹",
-      "price": 799,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FYPLB9TC?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T08:10:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513491.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FYPLB9TC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FYPLB9TC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
