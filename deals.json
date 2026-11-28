@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T18:29:25Z",
+  "updated_at": "2026-11-28T18:29:42Z",
   "deals": [
+    {
+      "title": ". CLINIC PLUS Strength & Shine Shampoo, 650ml 388₹",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FXST3BBD?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T18:29:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514627.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FXST3BBD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FXST3BBD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Saffola Muesli 266 Apply 50% Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07GBZ4Q68.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07GBZ4Q68.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Polycab Freshobreeze Prime| 150mm Energy Efficient Exhaust fan 1,059",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HKCWSZZX?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T12:59:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HKCWSZZX.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HKCWSZZX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HKCWSZZX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
