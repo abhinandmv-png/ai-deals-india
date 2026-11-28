@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T15:32:54Z",
+  "updated_at": "2026-11-28T15:47:49Z",
   "deals": [
+    {
+      "title": ". adidas Men's Base Aim M Running Shoe 1,999₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FC2MC76Z?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T15:47:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FC2MC76Z.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FC2MC76Z.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FC2MC76Z.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 442₹ Gear Agent Graphic Printed Large Ergonomic Water Resistant Structured Backpacks .. Loottt fasttt 💥💥💥 Loot : Detergent & Dishwash Concentrate Combo (2*1L) 467 : 490 : *Add 8L Water to Make 10L *Blue For Detergent ",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FP2WKHR9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FP2WKHR9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AJIO : Upto 75% Off On The Indian Garage Clothing. Tshirts : Shirts : Jeans : Sweatshirts & Hoodies : Trousers : Trackpants : Jackets : Sweaters : Blazers & Coats : Kurta : Shorts : Havells Plastic Flare 1250 Watts Steam",
-      "price": 1099,
-      "original_price": 4396,
-      "category": "Fashion",
-      "badge": "75% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07ML45D4L?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T10:02:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07ML45D4L.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07ML45D4L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07ML45D4L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
