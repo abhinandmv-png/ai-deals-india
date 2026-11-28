@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T12:23:43Z",
+  "updated_at": "2026-11-28T12:23:53Z",
   "deals": [
+    {
+      "title": ". Giordano Analog Watch for Men - Dual-Tone Stainless Steel Strap 2,812",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FFBCK5MB?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T12:23:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FFBCK5MB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FFBCK5MB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FFBCK5MB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". IFB 187L 5 Star Advanced Inverter Refrigerator 14815 Apply 1000 Coupon Apply 1250 Off Code at Checkout : BFCMIFB1250 1625 Off With HDFC / ICICI CC",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F4R4BG5G.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F4R4BG5G.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "adidas Men Streetahead M Casual Shoe at ₹1,799",
-      "price": 1799,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09N3MWPT9?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T06:15:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09N3MWPT9.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09N3MWPT9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09N3MWPT9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
