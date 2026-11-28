@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T13:47:49Z",
+  "updated_at": "2026-11-28T13:47:56Z",
   "deals": [
+    {
+      "title": ". Puma Men's Stride Lite Running Shoe 2340",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FBRXS68G?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T13:47:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FBRXS68G.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FBRXS68G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FBRXS68G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Clovia Women’s Tights 499",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C1GFM99Y.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C1GFM99Y.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AJIO : Upto 80% Off On Buda Jeans Co Clothing. T-Shirt : Trousers : Shirt : Jeans : Sweatshirts & Sweaters : Jackets : Trackpants & Shorts : .. Loottt fasttt💥💥💥 Loot : Washing Machine Descaler Powder (100g) – Only ₹99🤯 ✨",
-      "price": 99,
-      "original_price": 495,
-      "category": "Fashion",
-      "badge": "80% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FTGBF6RS?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T07:11:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513484.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FTGBF6RS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FTGBF6RS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
