@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-28T16:02:50Z",
+  "updated_at": "2026-11-28T16:02:58Z",
   "deals": [
+    {
+      "title": ". FAAASSSTTT 🔥 MRP ERROR 39091 Pentax K-5 16.3 MP Digital SLR with 3-Inch LCD",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0043M6F14?tag=premiumde066c-21",
+      "posted_at": "2026-11-28T16:02:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0043M6F14.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0043M6F14.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0043M6F14.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "399",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BVMFN544.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BVMFN544.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". TP-Link Deco M4 Whole Home Mesh Wi-Fi 10349",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07L45LZP5?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T11:00:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07L45LZP5.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07L45LZP5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07L45LZP5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
