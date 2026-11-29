@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T05:29:07Z",
+  "updated_at": "2026-11-29T05:56:59Z",
   "deals": [
+    {
+      "title": "Sugar Free Gold, 100 Sachets Pack Of 2 @132",
+      "price": 132,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08BD7BZBG?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T05:56:59Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B08BD7BZBG.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08BD7BZBG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08BD7BZBG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Larah by BOROSIL Dinner Set, (19-Pieces) @1063.",
       "price": 1063,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DWVSDK87.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DWVSDK87.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 259₹ Portronics Toad 23 Wireless Optical Mouse with 2.4GHz, USB Nano Dongle",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B296NTFV?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T18:22:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513580.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B296NTFV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B296NTFV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
