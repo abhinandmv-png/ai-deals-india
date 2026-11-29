@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T09:02:29Z",
+  "updated_at": "2026-11-29T09:26:57Z",
   "deals": [
+    {
+      "title": "Secret Temptation Te Amo Aqua Perfume Body Spray for Women 120 ml @100",
+      "price": 100,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B071ZQ2MZ1?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T09:26:57Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B071ZQ2MZ1.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B071ZQ2MZ1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B071ZQ2MZ1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@3704 GODOX MoveLink II M1 Compact Wireless Microphone System for Cameras & Smartphones, Black",
       "price": 3704,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FJ1G9GFZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FJ1G9GFZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "62% Off : Biotique Ubtan & Collagen Light Gel Body Lotion 300ml @129",
-      "price": 129,
-      "original_price": 339,
-      "category": "Shopping",
-      "badge": "62% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C3ZYR6HH?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T03:22:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0C3ZYR6HH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C3ZYR6HH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C3ZYR6HH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
