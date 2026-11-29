@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T06:14:07Z",
+  "updated_at": "2026-11-29T06:29:09Z",
   "deals": [
+    {
+      "title": "Bajaj 20Ltr Oven Toaster Griller 20L OTG 1400 Watts Kitchen @ 4,800",
+      "price": 4800,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CGX69BFY?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T06:29:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514680.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CGX69BFY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CGX69BFY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥 Loot For Needy | Schneider 240L, 5 in 1 Convertible, Twin Inverter Refrigerator @ 23,865 Apply ₹2000 Coupon + ₹1625 Off With ICICI CC",
       "price": 23865,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B098KG4RP4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B098KG4RP4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Biotique Beauty Products 🔥",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/r2zR1pSnbo?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T18:37:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/R2ZR1PSNBO.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/r2zR1pSnbo.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/r2zR1pSnbo.01.LZZZZZZZ.jpg"
       ]
     }
   ]
