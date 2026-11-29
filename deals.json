@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T04:44:03Z",
+  "updated_at": "2026-11-29T04:59:07Z",
   "deals": [
+    {
+      "title": "134",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H7B1BDXV?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T04:59:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H7B1BDXV.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H7B1BDXV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H7B1BDXV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab : A2 Desi Buffalo Ghee, 1 Kg @978. Regular Price ₹2000+",
       "price": 978,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FCG47MLC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FCG47MLC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Bata Men Casual Lace-Up Derby Shoes - 6 (UK) Sneakers 468₹",
-      "price": 468,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GMK7RVPQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T17:37:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GMK7RVPQ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GMK7RVPQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GMK7RVPQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
