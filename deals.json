@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T07:57:36Z",
+  "updated_at": "2026-11-29T08:01:30Z",
   "deals": [
+    {
+      "title": "Godrej No.1 Lime and Aloe Vera Soaps Pack of 9 (150g Each) @ Rs.314",
+      "price": 314,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07QHK8GMH?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T08:01:30Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B07QHK8GMH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07QHK8GMH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07QHK8GMH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "62% Off : Biotique Conditioning Hair Colour 50g + 110ml @143.",
       "price": 143,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09HQVH5GB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09HQVH5GB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "4099",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FBLWPTN3?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T19:37:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513600.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FBLWPTN3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FBLWPTN3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
