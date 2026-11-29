@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T14:22:05Z",
+  "updated_at": "2026-11-29T14:22:10Z",
   "deals": [
+    {
+      "title": ". PHILIPS Essential Air Fryer 5,190",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09K7RLCPL?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T14:22:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09K7RLCPL.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09K7RLCPL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09K7RLCPL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "99",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DMT2B9JV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DMT2B9JV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Premium Steel Chopping Board @227.",
-      "price": 227,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GFFKYNCY?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T09:38:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GFFKYNCY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GFFKYNCY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GFFKYNCY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
