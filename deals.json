@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T06:29:09Z",
+  "updated_at": "2026-11-29T07:14:06Z",
   "deals": [
+    {
+      "title": "Amazon Basics Memory Foam Travel Neck Pillow Combo at ₹301",
+      "price": 301,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H7X6PW4B?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T07:14:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H7X6PW4B.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H7X6PW4B.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H7X6PW4B.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bajaj 20Ltr Oven Toaster Griller 20L OTG 1400 Watts Kitchen @ 4,800",
       "price": 4800,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DTK5515R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DTK5515R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "73",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B098KG4RP4?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T18:37:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B098KG4RP4.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B098KG4RP4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B098KG4RP4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
