@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T17:21:37Z",
+  "updated_at": "2026-11-29T17:36:40Z",
   "deals": [
+    {
+      "title": ". Ant Esports HDMI Cable 🔥 89₹",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CDPJ565Q?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T17:36:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514769.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CDPJ565Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CDPJ565Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "899",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07P2J21V5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07P2J21V5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1699",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C7CPWR3F?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T12:07:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513701.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C7CPWR3F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C7CPWR3F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
