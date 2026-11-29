@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T04:59:07Z",
+  "updated_at": "2026-11-29T05:14:07Z",
   "deals": [
+    {
+      "title": "Skechers Go Run Consistent Shoes for ₹2,082",
+      "price": 2082,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FMS2GT7N?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T05:14:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514673.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FMS2GT7N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FMS2GT7N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "134",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H9R8KK78.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H9R8KK78.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". TIMEX Champagne Round Dial Analog Women's Watch - TWEL22401 3077",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FCG47MLC?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T17:52:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513575.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FCG47MLC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FCG47MLC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
