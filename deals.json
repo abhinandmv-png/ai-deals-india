@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T03:59:05Z",
+  "updated_at": "2026-11-29T04:14:04Z",
   "deals": [
+    {
+      "title": "SignoraWare Shake N Shaker BPA Free Plastic Bottle | Freezer — ₹82.",
+      "price": 82,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00NFE2LIW?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T04:14:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B00NFE2LIW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00NFE2LIW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00NFE2LIW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "75% Off : Everyuth Naturals Body Lotion 500ml @156",
       "price": 156,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FY5QH8T5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FY5QH8T5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Oakcraft Premium Ergonomic Office Chair 5,546",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H99HYBKV?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T16:52:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H99HYBKV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H99HYBKV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H99HYBKV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
