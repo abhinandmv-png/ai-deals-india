@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T05:56:59Z",
+  "updated_at": "2026-11-29T05:59:04Z",
   "deals": [
+    {
+      "title": "Foldable 5-Step Ladder at 882",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D1MMF994?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T05:59:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D1MMF994.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D1MMF994.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D1MMF994.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Sugar Free Gold, 100 Sachets Pack Of 2 @132",
       "price": 132,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01303OKV8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01303OKV8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Casio Ladies LTP-VT03D-1BDF Analog Black Dial Women (A2421) 1847",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DWVSDK87?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T18:37:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513582.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DWVSDK87.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DWVSDK87.01.LZZZZZZZ.jpg"
       ]
     }
   ]
