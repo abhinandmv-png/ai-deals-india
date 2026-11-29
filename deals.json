@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T16:51:34Z",
+  "updated_at": "2026-11-29T16:51:42Z",
   "deals": [
+    {
+      "title": "20",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CKVW61BH?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T16:51:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CKVW61BH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CKVW61BH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CKVW61BH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 76% Off On Guess Clothing. Handbags: 99",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F3XV6NZJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F3XV6NZJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 1,106₹ French Connection Analog Watch for Women",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DP56Z5MY?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T11:37:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513695.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DP56Z5MY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DP56Z5MY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
