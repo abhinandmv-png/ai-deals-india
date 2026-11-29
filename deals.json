@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T08:01:30Z",
+  "updated_at": "2026-11-29T08:11:56Z",
   "deals": [
+    {
+      "title": "Adidas Womens Running Shoe @1,328.",
+      "price": 1328,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08HMT5WL1?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T08:11:56Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B08HMT5WL1.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08HMT5WL1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08HMT5WL1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Godrej No.1 Lime and Aloe Vera Soaps Pack of 9 (150g Each) @ Rs.314",
       "price": 314,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B099Q27383.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B099Q27383.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Saree With Blouse Piece at Rs.599.",
-      "price": 599,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09HQVH5GB?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T00:37:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513602.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09HQVH5GB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09HQVH5GB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
