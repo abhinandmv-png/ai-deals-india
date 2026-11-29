@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T09:57:25Z",
+  "updated_at": "2026-11-29T09:57:33Z",
   "deals": [
+    {
+      "title": "99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DG5Y5KZ1?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T09:57:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514705.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DG5Y5KZ1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DG5Y5KZ1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Treo By Milton Whiskey Glass Set Of 6 @321",
       "price": 321,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D1JT43BV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D1JT43BV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "UNIfringe Nightsuit for Women |Soft & Comfortable(Red_XXL) — ₹302.",
-      "price": 302,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F9FRTQW8?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T04:22:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513617.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F9FRTQW8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F9FRTQW8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
