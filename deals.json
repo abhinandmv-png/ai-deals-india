@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T18:51:46Z",
+  "updated_at": "2026-11-29T19:06:42Z",
   "deals": [
+    {
+      "title": "FAAASSTT 💥 1,315₹ Woodland Men's Leather Sneaker",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C948JY1P?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T19:06:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514790.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C948JY1P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C948JY1P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Longway LWIR01 1500W Immersion Water Heater Rod 449",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07Z6WF979.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07Z6WF979.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Havells 1200W Foldable Hair Dryer 649₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01N33BLDT?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T13:22:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513709.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01N33BLDT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01N33BLDT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
