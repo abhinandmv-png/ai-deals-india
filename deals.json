@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T14:21:37Z",
+  "updated_at": "2026-11-29T14:22:05Z",
   "deals": [
+    {
+      "title": "99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HT39WNNJ?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T14:22:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514740.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HT39WNNJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HT39WNNJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥 1,457₹ RR SIGNATURE NEOAIR DECO Ceiling Fan 1200 MM [SPARKLE WHITE]",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GFFKYNCY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GFFKYNCY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loottt fasttt💥💥💥 Loot : EDYELL V2 Motorcycle Helmet Bluetooth Headset – Only ₹799🤯 🎟️Apply Code : A6DGY8DL at Checkout (Flat ₹181 Off) ✨Bluetooth Headset for Motorcycle Helmets ✨Hands-Free Calling & Audio Connectivity ✨E",
-      "price": 799,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H944QPCQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T08:52:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513666.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H944QPCQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H944QPCQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
