@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T05:59:04Z",
+  "updated_at": "2026-11-29T06:14:07Z",
   "deals": [
+    {
+      "title": "🔥 Loot For Needy | Schneider 240L, 5 in 1 Convertible, Twin Inverter Refrigerator @ 23,865 Apply ₹2000 Coupon + ₹1625 Off With ICICI CC",
+      "price": 23865,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HK7Y7BYQ?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T06:14:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514679.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HK7Y7BYQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HK7Y7BYQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Foldable 5-Step Ladder at 882",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/r2zR1pSnbo.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/r2zR1pSnbo.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Philips Ace Saver Base E27 9-Watt LED Bulb (Pack of 4, White) 240₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01303OKV8?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T18:37:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513583.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01303OKV8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01303OKV8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
