@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T05:14:07Z",
+  "updated_at": "2026-11-29T05:29:07Z",
   "deals": [
+    {
+      "title": "Larah by BOROSIL Dinner Set, (19-Pieces) @1063.",
+      "price": 1063,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07G43LZHH?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T05:29:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514675.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07G43LZHH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07G43LZHH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Skechers Go Run Consistent Shoes for ₹2,082",
       "price": 2082,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B296NTFV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B296NTFV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 379₹ boAt 240W Cable; Type-C to C; 5A Fast Charging",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H9R8KK78?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T18:22:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513579.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H9R8KK78.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H9R8KK78.01.LZZZZZZZ.jpg"
       ]
     }
   ]
