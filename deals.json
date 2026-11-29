@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T07:44:18Z",
+  "updated_at": "2026-11-29T07:57:36Z",
   "deals": [
+    {
+      "title": "62% Off : Biotique Conditioning Hair Colour 50g + 110ml @143.",
+      "price": 143,
+      "original_price": 376,
+      "category": "Shopping",
+      "badge": "62% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07X6MKT5N?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T07:57:35Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B07X6MKT5N.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07X6MKT5N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07X6MKT5N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Nirlon Kitchenware Pots and Pan 3 Layer Set Of 3 Pieces @810",
       "price": 810,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FBLWPTN3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FBLWPTN3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "299",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/Epb37YzvZH?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T18:52:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/EPB37YZVZH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/Epb37YzvZH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/Epb37YzvZH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
