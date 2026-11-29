@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T14:06:34Z",
+  "updated_at": "2026-11-29T14:21:37Z",
   "deals": [
+    {
+      "title": "Grab 💥 1,457₹ RR SIGNATURE NEOAIR DECO Ceiling Fan 1200 MM [SPARKLE WHITE]",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FC2NZ8PC?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T14:21:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514739.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FC2NZ8PC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FC2NZ8PC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Red Tape Solid Polo T-Shirt Men Classic Look 731",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H944QPCQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H944QPCQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lifelong Foldable Clothes Drying Stand at ₹999",
-      "price": 999,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F3P8ZNSP?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T07:38:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513656.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F3P8ZNSP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F3P8ZNSP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
