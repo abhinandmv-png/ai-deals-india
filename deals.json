@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T17:51:41Z",
+  "updated_at": "2026-11-29T18:36:38Z",
   "deals": [
+    {
+      "title": "649",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GNRN5619?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T18:36:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514777.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GNRN5619.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GNRN5619.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Bosch 207 L, 3 star Single Door Refrigerator 14,990₹ Flat 3,000₹ Off With ICICI / Axis CC",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HS3GTDNY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HS3GTDNY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Levi's Men's Straight Fit Mid Rise Jeans 930₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GC6P4WBH?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T13:07:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513707.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GC6P4WBH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GC6P4WBH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
