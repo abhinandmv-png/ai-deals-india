@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T02:26:51Z",
+  "updated_at": "2026-11-29T02:44:05Z",
   "deals": [
+    {
+      "title": "Eyewearlabs OKNO Sunglasses at Rs.745.",
+      "price": 745,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09B3DPCNQ?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T02:44:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514655.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09B3DPCNQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09B3DPCNQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Larah by Borosil Diana Opalware Dinner Set, 33-Pieces @1662",
       "price": 1662,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHP8HTW7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHP8HTW7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Logitech B170 USB Mouse,12-Months Battery Life 595₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01J0XWYKQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T14:54:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513554.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01J0XWYKQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01J0XWYKQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
