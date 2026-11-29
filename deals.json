@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T07:14:06Z",
+  "updated_at": "2026-11-29T07:14:13Z",
   "deals": [
+    {
+      "title": "GRAB : Fytika Sea Buckthorn Juice, 300 ml @299. Apply ₹250 Off Coupon :",
+      "price": 299,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FBKCFSKY?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T07:14:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FBKCFSKY.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FBKCFSKY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FBKCFSKY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Amazon Basics Memory Foam Travel Neck Pillow Combo at ₹301",
       "price": 301,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G81LSM3W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G81LSM3W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "8990",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DTK5515R?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T18:38:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DTK5515R.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DTK5515R.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DTK5515R.01.LZZZZZZZ.jpg"
       ]
     }
   ]
