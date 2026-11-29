@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T08:59:14Z",
+  "updated_at": "2026-11-29T09:02:29Z",
   "deals": [
+    {
+      "title": "@3704 GODOX MoveLink II M1 Compact Wireless Microphone System for Cameras & Smartphones, Black",
+      "price": 3704,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BY4VBJD2?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T09:02:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514698.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BY4VBJD2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BY4VBJD2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GAMDIAS Aura Gc12 ARGB - Panoramic Argb Mid-tower at ₹5899",
       "price": 5899,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C3ZYR6HH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C3ZYR6HH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "55% Off : Himalaya Total Care Baby Pants Diaper, Size XXL, Pack of 2 @1069",
-      "price": 1069,
-      "original_price": 2376,
-      "category": "Fashion",
-      "badge": "55% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H6BHJHCB?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T01:59:52Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0H6BHJHCB.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H6BHJHCB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H6BHJHCB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
