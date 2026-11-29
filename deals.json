@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T10:57:20Z",
+  "updated_at": "2026-11-29T11:12:22Z",
   "deals": [
+    {
+      "title": "182",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GX64XSBK?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T11:12:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514716.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GX64XSBK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GX64XSBK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Portronics Toad One Bluetooth Mouse 2.4GHz 499",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00JJH0NW0.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00JJH0NW0.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Prestige 500W Mixer Grinder with 3 Stainless Steel Jar@1799",
-      "price": 1799,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FQ5BF4VY?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T05:14:55Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0FQ5BF4VY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FQ5BF4VY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FQ5BF4VY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
