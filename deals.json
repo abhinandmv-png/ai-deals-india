@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T19:36:37Z",
+  "updated_at": "2026-11-29T19:36:50Z",
   "deals": [
+    {
+      "title": "6550 Coupon + Bank Offer Sony ULT Field 1 Wireless 30W Bluetooth Speaker, 12hrs Playtime",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CXL4FQBK?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T19:36:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514794.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CXL4FQBK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CXL4FQBK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Nike SB Delta Force Vulc White Sneaker 2,247₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H8PBSZMY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H8PBSZMY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Havells Velo 36 L Personal Air Cooler for Room 7781",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DQKRND4B?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T13:37:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DQKRND4B.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DQKRND4B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DQKRND4B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
