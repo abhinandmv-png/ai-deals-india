@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T02:44:05Z",
+  "updated_at": "2026-11-29T03:14:08Z",
   "deals": [
+    {
+      "title": "Lavie Sport 47cm Osprey 28 litres Laptop Backpack for Men & — ₹602.",
+      "price": 602,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CWR2BX1V?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T03:14:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514659.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CWR2BX1V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CWR2BX1V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Eyewearlabs OKNO Sunglasses at Rs.745.",
       "price": 745,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D7VF87F4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D7VF87F4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". HRX Kyoto 3-Piece Luggage Set Light Blue Polypropylene Hard Shell Suitcase Set 4,799",
-      "price": null,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HHP8HTW7?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T15:22:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513556.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HHP8HTW7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HHP8HTW7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
