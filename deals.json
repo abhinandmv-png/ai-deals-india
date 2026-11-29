@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T15:36:43Z",
+  "updated_at": "2026-11-29T15:51:41Z",
   "deals": [
+    {
+      "title": ". JBL Wave Buds 2 EarBuds 🔥 2799",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DHLBLFXQ?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T15:51:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514756.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DHLBLFXQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DHLBLFXQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Haier 325L Triple Inverter Double Door Bottom Mount Refrigerator 33,990 4,000 Off With HDFC CC",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FG7JPPVY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FG7JPPVY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Zebronics 25W Wireless Car Charger 999₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HQJLP2CN?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T10:52:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513688.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HQJLP2CN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HQJLP2CN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
