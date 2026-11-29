@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T07:44:08Z",
+  "updated_at": "2026-11-29T07:44:18Z",
   "deals": [
+    {
+      "title": "Nirlon Kitchenware Pots and Pan 3 Layer Set Of 3 Pieces @810",
+      "price": 810,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08HQWZ14W?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T07:44:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514685.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08HQWZ14W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08HQWZ14W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "RR Signature 1200mm Designer High Speed Ceiling Fan @ 1,423",
       "price": 1423,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/Epb37YzvZH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/Epb37YzvZH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "89",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CDPJ565Q?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T18:52:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CDPJ565Q.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CDPJ565Q.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CDPJ565Q.01.LZZZZZZZ.jpg"
       ]
     }
   ]
