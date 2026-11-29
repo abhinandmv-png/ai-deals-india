@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T11:27:02Z",
+  "updated_at": "2026-11-29T11:57:20Z",
   "deals": [
+    {
+      "title": ". PUMA Unisex Adult Daze V2 Sneaker 1200",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B572NHSN?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T11:57:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0B572NHSN.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B572NHSN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B572NHSN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Philips Mixer Grinder, 750W @2,799.",
       "price": 2799,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DPQCXF95.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DPQCXF95.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Dabur Handwash, 1.5 Ltr @119.",
-      "price": 119,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D314FYDY?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T05:29:56Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0D314FYDY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D314FYDY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D314FYDY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
