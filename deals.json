@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T03:17:47Z",
+  "updated_at": "2026-11-29T03:59:05Z",
   "deals": [
+    {
+      "title": "75% Off : Everyuth Naturals Body Lotion 500ml @156",
+      "price": 156,
+      "original_price": 624,
+      "category": "Shopping",
+      "badge": "75% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09DD4WD7W?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T03:59:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09DD4WD7W.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09DD4WD7W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09DD4WD7W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Cello Modulock Storage Container For Kitchen Set of 6 Pcs @398",
       "price": 398,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H99HYBKV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H99HYBKV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Bajaj Military Series Glamore 1000W Mixer Grinder 4 Jars 3 Stainless 5747",
-      "price": 3,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CZTM39NC?tag=premiumde066c-21",
-      "posted_at": "2026-11-22T15:52:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513559.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CZTM39NC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CZTM39NC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
