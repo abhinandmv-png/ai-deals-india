@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T18:36:38Z",
+  "updated_at": "2026-11-29T18:51:46Z",
   "deals": [
+    {
+      "title": ". Longway LWIR01 1500W Immersion Water Heater Rod 449",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FQHCZ25W?tag=premiumde066c-21",
+      "posted_at": "2026-11-29T18:51:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FQHCZ25W.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FQHCZ25W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FQHCZ25W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "649",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01N33BLDT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01N33BLDT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". ACTIVA Gracia 600MM BLDC Ceiling Fan with LED Light 2,199",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HS3GTDNY?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T13:08:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HS3GTDNY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HS3GTDNY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HS3GTDNY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
