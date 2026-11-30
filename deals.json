@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T04:51:57Z",
+  "updated_at": "2026-11-30T04:57:14Z",
   "deals": [
+    {
+      "title": "441",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GFLSRY1N?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T04:57:13Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0GFLSRY1N.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GFLSRY1N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GFLSRY1N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Vega Bolt Bunny Premium Smart Bluetooth Full-Face Helmet at 2402",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FN7TXF9D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FN7TXF9D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "959",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H6BKQ1Q2?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T15:30:04Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0H6BKQ1Q2.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H6BKQ1Q2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H6BKQ1Q2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
