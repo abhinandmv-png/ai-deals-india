@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T14:21:36Z",
+  "updated_at": "2026-11-30T14:36:34Z",
   "deals": [
+    {
+      "title": "24",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GZK49LQQ?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T14:36:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GZK49LQQ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GZK49LQQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GZK49LQQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Havells 1000W Hair Dryer 🔥 699₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F1NHQGZB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F1NHQGZB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Zebronics Wired USB Mouse 🔥 95₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B079Y6JZC8?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T06:33:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513834.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B079Y6JZC8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B079Y6JZC8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
