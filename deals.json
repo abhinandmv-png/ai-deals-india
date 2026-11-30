@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T11:51:30Z",
+  "updated_at": "2026-11-30T12:06:30Z",
   "deals": [
+    {
+      "title": "🔥🔥 1,049₹ boAt Bar 480/490, Free Music on , 7H Battery, Dual Full Range Drivers 10 W Bluetooth Speaker Grab 🔥 279 Reg: 499",
+      "price": 10,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DF5KLWPR?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T12:06:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514891.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DF5KLWPR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DF5KLWPR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 879₹ Portronics Luxcell Stride 10K 10000 mAh 22.5W Fast Charging Power Bank",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BRKBZ984.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BRKBZ984.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". BLACK+DECKER FSM1605 1300-Watt Steam Mop 6315",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B076KYPQMH?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T04:52:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513815.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B076KYPQMH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B076KYPQMH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
