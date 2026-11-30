@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T07:22:17Z",
+  "updated_at": "2026-11-30T07:36:50Z",
   "deals": [
+    {
+      "title": "@349",
+      "price": 349,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FFNBN68H?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T07:36:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514851.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FFNBN68H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FFNBN68H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Sonata Poze Watch at Rs.1454",
       "price": 1454,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C1CBCH2G.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C1CBCH2G.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". REXONA Underarm Roll-On 50 ml, Pack of 2 136₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CMQKR8CJ?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T18:38:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513769.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CMQKR8CJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CMQKR8CJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
