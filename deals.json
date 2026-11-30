@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T08:51:51Z",
+  "updated_at": "2026-11-30T09:06:51Z",
   "deals": [
+    {
+      "title": "Bajaj Prohot 5 Litre Instant Water Heater @4099",
+      "price": 4099,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H4RYXR64?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T09:06:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514863.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H4RYXR64.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H4RYXR64.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@660",
       "price": 660,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FH9TZHHG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FH9TZHHG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Sonata Tiffany Blue Watch 🔥 1295",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DDTYJZ4S?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T18:53:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513777.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DDTYJZ4S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DDTYJZ4S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
