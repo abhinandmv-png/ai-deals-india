@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T03:06:46Z",
+  "updated_at": "2026-11-30T03:06:55Z",
   "deals": [
+    {
+      "title": "Lenovo Legion M220 Wireless RGB Gaming Mouse Tri-Mode connectivity at 1806/",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FZDMGLXV?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T03:06:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514809.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FZDMGLXV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FZDMGLXV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Reebok Flow Advance Mens Running Shoes Grey Sneakers — ₹864.",
       "price": 864,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G2SK9G8K.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G2SK9G8K.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Decathlon Tracksuit Jackets 🔥 999₹ . Spykar Women's Sweatshirt 🔥 732₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DFW6L1B1?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T14:07:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513720.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DFW6L1B1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DFW6L1B1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
