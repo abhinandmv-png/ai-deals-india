@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T17:36:41Z",
+  "updated_at": "2026-11-30T18:06:35Z",
   "deals": [
+    {
+      "title": "Women’s Slippers 559₹",
+      "price": 559,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BRL22YLB?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T18:06:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0BRL22YLB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BRL22YLB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BRL22YLB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Louis Philippe Men's Slim Fit Single-Tuck T-Shirt 533₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DSW7W946.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DSW7W946.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 487₹ Portronics Luxcell B12 10,000mAh 12W Power Bank, Ultra Slim Power Bank",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CTX5GR2C?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T08:00:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CTX5GR2C.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CTX5GR2C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CTX5GR2C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
