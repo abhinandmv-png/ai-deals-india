@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T15:06:31Z",
+  "updated_at": "2026-11-30T15:25:49Z",
   "deals": [
+    {
+      "title": "🔥🔥 851₹ Sony ZX Series MDR-ZX310AP Wired Headband Stereo On Ear Headset -Blue",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00K0AMYFO?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T15:25:49Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514929.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00K0AMYFO.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00K0AMYFO.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Bajaj 1400 W Induction Cooktop 1,999₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09SF27T3M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09SF27T3M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". CADLEC 2000W Induction Cooktop 1,499₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FTSFX9LH?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T07:03:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513840.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FTSFX9LH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FTSFX9LH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
