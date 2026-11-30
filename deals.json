@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T07:21:49Z",
+  "updated_at": "2026-11-30T07:22:02Z",
   "deals": [
+    {
+      "title": "Deal Price ₹1430",
+      "price": 1430,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DDQBCM3Z?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T07:21:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514849.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DDQBCM3Z.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DDQBCM3Z.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab @1698 JETech Case for iPad Pro 12.9\" 6/5/4/3,",
       "price": 1698,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FZKK8L9V.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FZKK8L9V.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". French Connection Apex Silver Round Dial 2,775",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DTK28C3V?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T18:22:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DTK28C3V.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DTK28C3V.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DTK28C3V.01.LZZZZZZZ.jpg"
       ]
     }
   ]
