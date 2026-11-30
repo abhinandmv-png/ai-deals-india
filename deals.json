@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T17:06:34Z",
+  "updated_at": "2026-11-30T17:08:31Z",
   "deals": [
+    {
+      "title": "Ant Esports Wireless Gaming Controller at ‎999.",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08D5XK13T?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T17:08:30Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B08D5XK13T.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08D5XK13T.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08D5XK13T.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Fiama Shower Gel Body Wash Blackcurrant & Bearberry 212",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CVXTSHQQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CVXTSHQQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "315",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D22XG31W?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T07:44:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0D22XG31W.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D22XG31W.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D22XG31W.01.LZZZZZZZ.jpg"
       ]
     }
   ]
