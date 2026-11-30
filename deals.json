@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T18:52:20Z",
+  "updated_at": "2026-11-30T18:52:29Z",
   "deals": [
+    {
+      "title": ". Casio Vintage Watch 🔥 2290",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C8FY7C29?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T18:52:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C8FY7C29.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C8FY7C29.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C8FY7C29.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Timex Moonphase Watch 2,529",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B085643LS8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B085643LS8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "79",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DSHZLRQB?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T10:00:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513872.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DSHZLRQB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DSHZLRQB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
