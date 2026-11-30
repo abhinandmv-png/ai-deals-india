@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-29T19:36:50Z",
+  "updated_at": "2026-11-30T01:06:41Z",
   "deals": [
+    {
+      "title": "Insulated Travel Mug at Rs.299.",
+      "price": 299,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HM3ZVM3X?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T01:06:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HM3ZVM3X.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HM3ZVM3X.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HM3ZVM3X.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "6550 Coupon + Bank Offer Sony ULT Field 1 Wireless 30W Bluetooth Speaker, 12hrs Playtime",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0001FP0D6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0001FP0D6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Khaitan Volt 5.5 Litre Water Heater @3499.",
-      "price": 3499,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H8PBSZMY?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T13:45:03Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0H8PBSZMY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H8PBSZMY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H8PBSZMY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
