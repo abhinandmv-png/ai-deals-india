@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T18:38:13Z",
+  "updated_at": "2026-11-30T18:51:36Z",
   "deals": [
+    {
+      "title": "All variant Loot",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08QG18GGV?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T18:51:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B08QG18GGV.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08QG18GGV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08QG18GGV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Aristocrat Casual Backpack 249",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GZLDX3W9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GZLDX3W9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 279₹ Portronics Adapto 45 GaN 22.5W Fast Charger, USB & Type-C Dual Port Wall Adapter",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BBRJVLWD?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T09:59:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513869.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BBRJVLWD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BBRJVLWD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
