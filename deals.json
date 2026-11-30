@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T11:07:01Z",
+  "updated_at": "2026-11-30T11:22:01Z",
   "deals": [
+    {
+      "title": "479",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BDS2S7PY?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T11:22:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514884.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BDS2S7PY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BDS2S7PY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". USHA Aquerra 15L Storage Water Heater | 2000W 9,799",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHS9L59Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHS9L59Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pack of 10 @1239",
-      "price": 1239,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D4B4H27G?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T03:07:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513797.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D4B4H27G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D4B4H27G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
