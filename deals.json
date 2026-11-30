@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T17:36:34Z",
+  "updated_at": "2026-11-30T17:36:41Z",
   "deals": [
+    {
+      "title": ". Louis Philippe Men's Slim Fit Single-Tuck T-Shirt 533₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D4VQ5NDD?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T17:36:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D4VQ5NDD.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D4VQ5NDD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D4VQ5NDD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "299",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CTX5GR2C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CTX5GR2C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 🔥 999₹ Gio Collection Inara Analog Metal Women's Watch",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0755DYDQH?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T07:59:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513851.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0755DYDQH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0755DYDQH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
