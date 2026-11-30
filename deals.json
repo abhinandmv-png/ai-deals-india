@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-11-30T06:36:51Z",
+  "updated_at": "2026-11-30T06:51:48Z",
   "deals": [
+    {
+      "title": "Pigeon Aluminium Pressure Cooker Combo, 3L+5L, Outer Lid, | 3L — ₹1,466.",
+      "price": 1466,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H9R2R5JR?tag=premiumde066c-21",
+      "posted_at": "2026-11-30T06:51:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514842.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H9R2R5JR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H9R2R5JR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bajaj Frore 1200 MM (48”) Stars Rated Ceiling Fans for Home @ 1549",
       "price": 1549,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B5XQMLJM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B5XQMLJM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Havells Ventura 2000 Watt Steam Iron 1359 390 Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FVDNDNQQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-23T18:07:28Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513759.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FVDNDNQQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FVDNDNQQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
