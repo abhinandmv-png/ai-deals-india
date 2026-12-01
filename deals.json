@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T12:52:18Z",
+  "updated_at": "2026-12-01T12:52:29Z",
   "deals": [
+    {
+      "title": ". Vaseline Lip Therapy Rosy Lips, 7g 164₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01IAELKZ6?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T12:52:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515096.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01IAELKZ6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01IAELKZ6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Treo by Milton Belly Storage Jar With Wooden lid Set of 2 429₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09SBJRVNH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09SBJRVNH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Himalaya Total Care Super Absorb Baby Pants Diaper at Rs.949.",
-      "price": 949,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H6BVNKLF?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T01:15:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513972.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H6BVNKLF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H6BVNKLF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
