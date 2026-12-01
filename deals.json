@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T12:37:54Z",
+  "updated_at": "2026-12-01T12:38:05Z",
   "deals": [
+    {
+      "title": ". Giordano Analog Watch for Men Stylish Metal Strap 1,499₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DG8G4QNV?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T12:38:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515094.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DG8G4QNV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DG8G4QNV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "29",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G1MXSVSP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G1MXSVSP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Patanjali Kesh Kanti Anti-Dandruff Hair Cleanser 650 ml,at Rs.240.",
-      "price": 240,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D8BRRD1B?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T01:15:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0D8BRRD1B.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D8BRRD1B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D8BRRD1B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
