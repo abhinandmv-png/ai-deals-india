@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T00:51:41Z",
+  "updated_at": "2026-12-01T00:51:50Z",
   "deals": [
+    {
+      "title": "Philips 7W Round COB LED Spotlight at arms.497.",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D9P3QLGY?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T00:51:49Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514985.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D9P3QLGY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D9P3QLGY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Treo by Milton All Fresh Glass Tiffin Containers with Insulated Bag at Rs.45⁵4.",
       "price": 45,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H99FTPDR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H99FTPDR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Acer Smartchoice One 15 Laptop, AMD Ryzen 3 7320U at ₹41k with bank offers",
-      "price": 41,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H6M46J86?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T10:45:05Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H6M46J86.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H6M46J86.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H6M46J86.01.LZZZZZZZ.jpg"
       ]
     }
   ]
