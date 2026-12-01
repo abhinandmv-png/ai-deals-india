@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T08:36:49Z",
+  "updated_at": "2026-12-01T08:51:47Z",
   "deals": [
+    {
+      "title": "Office Desk Chair at ₹3,799",
+      "price": 3799,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DWFR85ZJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T08:51:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515049.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DWFR85ZJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DWFR85ZJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Portronics Bluetooth Speaker at Rs.937",
       "price": 937,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F671ZT57.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F671ZT57.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "349",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B091TKKJ9T?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T15:45:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513926.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B091TKKJ9T.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B091TKKJ9T.01.LZZZZZZZ.jpg"
       ]
     }
   ]
