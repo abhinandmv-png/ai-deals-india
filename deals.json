@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T08:51:47Z",
+  "updated_at": "2026-12-01T08:51:55Z",
   "deals": [
+    {
+      "title": "@890",
+      "price": 890,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CP2KW151?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T08:51:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515050.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CP2KW151.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CP2KW151.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Office Desk Chair at ₹3,799",
       "price": 3799,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FS92Y8C7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FS92Y8C7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 1,190₹ Police Mens Brown Anthony Stylish Laptop Bag",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F671ZT57?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T16:14:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513928.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F671ZT57.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F671ZT57.01.LZZZZZZZ.jpg"
       ]
     }
   ]
