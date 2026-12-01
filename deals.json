@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T10:21:49Z",
+  "updated_at": "2026-12-01T10:51:51Z",
   "deals": [
+    {
+      "title": ". Tata Coffee Gold Original 407",
+      "price": null,
+      "original_price": 407,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09SQ5XM4B?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T10:51:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09SQ5XM4B.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09SQ5XM4B.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09SQ5XM4B.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "2490",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FK33MZLZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FK33MZLZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot at ₹1 Try your luck!",
-      "price": 1,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HS86N3CP?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T17:59:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HS86N3CP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HS86N3CP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HS86N3CP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
