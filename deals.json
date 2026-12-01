@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T12:52:29Z",
+  "updated_at": "2026-12-01T13:07:23Z",
   "deals": [
+    {
+      "title": ". Lavie Women's Sacy Wallet | Ladies Stylish Purse bag 559",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F13ZFVVX?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T13:07:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0F13ZFVVX.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F13ZFVVX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F13ZFVVX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Vaseline Lip Therapy Rosy Lips, 7g 164₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GPR94FS1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GPR94FS1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Gems Gold Physically Refined Cold Pressed Sun Flower Oil 5 Litre at Rs.1099.",
-      "price": 1099,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09SBJRVNH?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T01:15:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513973.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09SBJRVNH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09SBJRVNH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
