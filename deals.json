@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T01:51:46Z",
+  "updated_at": "2026-12-01T01:54:08Z",
   "deals": [
+    {
+      "title": "pure and Herbal Green Tea Aloe Vera Hair Conditioner pack of 3 pcs (600 ml) at Rs.179.",
+      "price": 179,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09KDJ27NZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T01:54:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514993.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09KDJ27NZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09KDJ27NZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ZEBRONICS Portable Bluetooth Speaker, at Rs.579.",
       "price": 579,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CWPDBRK5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CWPDBRK5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "179",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HJD59MHG?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T12:00:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HJD59MHG.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HJD59MHG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HJD59MHG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
