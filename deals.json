@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T15:07:57Z",
+  "updated_at": "2026-12-01T15:37:24Z",
   "deals": [
+    {
+      "title": ". Skechers Shoes 2104",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G251XNVZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T15:37:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0G251XNVZ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G251XNVZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G251XNVZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Loottt fasttt💥💥💥 Loot : Mix Dry Fruits 1KG – Only ₹429🤯 ✨1KG Pack of Mixed Dry Fruits ✨Perfect for Snacking & Daily Use ✨Convenient Mix for Home & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
       "price": 429,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FN3M6G51.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FN3M6G51.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Ant Esports Crystal Z2 Mid-Tower Computer Case at Rs.3339",
-      "price": 3339,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D7CX15K2?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T06:45:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514009.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D7CX15K2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D7CX15K2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
