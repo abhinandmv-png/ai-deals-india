@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T05:57:48Z",
+  "updated_at": "2026-12-01T06:06:41Z",
   "deals": [
+    {
+      "title": "70% Off : Set Wet Perfume, 100ml X 2 @359.",
+      "price": 359,
+      "original_price": 1197,
+      "category": "Beauty",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F6D57KHJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T06:06:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0F6D57KHJ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F6D57KHJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F6D57KHJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Women 2 Pieces Jumpsuit @199.",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F8NYJ435.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F8NYJ435.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". TIMEX Analog Watch for Men Available in Multicolor Dial & Silver Stainless Steel 3,847₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F9YP86RW?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T14:15:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F9YP86RW.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F9YP86RW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F9YP86RW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
