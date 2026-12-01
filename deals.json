@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T01:21:48Z",
+  "updated_at": "2026-12-01T01:36:40Z",
   "deals": [
+    {
+      "title": "MILTON Graze Lunch Box, with Insulated Bag, at Rs.240.",
+      "price": 240,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DHCRCC3M?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T01:36:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514988.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DHCRCC3M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DHCRCC3M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Floryn Decor Paraffin Wax Tea Light Candles,pack of 30 at Rs.251.",
       "price": 251,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GTG3VHZW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GTG3VHZW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Hot Wheels Toyota GR Supra 999",
-      "price": null,
-      "original_price": null,
-      "category": "Toys",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CNY4DZ2Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T11:44:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CNY4DZ2Z.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CNY4DZ2Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CNY4DZ2Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
