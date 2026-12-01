@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T17:52:24Z",
+  "updated_at": "2026-12-01T18:07:30Z",
   "deals": [
+    {
+      "title": "FAAAAASSSTTTT 🔥 376₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GSZYPF15?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T18:07:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515146.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GSZYPF15.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GSZYPF15.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "27",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GZGPFKP9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GZGPFKP9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "69% Off : Maybelline New York Colossal Eyeliner @99.",
-      "price": 99,
-      "original_price": 319,
-      "category": "Shopping",
-      "badge": "69% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07S141T2R?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T09:00:38Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B07S141T2R.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07S141T2R.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07S141T2R.01.LZZZZZZZ.jpg"
       ]
     }
   ]
