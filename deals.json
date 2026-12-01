@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T03:21:42Z",
+  "updated_at": "2026-12-01T03:57:33Z",
   "deals": [
+    {
+      "title": "Spykar Women Sweatshirt @320.",
+      "price": 320,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CH833VG5?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T03:57:33Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0CH833VG5.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CH833VG5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CH833VG5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Boldfit Weight Machine at Rs.449",
       "price": 449,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B077P7K9VR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B077P7K9VR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Portronics Mport 51 5-in-1 Type C Hub/docking Station 999₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09VDRRXZ5?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T12:30:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09VDRRXZ5.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09VDRRXZ5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09VDRRXZ5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
