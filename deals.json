@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T03:57:33Z",
+  "updated_at": "2026-12-01T04:06:43Z",
   "deals": [
+    {
+      "title": "Grab🔥 Lifelong Smart Air Purifier for Home & Office @8949",
+      "price": 8949,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FRG6HCBD?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T04:06:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515004.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FRG6HCBD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FRG6HCBD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Spykar Women Sweatshirt @320.",
       "price": 320,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DJ8S7GY1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DJ8S7GY1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Park Avenue Conquer, Eau De Parfum Men, 100ml 290₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B077P7K9VR?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T12:30:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B077P7K9VR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B077P7K9VR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B077P7K9VR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
