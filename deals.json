@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T06:37:03Z",
+  "updated_at": "2026-12-01T06:52:22Z",
   "deals": [
+    {
+      "title": "Flexnest Commercial Grade Adjustable And Foldable Gym Bench Incline 4998",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D941VNH5?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T06:52:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515032.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D941VNH5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D941VNH5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "527",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08K5LG4ZC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08K5LG4ZC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Lenovo IdeaPad Slim 3 Ryzen 7 Laptop (16GB RAM/512GB SSD) 64,990 5,000 off with HDFC Credit Card",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H7HR27JX?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T14:44:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H7HR27JX.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H7HR27JX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H7HR27JX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
