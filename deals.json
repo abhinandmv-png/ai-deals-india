@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T13:22:40Z",
+  "updated_at": "2026-12-01T13:37:29Z",
   "deals": [
+    {
+      "title": ". Maybelline New York Hypercurl Mascara Washable, Black (9.2g) 235₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B008KH5258?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T13:37:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B008KH5258.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B008KH5258.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B008KH5258.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Orient Electric Apex-FX 1200mm Ceiling Fan 1,549₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DSC3FS28.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DSC3FS28.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Plant Cutter at 85/",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F4X3ZX4Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T03:45:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F4X3ZX4Z.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F4X3ZX4Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F4X3ZX4Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
