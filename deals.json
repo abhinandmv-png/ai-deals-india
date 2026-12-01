@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T06:52:22Z",
+  "updated_at": "2026-12-01T07:06:46Z",
   "deals": [
+    {
+      "title": "@4878",
+      "price": 4878,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GSWN8RHX?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T07:06:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515033.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GSWN8RHX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GSWN8RHX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Flexnest Commercial Grade Adjustable And Foldable Gym Bench Incline 4998",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B63V5N7B.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B63V5N7B.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "83",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08K5LG4ZC?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T14:45:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513917.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08K5LG4ZC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08K5LG4ZC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
