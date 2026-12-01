@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T06:36:44Z",
+  "updated_at": "2026-12-01T06:36:53Z",
   "deals": [
+    {
+      "title": "FAST 659",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07B9XBZQF?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T06:36:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515026.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07B9XBZQF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07B9XBZQF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "FAST 527",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B083JXG8G9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B083JXG8G9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Everyuth Naturals Tan Removal Night Cream 50g 104₹",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07DW9T61Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T14:30:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513913.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07DW9T61Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07DW9T61Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
