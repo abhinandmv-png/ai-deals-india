@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T14:22:33Z",
+  "updated_at": "2026-12-01T14:52:25Z",
   "deals": [
+    {
+      "title": "🔥🔥 109₹ Philips SceneSwitch 12W LED Bulb | 3-in-1 Light Modes CDL-NW-WW | B22 Base",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GHQBLW1G?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T14:52:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515116.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GHQBLW1G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GHQBLW1G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "159",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F9FXJR1C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F9FXJR1C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "SignoraWare BPA Free Plastic Square Dinner Set | Microwave Safe | Unbreakable — ₹1,084.",
-      "price": 1084,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00JJH0M12?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T05:00:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513993.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00JJH0M12.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00JJH0M12.01.LZZZZZZZ.jpg"
       ]
     }
   ]
