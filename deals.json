@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T12:06:53Z",
+  "updated_at": "2026-12-01T12:22:32Z",
   "deals": [
+    {
+      "title": "FAST 🔥 Asics for Women 🔥 2700 Reg: 4999",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FB9HFS54?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T12:22:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515088.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FB9HFS54.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FB9HFS54.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Grab 💥 789₹ Gear Faux Leather 20L Backpack",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CJJ5PCJ7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CJJ5PCJ7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Extacy By Red Chief Mens Formal Shoes at Rs.1459.",
-      "price": 1459,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07WTQ5ZRT?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T00:35:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513962.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07WTQ5ZRT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07WTQ5ZRT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
