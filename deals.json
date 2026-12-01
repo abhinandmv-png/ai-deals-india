@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T04:22:12Z",
+  "updated_at": "2026-12-01T04:38:36Z",
   "deals": [
+    {
+      "title": "Zebronics Type-C USB Hub at 149",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F8J9K5H3?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T04:38:35Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0F8J9K5H3.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F8J9K5H3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F8J9K5H3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lifelong Yoga Mat at Rs.229",
       "price": 229,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GS2SMRGG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GS2SMRGG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Sounce Nitro Gaming Mouse 🔥 149₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G1C2FR3Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T13:14:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513898.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G1C2FR3Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G1C2FR3Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
