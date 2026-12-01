@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T01:51:38Z",
+  "updated_at": "2026-12-01T01:51:46Z",
   "deals": [
+    {
+      "title": "ZEBRONICS Portable Bluetooth Speaker, at Rs.579.",
+      "price": 579,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DJ3CBZYC?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T01:51:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514991.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DJ3CBZYC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DJ3CBZYC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Nike Brown Man Deodorant 200ml at Rs.152.",
       "price": 152,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HJD59MHG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HJD59MHG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". WOSCHER AutoVac Pro High Power Auto Car Vacuum Cleaner 1,448",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07VQ1VT1P?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T12:00:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513888.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07VQ1VT1P.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07VQ1VT1P.01.LZZZZZZZ.jpg"
       ]
     }
   ]
