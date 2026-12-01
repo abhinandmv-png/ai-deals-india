@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T11:51:50Z",
+  "updated_at": "2026-12-01T11:52:03Z",
   "deals": [
+    {
+      "title": "59",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DH8BZ7V9?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T11:52:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DH8BZ7V9.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DH8BZ7V9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DH8BZ7V9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". CADLEC HeatBlaze 2200W Infrared Cooktop 1,999",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D7ZRLH5Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D7ZRLH5Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Ajio Loot : Upto 75% Off On Levi's Clothing Women's : Jeans : Men's : Jeans : 2999",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "75% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BN8F9YVG?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T19:00:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513952.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BN8F9YVG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BN8F9YVG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
