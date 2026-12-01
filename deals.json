@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T12:37:31Z",
+  "updated_at": "2026-12-01T12:37:45Z",
   "deals": [
+    {
+      "title": ". Murano Winston 27 LTR Laptop Backpack 1,949₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07B2RV16G?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T12:37:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515092.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07B2RV16G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07B2RV16G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "3399",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BTP1DYX1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BTP1DYX1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Suzec Air Pump for Bicycle, at Rs.164.",
-      "price": 164,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BZJ82TZQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T00:50:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513967.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BZJ82TZQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BZJ82TZQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
