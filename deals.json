@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T08:51:55Z",
+  "updated_at": "2026-12-01T08:57:35Z",
   "deals": [
+    {
+      "title": "Symbol Blazer Jacket for Men @1,199.",
+      "price": 1199,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CBKLS9F5?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T08:57:35Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0CBKLS9F5.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CBKLS9F5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CBKLS9F5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@890",
       "price": 890,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FMS8WLQS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FMS8WLQS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "TIMEX Q Continental Analog Blue Round Dial @ Rs.6597",
-      "price": 6597,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FS92Y8C7?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T16:30:01Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0FS92Y8C7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FS92Y8C7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FS92Y8C7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
