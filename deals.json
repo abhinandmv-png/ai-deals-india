@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T14:22:21Z",
+  "updated_at": "2026-12-01T14:22:33Z",
   "deals": [
+    {
+      "title": "159",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CV42PXQN?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T14:22:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515109.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CV42PXQN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CV42PXQN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "157",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00JJH0M12.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00JJH0M12.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "50% Off : Wild Stone Edge Face Wash For Men 100 ml @92.",
-      "price": 92,
-      "original_price": 184,
-      "category": "Beauty",
-      "badge": "50% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07KSPKVGL?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T05:00:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07KSPKVGL.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07KSPKVGL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07KSPKVGL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
