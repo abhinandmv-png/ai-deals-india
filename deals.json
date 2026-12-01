@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T00:27:30Z",
+  "updated_at": "2026-12-01T00:36:39Z",
   "deals": [
+    {
+      "title": "Secret Temptation Diva Luxury Perfume for Women at Rs.179.",
+      "price": 179,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DJF77QKK?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T00:36:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514983.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DJF77QKK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DJF77QKK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Sunbean Coffee Capsules Box @425.",
       "price": 425,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C77VZ743.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C77VZ743.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Pigeon by Stovekraft Hard Anodised Aluminium Pressure Cooker (2 Litre) 2829",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08RWS33F7?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T10:30:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08RWS33F7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08RWS33F7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08RWS33F7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
