@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T18:52:33Z",
+  "updated_at": "2026-12-01T18:52:41Z",
   "deals": [
+    {
+      "title": ". CELLO 1000W Juicer Mixer Grinder 2999 2000 Off Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FG34VR4L?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T18:52:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FG34VR4L.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FG34VR4L.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FG34VR4L.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Timex Marlin Automatic Watch 9897",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01HBKDQ1Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01HBKDQ1Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Cookies at Rs.111 Apply 49% Coupon",
-      "price": 111,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DP2WLSWT?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T10:15:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DP2WLSWT.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DP2WLSWT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DP2WLSWT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
