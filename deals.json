@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T19:22:38Z",
+  "updated_at": "2026-12-01T19:37:28Z",
   "deals": [
+    {
+      "title": ". Washing Machine Stand 299",
+      "price": 6,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H3VQTN58?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T19:37:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H3VQTN58.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H3VQTN58.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H3VQTN58.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "3654",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHJG4B3L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHJG4B3L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bosch 302L, MaxFlex Convert Triple Door Refrigerator at Rs.21,865 • Apply ₹3500 Coupon • Apply ₹3000 Off Code : BOSCH3000 • ₹9625 Off With ICICI CC",
-      "price": 21865,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H9FFQ1ZC?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T10:45:29Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H9FFQ1ZC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H9FFQ1ZC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H9FFQ1ZC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
