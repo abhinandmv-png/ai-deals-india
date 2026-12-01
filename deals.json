@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T19:07:42Z",
+  "updated_at": "2026-12-01T19:22:28Z",
   "deals": [
+    {
+      "title": ". adidas Men Sneakout Tennis Shoe 2,023",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GPR95833?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T19:22:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GPR95833.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GPR95833.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GPR95833.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Timex Marlin Moonphase Watch at 9596",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GFDG8WW2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GFDG8WW2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Philips Steam Iron GC1905/21, Blue 1300W, Black non-stick soleplate, Powerful 17gm/min steam output, Quick heat-up @1103₹(With Cashback)",
-      "price": 1103,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B008QTK47Q?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T10:16:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514042.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B008QTK47Q.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B008QTK47Q.01.LZZZZZZZ.jpg"
       ]
     }
   ]
