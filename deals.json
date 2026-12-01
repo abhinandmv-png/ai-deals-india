@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T04:38:36Z",
+  "updated_at": "2026-12-01T04:51:41Z",
   "deals": [
+    {
+      "title": "Duracell Lithium Coin Battery 5pcs at 70 Min Buy 2 Qty.",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BPGW19YN?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T04:51:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0BPGW19YN.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BPGW19YN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BPGW19YN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Zebronics Type-C USB Hub at 149",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F638G4RG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F638G4RG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Giordano Analog Quartz Watch for Men with Black Textured Fish Scale Dial 3,742₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GS2SMRGG?tag=premiumde066c-21",
-      "posted_at": "2026-11-24T13:15:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513899.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GS2SMRGG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GS2SMRGG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
