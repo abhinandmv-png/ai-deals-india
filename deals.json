@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T13:07:34Z",
+  "updated_at": "2026-12-01T13:22:31Z",
   "deals": [
+    {
+      "title": ". Puma Mens Evoflex Optifit Running Shoe 1759",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FG1NR2HT?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T13:22:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515100.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FG1NR2HT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FG1NR2HT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Havells 1200mm Ambrose BLDC Motor Ceiling Fan 2490",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FC2QBK6Y.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FC2QBK6Y.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Treo By Milton Opalware Aurelia Verdinia Dinner Set of 13 at Rs.830.",
-      "price": 830,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G7ZVJ2VX?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T02:45:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_513977.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G7ZVJ2VX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G7ZVJ2VX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
