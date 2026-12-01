@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-01T15:52:24Z",
+  "updated_at": "2026-12-01T16:07:26Z",
   "deals": [
+    {
+      "title": ". Reebok Men's Running Shoes Rubber Outsole Sports Men Gym Shoe Jogging 1,154",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D6R79NPR?tag=premiumde066c-21",
+      "posted_at": "2026-12-01T16:07:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D6R79NPR.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D6R79NPR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D6R79NPR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". TIMEX Essex Analog Watch for Man with Black Round Dial & Silver Stainless 5997",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HQCPX7FR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HQCPX7FR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Curtains at Rs.269",
-      "price": 269,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CPJ8281G?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T07:02:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CPJ8281G.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CPJ8281G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CPJ8281G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
