@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T12:36:36Z",
+  "updated_at": "2026-12-02T12:36:44Z",
   "deals": [
+    {
+      "title": ". AmazonBasics Pop-Up Toaster 2 Slice 600W 921",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GV44K8KS?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T12:36:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GV44K8KS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GV44K8KS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GV44K8KS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Pigeon By Stovekraft Pure | Grinder Juicer Blender 976₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BN9Z3KR6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BN9Z3KR6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Ghee Loot @399",
-      "price": 399,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HRPM36SM?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T10:14:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HRPM36SM.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HRPM36SM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HRPM36SM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
