@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T06:51:32Z",
+  "updated_at": "2026-12-02T06:51:41Z",
   "deals": [
+    {
+      "title": "Loot: CARESMITH 2 In 1 Face Steamer @1,560 Apply 389 Off Coupon",
+      "price": 1560,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HRZL7L9X?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T06:51:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515216.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HRZL7L9X.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HRZL7L9X.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab @2990 FIFINE AmpliGame A6V USB Microphone",
       "price": 2990,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D181N2XW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D181N2XW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Men, 150ml (Cool, Charm and Swag Avatar Pack of 3) & Set Wet Hair Spray for Men Extreme Hold 200ml at Rs. 409.",
-      "price": 409,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BRG9VYNR?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T01:15:23Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514111.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BRG9VYNR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BRG9VYNR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
