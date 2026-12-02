@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T05:52:35Z",
+  "updated_at": "2026-12-02T06:06:35Z",
   "deals": [
+    {
+      "title": "394 🔥 Regular: 922",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FMPBQ8L5?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T06:06:35Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515209.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FMPBQ8L5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FMPBQ8L5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Xiaomi (164 cm) 65 inch X Pro 4K QLED Google TV @ ₹54,999 Get Flat ₹5,000 off with HDFC EMI",
       "price": 54999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H1WJR74R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H1WJR74R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Wonderchef Nutri-blend Activ Mixer Grinder Blender, at Rs.1699.",
-      "price": 1699,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D267C6CD?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T00:45:22Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514105.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D267C6CD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D267C6CD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
