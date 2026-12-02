@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T06:07:36Z",
+  "updated_at": "2026-12-02T06:21:34Z",
   "deals": [
+    {
+      "title": "Loottt fasttt💥💥💥 Loot : Rexivo Shoe Cleaning Wipes (80 Pcs) – Only ₹88🤯 ✨Instant Sneaker & Shoe Cleaner Wipes ✨Suitable for White Shoes, Sports Shoes & Leather Footwear ✨Portable Stain Remover for Travel & Daily Use Buy ",
+      "price": 88,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HLRLJGB4?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T06:21:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515212.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HLRLJGB4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HLRLJGB4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Adidas Men Lite Racer Shoes at 1466.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FSSV95B2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FSSV95B2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Samsung Original 65W Tri Port,Type-C & USB-A,Super Fast Charger (Cable not Included), at Rs.1344.",
-      "price": 1344,
-      "original_price": 1344,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BG4JX79W?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T00:45:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514107.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BG4JX79W.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BG4JX79W.01.LZZZZZZZ.jpg"
       ]
     }
   ]
