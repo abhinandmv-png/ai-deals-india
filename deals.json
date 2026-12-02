@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T19:06:56Z",
+  "updated_at": "2026-12-02T19:36:56Z",
   "deals": [
+    {
+      "title": ". Puma Sweatshirt 🔥 875₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G49N9LT8?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T19:36:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0G49N9LT8.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G49N9LT8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G49N9LT8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "355",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D1YH4B2R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D1YH4B2R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Puma Men Popcat Injex Res Slide @699. Other colour costs more 🔥",
-      "price": 699,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D6VKPRX1?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T15:59:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514231.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D6VKPRX1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D6VKPRX1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
