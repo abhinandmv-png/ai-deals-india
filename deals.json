@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T15:06:40Z",
+  "updated_at": "2026-12-02T15:06:55Z",
   "deals": [
+    {
+      "title": ". Safari Roma Hard Luggage Trolley Bag 2279",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B097G8FB4C?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T15:06:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515310.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B097G8FB4C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B097G8FB4C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Symbol Quilted Puffer Women Jacket 849₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HK8X4QMX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HK8X4QMX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab Deal🔥🔥 Nike Mens Air Max LTD 3 Sneakers at 5147",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B071F3LYQW?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T12:59:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514192.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B071F3LYQW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B071F3LYQW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
