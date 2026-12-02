@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T06:36:33Z",
+  "updated_at": "2026-12-02T06:51:32Z",
   "deals": [
+    {
+      "title": "Grab @2990 FIFINE AmpliGame A6V USB Microphone",
+      "price": 2990,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09V12PT9H?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T06:51:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515215.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09V12PT9H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09V12PT9H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Boldfit Jackets for Men Stylish Casual Winter Jacket for Men All Weather Lightweight Jacket Man Full Sleeves Jackets for Man Winter Wear Sweatshirt",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BRG9VYNR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BRG9VYNR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Fastrack Xtreme S Rugged Smart Watch at Rs.2037",
-      "price": 2037,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HDCYV7KF?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T00:45:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514109.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HDCYV7KF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HDCYV7KF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
