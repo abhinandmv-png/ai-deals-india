@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T07:52:47Z",
+  "updated_at": "2026-12-02T08:37:44Z",
   "deals": [
+    {
+      "title": "Pigeon 1200W Air Fryer, 3.3L @ 3049",
+      "price": 3049,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FCBWN172?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T08:37:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515236.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FCBWN172.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FCBWN172.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "SUGAR POP 4 in 1 Mini Matte Lipcolour Kit @199.",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GV4JCNGY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GV4JCNGY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Park Daniel Coconut Oil (Pack of 2) at Rs. 198.",
-      "price": 198,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0974QBN35?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T01:45:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514118.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0974QBN35.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0974QBN35.01.LZZZZZZZ.jpg"
       ]
     }
   ]
