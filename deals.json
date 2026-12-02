@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T11:36:38Z",
+  "updated_at": "2026-12-02T11:52:43Z",
   "deals": [
+    {
+      "title": "Pigeon Aluminium Non Stick Tawa-Fry Pan Gift Set (Red) - Duo Pack @481",
+      "price": 481,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07KYPZHJ9?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T11:52:42Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B07KYPZHJ9.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07KYPZHJ9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07KYPZHJ9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Loottt fasttt💥💥💥 Loot : Stainless Steel Clothes Drying Rope 10 Meter with Hooks – Only ₹199🤯 ✨Strong Steel Clothesline for Everyday Use ✨Rust-Resistant Design for Long-Term Convenience ✨Suitable for Balcony, Travel, C",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B65PZW8F.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B65PZW8F.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "CELLO Inner Steel Insulated Water Bottle 650 ml, @ 283",
-      "price": 283,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07TGJYD5Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T06:30:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514144.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07TGJYD5Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07TGJYD5Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
