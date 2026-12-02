@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T15:06:55Z",
+  "updated_at": "2026-12-02T15:07:09Z",
   "deals": [
+    {
+      "title": "🔥🔥 1,599₹ Pigeon by Stovekraft Cruise 1800 watt Induction Cooktop With Crystal Glass",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01GFTEV5Y?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T15:07:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515311.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01GFTEV5Y.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01GFTEV5Y.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Safari Roma Hard Luggage Trolley Bag 2279",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GVK5HY48.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GVK5HY48.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Morphy Richards air purifier ₹5999",
-      "price": 5999,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HK8X4QMX?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T13:14:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514196.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HK8X4QMX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HK8X4QMX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
