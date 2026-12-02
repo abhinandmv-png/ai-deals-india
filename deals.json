@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T01:52:49Z",
+  "updated_at": "2026-12-02T01:52:58Z",
   "deals": [
+    {
+      "title": "Giordano Analog Watch for Men at Rs.1,999.",
+      "price": 1999,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BQMDP15R?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T01:52:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515175.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BQMDP15R.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BQMDP15R.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Safari Tribe 35 Ltrs Large Laptop Backpack at Rs.709.",
       "price": 709,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B085LZH7VZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B085LZH7VZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Acer Iconia Tab10 (8GB + 128GB) @17999 + Bank Offers. Apply ₹2000 Coupon.",
-      "price": 17999,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HH92WJ7M?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T14:00:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514060.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HH92WJ7M.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HH92WJ7M.01.LZZZZZZZ.jpg"
       ]
     }
   ]
