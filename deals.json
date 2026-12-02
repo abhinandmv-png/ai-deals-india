@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T05:22:57Z",
+  "updated_at": "2026-12-02T05:52:35Z",
   "deals": [
+    {
+      "title": "Xiaomi (164 cm) 65 inch X Pro 4K QLED Google TV @ ₹54,999 Get Flat ₹5,000 off with HDFC EMI",
+      "price": 54999,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FXFG8QL4?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T05:52:34Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0FXFG8QL4.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FXFG8QL4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FXFG8QL4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Park Avenue Perfume Deodorant Spray for Men 150 ml at 112",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D267C6CD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D267C6CD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 ₹600 Moda rapido X TOGS & TERRE Men Printed Hooded Sweatshirt 77% Off - Noise Buds At Rs.799 Regular Rs: 1,418",
-      "price": 799,
-      "original_price": 799,
-      "category": "Fashion",
-      "badge": "77% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GSZV3415?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T19:15:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514100.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GSZV3415.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GSZV3415.01.LZZZZZZZ.jpg"
       ]
     }
   ]
