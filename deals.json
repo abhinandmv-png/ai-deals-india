@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T17:51:46Z",
+  "updated_at": "2026-12-02T18:06:38Z",
   "deals": [
+    {
+      "title": "47",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H5QS4JC1?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T18:06:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H5QS4JC1.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H5QS4JC1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H5QS4JC1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "835",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CWD1FGL2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CWD1FGL2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot 199 Perfume 200ml Wonderchef Power Elite Chimney | 60cm |1050 m3/hr| Baffle Filter | 3 Speed Apply 25% Off Coupon get it for 3887🔥",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "25% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D25Z6ZHC?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T15:30:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514222.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D25Z6ZHC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D25Z6ZHC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
