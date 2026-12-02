@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T07:23:37Z",
+  "updated_at": "2026-12-02T07:36:29Z",
   "deals": [
+    {
+      "title": "279 :",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B099WQ8J9H?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T07:36:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B099WQ8J9H.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B099WQ8J9H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B099WQ8J9H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "HRX Parabola 3-Piece Luggage Set @3799",
       "price": 3799,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FSCS6592.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FSCS6592.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apply 3% Coupon🔥 tu casa Table Lamp at Rs.307.",
-      "price": 307,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08X4FR27S?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T01:30:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514115.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08X4FR27S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08X4FR27S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
