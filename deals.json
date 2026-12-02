@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T05:22:42Z",
+  "updated_at": "2026-12-02T05:22:57Z",
   "deals": [
+    {
+      "title": "Park Avenue Perfume Deodorant Spray for Men 150 ml at 112",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B007E9I11K?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T05:22:53Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B007E9I11K.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B007E9I11K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B007E9I11K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "449 | Regular: 649",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GSZV3415.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GSZV3415.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "FAST 🔥 Adidas @ 2375 Reg: 4500+ Size: 11",
-      "price": 2375,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09VSYZCV8?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T19:00:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514092.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09VSYZCV8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09VSYZCV8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
