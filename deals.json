@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T16:07:46Z",
+  "updated_at": "2026-12-02T16:51:43Z",
   "deals": [
+    {
+      "title": "1399",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HRZMLN5V?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T16:51:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515325.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HRZMLN5V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HRZMLN5V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bigmuscles Nutrition Freak Pre-Workout at Rs.381",
       "price": 381,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G59SJJ5M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G59SJJ5M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Helmet Lock at Rs.199 Apply 25% Coupon",
-      "price": 199,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F1YHSRR8?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T15:14:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514216.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F1YHSRR8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F1YHSRR8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
