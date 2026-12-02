@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T15:23:13Z",
+  "updated_at": "2026-12-02T16:07:46Z",
   "deals": [
+    {
+      "title": "Bigmuscles Nutrition Freak Pre-Workout at Rs.381",
+      "price": 381,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08R6T6C7S?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T16:07:46Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B08R6T6C7S.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08R6T6C7S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08R6T6C7S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "899",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F1YHSRR8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F1YHSRR8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@3428 Loottt fasttt💥💥💥 Loot : Earthy Eats Premium Mixed Dry Fruits – Only ₹449🤯 ✨Premium Mix of Almonds, Cashews, Dates & Green Raisins ✨Also Includes Amla & Other Dry Fruits ✨Perfect for Fasting, Daily Snacking & Giftin",
-      "price": 3428,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HNM63F7Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T14:44:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514210.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HNM63F7Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HNM63F7Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
