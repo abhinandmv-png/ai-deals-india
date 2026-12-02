@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T07:36:40Z",
+  "updated_at": "2026-12-02T07:52:47Z",
   "deals": [
+    {
+      "title": "SUGAR POP 4 in 1 Mini Matte Lipcolour Kit @199.",
+      "price": 199,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F1NHQGZB?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T07:52:47Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0F1NHQGZB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F1NHQGZB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F1NHQGZB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Deal Price ₹159",
       "price": 159,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0974QBN35.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0974QBN35.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "CareFoam Memory Foam Cervical Neck Pillow,pack of 2 at Rs.627.",
-      "price": 627,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DXBY24TT?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T01:45:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514117.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DXBY24TT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DXBY24TT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
