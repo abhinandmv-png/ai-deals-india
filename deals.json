@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T01:20:24Z",
+  "updated_at": "2026-12-02T01:52:36Z",
   "deals": [
+    {
+      "title": "Engage G1 Perfume Spray for Women 135ml at Rs.170.",
+      "price": 170,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00OGHZK1C?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T01:52:35Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515173.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00OGHZK1C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00OGHZK1C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "PHILIPS Bluetooth Headphones with Mic, at Rs.1199.",
       "price": 1199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GGHSS7P9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GGHSS7P9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Ant Esports 400 Air Mini Tower Gaming Cabinet @2479₹",
-      "price": 2479,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GG4R4DP4?tag=premiumde066c-21",
-      "posted_at": "2026-11-25T11:30:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GG4R4DP4.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GG4R4DP4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GG4R4DP4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
