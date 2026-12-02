@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T11:52:43Z",
+  "updated_at": "2026-12-02T12:06:44Z",
   "deals": [
+    {
+      "title": "1700 138",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B4GYZ4FR?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T12:06:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0B4GYZ4FR.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B4GYZ4FR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B4GYZ4FR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pigeon Aluminium Non Stick Tawa-Fry Pan Gift Set (Red) - Duo Pack @481",
       "price": 481,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GC5636T2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GC5636T2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Crompton SensoSmart 90 cm Curved Glass Kitchen Chimney with 1360 m³/hr — ₹8,490.",
-      "price": 8490,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B65PZW8F?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T07:15:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514148.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B65PZW8F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B65PZW8F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
