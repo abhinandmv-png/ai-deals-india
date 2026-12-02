@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T18:06:38Z",
+  "updated_at": "2026-12-02T18:17:04Z",
   "deals": [
+    {
+      "title": ". French Essence Women’s Parfum 141₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FN3W6MMH?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T18:17:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FN3W6MMH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FN3W6MMH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FN3W6MMH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "47",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CQ53BKWT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CQ53BKWT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab🔥🔥 @7200",
-      "price": 7200,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CWD1FGL2?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T15:44:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514225.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CWD1FGL2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CWD1FGL2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
