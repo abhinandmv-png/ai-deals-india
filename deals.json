@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T13:51:47Z",
+  "updated_at": "2026-12-02T14:07:11Z",
   "deals": [
+    {
+      "title": ".. Loottt fasttt💥💥💥 Loot : Bhuvenika Premium Mixed Dry Fruits (1kg) – Only ₹464🤯 ✨Mix of Almonds, Cashews & Pistachios ✨Includes Raisins, Black Raisins & Apricots ✨Assorted Crunchy Trail Mix for Daily Snacking Buy Now👇🏻 ",
+      "price": 464,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HLG1JX2V?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T14:07:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515300.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HLG1JX2V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HLG1JX2V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Sony Alpha ILCE-6400M 24.2MP Mirrorless Digital SLR Camera 1,91,490",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DQLCQR89.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DQLCQR89.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Wipro 6W Downlight, Pack Of 20 @1145.",
-      "price": 1145,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CVTNX62C?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T12:15:57Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0CVTNX62C.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CVTNX62C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CVTNX62C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
