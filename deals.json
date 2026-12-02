@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T13:06:43Z",
+  "updated_at": "2026-12-02T13:21:47Z",
   "deals": [
+    {
+      "title": "FAAASSSTTT 🔥 699₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B749CCHF?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T13:21:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515290.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B749CCHF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B749CCHF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". U.S. POLO ASSN. Apparel Casual Pants 1,039₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08RW8VRGX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08RW8VRGX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab🔥🔥 ECOVACS WINBOT Window Cleaning Robot - Compact Design @18,999",
-      "price": 18999,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DQ8QPG2Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T11:29:17Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514179.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DQ8QPG2Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DQ8QPG2Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
