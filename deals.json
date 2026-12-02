@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T08:51:36Z",
+  "updated_at": "2026-12-02T09:06:35Z",
   "deals": [
+    {
+      "title": "₹199 :",
+      "price": 199,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08HZTK4HW?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T09:06:35Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515243.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08HZTK4HW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08HZTK4HW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Double Comforter at Rs.699",
       "price": 699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H6BH9CB1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H6BH9CB1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lowest: Noise Buds E1 V2 at Rs.799 💥 3 Colours:",
-      "price": 799,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GSZPQFH2?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T02:15:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514121.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GSZPQFH2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GSZPQFH2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
