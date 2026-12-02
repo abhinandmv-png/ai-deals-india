@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T14:52:03Z",
+  "updated_at": "2026-12-02T15:06:40Z",
   "deals": [
+    {
+      "title": ". Symbol Quilted Puffer Women Jacket 849₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08CRW18NN?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T15:06:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B08CRW18NN.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08CRW18NN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08CRW18NN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "29",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B071F3LYQW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B071F3LYQW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Xiaomi 65 inch Mini LED TV at 51,999.",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H2BR2F24?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T12:45:37Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H2BR2F24.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H2BR2F24.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H2BR2F24.01.LZZZZZZZ.jpg"
       ]
     }
   ]
