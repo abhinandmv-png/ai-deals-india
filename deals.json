@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T09:06:35Z",
+  "updated_at": "2026-12-02T09:07:08Z",
   "deals": [
+    {
+      "title": "Grab faaaast 🔥 Havells Florence 1200mm Ceiling Fan at ₹6,079. Other colour costs more 🔥",
+      "price": 6079,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00LTKL1ZS?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T09:07:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515246.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00LTKL1ZS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00LTKL1ZS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "₹199 :",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08NYD1GGK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08NYD1GGK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Himalaya Total Care Super Absorb Diaper, Size M 76Pcs at 553 Apply coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H6BH9CB1?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T02:30:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514122.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H6BH9CB1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H6BH9CB1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
