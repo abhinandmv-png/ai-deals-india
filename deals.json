@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-02T16:51:43Z",
+  "updated_at": "2026-12-02T17:22:17Z",
   "deals": [
+    {
+      "title": ". Grab 🔥 352₹ Vaseline Cocoa Glow Serum In Lotion, 600ml",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09DC9B71T?tag=premiumde066c-21",
+      "posted_at": "2026-12-02T17:22:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515333.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09DC9B71T.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09DC9B71T.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1399",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09RPX7CKV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09RPX7CKV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "63% Off : LAKME Eyeconic Regime Kit @351.",
-      "price": 351,
-      "original_price": 949,
-      "category": "Shopping",
-      "badge": "63% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G59SJJ5M?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T15:16:01Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0G59SJJ5M.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G59SJJ5M.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G59SJJ5M.01.LZZZZZZZ.jpg"
       ]
     }
   ]
