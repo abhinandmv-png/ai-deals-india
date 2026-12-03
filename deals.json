@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T02:52:04Z",
+  "updated_at": "2026-12-03T03:07:03Z",
   "deals": [
+    {
+      "title": "Macbook Air M5 16GB/512GB at 134890",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GR1JFTPR?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T03:07:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515382.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GR1JFTPR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GR1JFTPR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "64% Off : Lakme Blush & Glow Strawberry Face Wash @186",
       "price": 186,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C6GWH6R3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C6GWH6R3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "11,800",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C86SQ95B?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T18:40:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0C86SQ95B.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C86SQ95B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C86SQ95B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
