@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T15:07:15Z",
+  "updated_at": "2026-12-03T15:08:13Z",
   "deals": [
+    {
+      "title": "58% Off : Slimming Green Tea | 100% Natural @249.",
+      "price": 249,
+      "original_price": 593,
+      "category": "Grocery",
+      "badge": "58% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HD7JWTND?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T15:08:13Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0HD7JWTND.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HD7JWTND.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HD7JWTND.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 2,690₹ Morphy Richards 2-in-1 Blend Master 400W",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F9FZP51L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F9FZP51L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Treo by Milton Opalware Dinner Set of 6 @435.",
-      "price": 435,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G7ZN1868?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T14:29:04Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0G7ZN1868.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G7ZN1868.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G7ZN1868.01.LZZZZZZZ.jpg"
       ]
     }
   ]
