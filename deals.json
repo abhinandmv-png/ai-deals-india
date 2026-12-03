@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T18:59:00Z",
+  "updated_at": "2026-12-03T19:05:15Z",
   "deals": [
+    {
+      "title": "AJIO LOOT : Upto 85% Off On Men’s Jeans Top Brands: Masterlink: More Suggestions: Lee Cooper: John Players: DNMX: Buda Jeans Co: Spykar: Allen Cooper: U.S. Polo Assn.: Pepe Jeans: Women’s Jeans Masterlink: Top Brands: Pa",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "85% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DM258DTG?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T19:05:14Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0DM258DTG.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DM258DTG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DM258DTG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "269",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DGLP3FCN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DGLP3FCN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "339",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09MDM8LZS?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T19:02:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09MDM8LZS.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09MDM8LZS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09MDM8LZS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
