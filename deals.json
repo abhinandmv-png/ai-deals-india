@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T01:37:17Z",
+  "updated_at": "2026-12-03T01:37:25Z",
   "deals": [
+    {
+      "title": "[ Apply 2% Coupon] BSB HOME 220 GSM Premium Fitted Bedsheet, at Rs.783.",
+      "price": 783,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HKHT6XRW?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T01:37:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515374.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HKHT6XRW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HKHT6XRW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Consistent Voltedge 450W Power Supply, ATX Desktop SMPS at Rs.699.",
       "price": 699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00F2F9CO8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00F2F9CO8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "299",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HHF1RMLK?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T18:10:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HHF1RMLK.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HHF1RMLK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HHF1RMLK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
