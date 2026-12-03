@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T19:07:48Z",
+  "updated_at": "2026-12-03T19:22:21Z",
   "deals": [
+    {
+      "title": "Myntra Loot : Upto 85% Off On Van Heusen Women Clothing. 97 Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "85% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GXVZF9DL?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T19:22:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515586.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GXVZF9DL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GXVZF9DL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "239",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CG1WX5YC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CG1WX5YC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "STEELLOCK Stainless Steel Airtight Container,set of 4 at Rs.278.",
-      "price": 278,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B095CS9YR1?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T01:17:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514463.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B095CS9YR1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B095CS9YR1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
