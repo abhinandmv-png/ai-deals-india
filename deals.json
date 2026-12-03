@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T10:37:12Z",
+  "updated_at": "2026-12-03T10:52:10Z",
   "deals": [
+    {
+      "title": "4499",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F5BDTR4K?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T10:52:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515454.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F5BDTR4K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F5BDTR4K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Bosch 368L, Double Door Refrigerator 28,364 Flat 13,625 Off With SBI CC",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CT3DTPGD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CT3DTPGD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AJIO : Upto 75% Off On NETPLAY Clothing. Tshirts : Shirts : Trousers : Sweaters/Sweatshirts : Jackets : Treo by Milton Tiffin with Bag, Set of 8 @924",
-      "price": 924,
-      "original_price": 3696,
-      "category": "Fashion",
-      "badge": "75% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BJLBYDFR?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T09:37:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514336.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BJLBYDFR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BJLBYDFR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
