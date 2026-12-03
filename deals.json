@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T07:07:08Z",
+  "updated_at": "2026-12-03T07:22:08Z",
   "deals": [
+    {
+      "title": "Nike Grab @411 : Apply 40% Off Coupon.",
+      "price": 411,
+      "original_price": 685,
+      "category": "Shopping",
+      "badge": "40% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08GM7CLRT?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T07:22:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515421.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08GM7CLRT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08GM7CLRT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "EvoFox Blizzard RGB Cooling Pad for Gaming Laptop at ₹1,599",
       "price": 1599,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GQHV7JJM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GQHV7JJM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GAP Sweatshirt at 70% off GAP Trackpants at 70% off Nike Shoes at 50% off Nike Clothing at 50% off Voltas 5L Instant Water Geyser @ 3399 Apply Rs.200 Off Coupon. GRAB : Premium Makhana, 1 Kg @699.",
-      "price": 3399,
-      "original_price": 11330,
-      "category": "Fashion",
-      "badge": "70% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HSYHLMXZ?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T04:36:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514295.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HSYHLMXZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HSYHLMXZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
