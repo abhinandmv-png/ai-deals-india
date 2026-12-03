@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T05:52:36Z",
+  "updated_at": "2026-12-03T06:07:38Z",
   "deals": [
+    {
+      "title": "₹150 :",
+      "price": 150,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C5HN2QLV?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T06:07:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515404.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C5HN2QLV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C5HN2QLV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "448 | Regular: 699",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CYHGNLF8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CYHGNLF8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Himalaya Cocoa Butter Intensive Serum Body Lotion 400ml | 48 — ₹140.",
-      "price": 140,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B006G84AA6?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T01:55:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B006G84AA6.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B006G84AA6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B006G84AA6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
