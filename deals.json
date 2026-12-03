@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T06:07:48Z",
+  "updated_at": "2026-12-03T06:22:55Z",
   "deals": [
+    {
+      "title": "pTron Bassbuds Tunes V2 In-ear TWS Earbuds at 599",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GTVH6J5S?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T06:22:55Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0GTVH6J5S.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GTVH6J5S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GTVH6J5S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loottt fasttt💥💥💥 Loot : Stainless Steel Clothes Drying Rope 10 Meter with Hooks – Only ₹199🤯 ✨Strong Steel Clothesline for Everyday Use ✨Rust-Resistant Design for Long-Term Convenience ✨Suitable for Balcony, Travel, Camp",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FNN4954M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FNN4954M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pigeon by Stovekraft Aluminium Pressure Cooker Combo @805",
-      "price": 805,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08RWF85NZ?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T02:14:00Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B08RWF85NZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08RWF85NZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08RWF85NZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
