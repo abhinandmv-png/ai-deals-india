@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T06:52:06Z",
+  "updated_at": "2026-12-03T07:07:08Z",
   "deals": [
+    {
+      "title": "EvoFox Blizzard RGB Cooling Pad for Gaming Laptop at ₹1,599",
+      "price": 1599,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DGVBYX8P?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T07:07:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515418.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DGVBYX8P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DGVBYX8P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "₹99 :",
       "price": 99,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HSYHLMXZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HSYHLMXZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Boat Rockerz 371 Headphone at 899",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FM38MRWL?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T04:15:49Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0FM38MRWL.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FM38MRWL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FM38MRWL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
