@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T09:37:09Z",
+  "updated_at": "2026-12-03T09:52:11Z",
   "deals": [
+    {
+      "title": "Puma Men Calit Running Shoe at 1686 Other colour costs more 🔥",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D35QWYDN?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T09:52:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515439.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D35QWYDN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D35QWYDN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1747",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HGDRCVNK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HGDRCVNK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GIVA 925 Silver 18k Gold Plated Anushka Sharma Golden Star Constellation Studs @660",
-      "price": 660,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09PBR3H44?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T07:51:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514322.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09PBR3H44.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09PBR3H44.01.LZZZZZZZ.jpg"
       ]
     }
   ]
