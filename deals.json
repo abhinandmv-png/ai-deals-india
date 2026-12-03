@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T14:52:12Z",
+  "updated_at": "2026-12-03T14:52:26Z",
   "deals": [
+    {
+      "title": ". Nike Jordan Trouser 🔥 1,898₹ 🔥🔥 391₹ Tec Tavakkal Kids Bow & Arrow Toy, Boys and Girls Basic Archery Set Outdoor Hunting Game",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09YVCHKTN?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T14:52:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09YVCHKTN.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09YVCHKTN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09YVCHKTN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0093J2C0A.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0093J2C0A.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "399",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G4N8ZPZX?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T13:46:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0G4N8ZPZX.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G4N8ZPZX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G4N8ZPZX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
