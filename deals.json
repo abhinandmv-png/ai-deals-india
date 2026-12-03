@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T01:37:25Z",
+  "updated_at": "2026-12-03T02:07:51Z",
   "deals": [
+    {
+      "title": "Pigeon by Stovekraft Aluminium Non-Stick Tawa @486",
+      "price": 486,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00F2F74V6?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T02:07:51Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B00F2F74V6.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00F2F74V6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00F2F74V6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ Apply 2% Coupon] BSB HOME 220 GSM Premium Fitted Bedsheet, at Rs.783.",
       "price": 783,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0797MY6JB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0797MY6JB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pigeon Non-Stick Biriyani Pot with Lid, 5 Litres 885",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00F2F9CO8?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T18:10:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B00F2F9CO8.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00F2F9CO8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00F2F9CO8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
