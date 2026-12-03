@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T14:22:12Z",
+  "updated_at": "2026-12-03T14:37:46Z",
   "deals": [
+    {
+      "title": "Ajio | Upto 70% Off On Raymond, Park Avenue & Parx Clothing. Shirts : Trousers : Tshirts : Jeans : Women : . Odomos Universal Liquid Vaporiser 45ml X Pack Of 6 259",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0982DRKF9?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T14:37:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0982DRKF9.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0982DRKF9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0982DRKF9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Arrow Men's Tailored Fit Ceremonial Three Piece Suit 4,799",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08ZNM423Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08ZNM423Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "99",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DK4WF1XP?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T13:36:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DK4WF1XP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DK4WF1XP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DK4WF1XP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
