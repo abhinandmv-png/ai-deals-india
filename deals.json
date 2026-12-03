@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T05:08:12Z",
+  "updated_at": "2026-12-03T05:22:05Z",
   "deals": [
+    {
+      "title": "Crompton Amica Pro 15L | @7209",
+      "price": 7209,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D62M6S8N?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T05:22:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515398.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D62M6S8N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D62M6S8N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "AJIO Grab : Upto 85% Off On Jack & Jones Clothing. Master Link : T-Shirts : Shirts : Jeans : Sweatshirts & Sweaters : Jackets : Shorts : Trackpants : Trousers : #ajio Park Avenue Ultimate Grooming Kit 9in1 Combo Grooming",
       "price": 765,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FPDLT1CC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FPDLT1CC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "United Colors of Benetton Lunch Bag at Rs.299.",
-      "price": 299,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GWDRJ59C?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T01:40:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514277.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GWDRJ59C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GWDRJ59C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
