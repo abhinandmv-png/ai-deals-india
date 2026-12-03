@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T12:07:13Z",
+  "updated_at": "2026-12-03T12:22:12Z",
   "deals": [
+    {
+      "title": "🔥🔥 6,149₹ Coupon + Bank Offer AO Smith Geyser 15 Litre 5 Star Rating (BEE) | Powerful 2KW Heating",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C5MXF7GF?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T12:22:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515472.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C5MXF7GF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C5MXF7GF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 699₹ Tygot 3366 Aluminum Tripod (55-Inch), Universal Lightweight Tripod",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FC2JN9DQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FC2JN9DQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥💥💥 1609 Puma Men's Voltstride Running Shoe",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D8ZTXW9F?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T11:22:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514354.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D8ZTXW9F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D8ZTXW9F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
