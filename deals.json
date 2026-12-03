@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T00:51:58Z",
+  "updated_at": "2026-12-03T01:07:00Z",
   "deals": [
+    {
+      "title": "Parachute Advansed Anti-Dandruff Shampoo,650 ml,at Rs.260.",
+      "price": 260,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GQVC8MPD?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T01:06:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515369.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQVC8MPD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GQVC8MPD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Solimo Stainless Steel Insulated Cola Bottle (1000ml) at Rs.511.",
       "price": 511,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DMLX3TW5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DMLX3TW5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Crompton Arno Plus 15L 5‑Star Storage Water Heater 6,363",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H5X3KJT7?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T17:14:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H5X3KJT7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H5X3KJT7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H5X3KJT7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
