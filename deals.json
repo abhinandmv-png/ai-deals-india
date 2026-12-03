@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T11:52:42Z",
+  "updated_at": "2026-12-03T12:07:13Z",
   "deals": [
+    {
+      "title": "🔥🔥 699₹ Tygot 3366 Aluminum Tripod (55-Inch), Universal Lightweight Tripod",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08MCDZH1G?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T12:07:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515471.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08MCDZH1G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08MCDZH1G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot at ₹50",
       "price": 50,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D8ZTXW9F.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D8ZTXW9F.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Nine West Women’s Floral Dial Strap Watch 1089",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08TB2QQ57?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T10:52:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514351.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08TB2QQ57.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08TB2QQ57.01.LZZZZZZZ.jpg"
       ]
     }
   ]
