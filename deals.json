@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T01:37:09Z",
+  "updated_at": "2026-12-03T01:37:17Z",
   "deals": [
+    {
+      "title": "Consistent Voltedge 450W Power Supply, ATX Desktop SMPS at Rs.699.",
+      "price": 699,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GNMF2331?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T01:37:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515373.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GNMF2331.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GNMF2331.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Multi-Functional Baby Walker at Rs.1499.",
       "price": 1499,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHF1RMLK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHF1RMLK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "199",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DDCN3DSM?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T17:59:23Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DDCN3DSM.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DDCN3DSM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DDCN3DSM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
