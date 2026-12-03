@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T08:08:07Z",
+  "updated_at": "2026-12-03T09:37:09Z",
   "deals": [
+    {
+      "title": "1747",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08X3PNJWQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T09:37:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515437.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08X3PNJWQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08X3PNJWQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Mac Mini M6 at 84740* *Pay with HDFC/SBI/AXIS Credit Card No Cost EMI LOWEST PRICE TILL NOW",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09PBR3H44.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09PBR3H44.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 Havells BLDC Ceiling Fan 1200 mm at 2,111.",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D8YR7RS5?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T07:37:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514320.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D8YR7RS5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D8YR7RS5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
