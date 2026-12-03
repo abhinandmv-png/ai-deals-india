@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T18:07:14Z",
+  "updated_at": "2026-12-03T18:07:27Z",
   "deals": [
+    {
+      "title": "103",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FJG93QQC?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T18:07:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FJG93QQC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FJG93QQC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FJG93QQC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Puma Men's Milescend Sneaker 1314",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07TKYR188.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07TKYR188.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". French Connection Steel Women Watch 1,370",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FHWR6TGG?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T18:32:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FHWR6TGG.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FHWR6TGG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FHWR6TGG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
