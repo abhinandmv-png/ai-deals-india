@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T13:07:13Z",
+  "updated_at": "2026-12-03T13:07:25Z",
   "deals": [
+    {
+      "title": ". HP K270 Wireless Keyboard 699₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DXPHFMLX?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T13:07:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DXPHFMLX.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DXPHFMLX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DXPHFMLX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 225₹ Crompton Laser Ray Smile 1 Feet 5W LED Batten | Pack of 2",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FCFYKHHD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FCFYKHHD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Reebok Men's Running Shoes FLYLITE Vital M Sports Shoe 1620",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FMCYY2MF?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T13:07:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514370.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FMCYY2MF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FMCYY2MF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
