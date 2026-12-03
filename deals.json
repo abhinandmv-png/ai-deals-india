@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T06:37:11Z",
+  "updated_at": "2026-12-03T06:52:06Z",
   "deals": [
+    {
+      "title": "₹99 :",
+      "price": 99,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FN47XDZR?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T06:52:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515413.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FN47XDZR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FN47XDZR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "UP TO 81% Off Hrx By Hrithik Roshan Jackets Mens - Womens - Lavie Sport 47cm Osprey 28 litres Laptop Backpack at Rs.602",
       "price": 602,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FM38MRWL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FM38MRWL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@2999",
-      "price": 2999,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HFW89379?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T03:51:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514289.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HFW89379.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HFW89379.01.LZZZZZZZ.jpg"
       ]
     }
   ]
