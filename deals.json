@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T17:22:13Z",
+  "updated_at": "2026-12-03T17:23:17Z",
   "deals": [
+    {
+      "title": "LuvLap Baby Girls Pyjama Set @190.",
+      "price": 190,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FSKVPCSS?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T17:23:17Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0FSKVPCSS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FSKVPCSS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FSKVPCSS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "3400",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09CY48D6Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09CY48D6Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "61",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FSS7FJ5L?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T15:46:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FSS7FJ5L.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FSS7FJ5L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FSS7FJ5L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
