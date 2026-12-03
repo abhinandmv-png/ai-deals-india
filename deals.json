@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T12:22:52Z",
+  "updated_at": "2026-12-03T12:52:13Z",
   "deals": [
+    {
+      "title": "1799",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D5V3VFDM?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T12:52:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515478.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D5V3VFDM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D5V3VFDM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Grab 🔥 4,479₹ Lee Cooper Chronograph Black Round Dial Men's Watch",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HH9P5PWY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HH9P5PWY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra Loot : Flat 70-72% Off On GAP Clothing. Men : Women : Girls : Boys : . RR Signature JWALA QUARTZ Room Heater 800W 1049",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "72% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DMT832TZ?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T12:07:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DMT832TZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DMT832TZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DMT832TZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
