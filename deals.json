@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T18:07:27Z",
+  "updated_at": "2026-12-03T18:22:15Z",
   "deals": [
+    {
+      "title": "240",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DTPXNTM8?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T18:22:15Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DTPXNTM8.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DTPXNTM8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DTPXNTM8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "103",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DFMQCGT1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DFMQCGT1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "239",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07TKYR188?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T18:47:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07TKYR188.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07TKYR188.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07TKYR188.01.LZZZZZZZ.jpg"
       ]
     }
   ]
