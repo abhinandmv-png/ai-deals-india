@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T05:22:05Z",
+  "updated_at": "2026-12-03T05:37:54Z",
   "deals": [
+    {
+      "title": "Jam & Honey Boys Co-ord set at 191.",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H2PW7WKN?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T05:37:54Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0H2PW7WKN.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H2PW7WKN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H2PW7WKN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Crompton Amica Pro 15L | @7209",
       "price": 7209,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GQHC62DG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GQHC62DG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Trajectory® Travel Neck Pillow at arms.239.",
-      "price": null,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FPDLT1CC?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T01:40:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514278.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FPDLT1CC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FPDLT1CC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
