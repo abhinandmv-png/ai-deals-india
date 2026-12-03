@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T04:07:04Z",
+  "updated_at": "2026-12-03T04:22:00Z",
   "deals": [
+    {
+      "title": "Axe Dark Temptation Deodorant, 215ml @79. Buy Max Qty :",
+      "price": 79,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09268KD7J?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T04:22:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09268KD7J.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09268KD7J.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09268KD7J.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pack of 3 402 : Regular price -- 2500₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HGGMT747.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HGGMT747.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "79",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DX79RV1L?tag=premiumde066c-21",
-      "posted_at": "2026-11-26T18:55:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DX79RV1L.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DX79RV1L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DX79RV1L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
