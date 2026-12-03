@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T09:52:11Z",
+  "updated_at": "2026-12-03T10:07:07Z",
   "deals": [
+    {
+      "title": "25",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GZF5527P?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T10:07:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GZF5527P.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GZF5527P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GZF5527P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Puma Men Calit Running Shoe at 1686 Other colour costs more 🔥",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F5BGTXGG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F5BGTXGG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Dr Trust Weighing Scale at Rs.599",
-      "price": 599,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HGDRCVNK?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T08:06:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514324.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HGDRCVNK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HGDRCVNK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
