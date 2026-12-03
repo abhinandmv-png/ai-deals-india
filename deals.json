@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-03T11:07:08Z",
+  "updated_at": "2026-12-03T11:22:08Z",
   "deals": [
+    {
+      "title": "224 🔥🔥 2040 Coupon Havells 1200mm Ambrose Energy Saving High Speed Ceiling Fan",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CSMZBLWJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-03T11:22:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515459.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CSMZBLWJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CSMZBLWJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Fastrack Xtreme S Rugged Smart Watch with 1.93\" AMOLED Square Display 2,037",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CYSZ58GB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CYSZ58GB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Armani Exchange A|X Chronograph Watch @9,070.",
-      "price": 9070,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DSBRF8HY?tag=premiumde066c-21",
-      "posted_at": "2026-11-27T09:52:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514338.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DSBRF8HY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DSBRF8HY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
