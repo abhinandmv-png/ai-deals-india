@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T13:33:16Z",
+  "updated_at": "2026-12-04T13:38:21Z",
   "deals": [
+    {
+      "title": "Cetaphil Oily Skin Cleanser 236ml at Rs.804 Coupon : DERMAGLOW15 Bigmuscles Nutrition Premium Gold Whey [1Kg, Rich Chocolate] at Rs.1511",
+      "price": 804,
+      "original_price": 1511,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B084H8LWC3?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T13:38:21Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B084H8LWC3.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B084H8LWC3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B084H8LWC3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "289",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09VGNLG6Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09VGNLG6Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "100",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01CFS5U5O?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T09:56:39Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B01CFS5U5O.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01CFS5U5O.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01CFS5U5O.01.LZZZZZZZ.jpg"
       ]
     }
   ]
