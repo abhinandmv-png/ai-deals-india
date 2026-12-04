@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T12:18:06Z",
+  "updated_at": "2026-12-04T12:18:17Z",
   "deals": [
+    {
+      "title": ". ONEPLUS Nord Buds 3R 1,631₹ Apply Coupon : ONEPLUS13 . Lavie Women's Eira Bow Crush Envelope Clutch 549 Apply 5% Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C77GNKWW?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T12:18:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C77GNKWW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C77GNKWW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C77GNKWW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". French Connection FCUK Escarp Quartz 1,821",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HJBCGNFM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HJBCGNFM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "561",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07SFR68Y3?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T08:08:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514518.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07SFR68Y3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07SFR68Y3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
