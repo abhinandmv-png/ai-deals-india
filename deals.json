@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T09:27:20Z",
+  "updated_at": "2026-12-04T09:57:55Z",
   "deals": [
+    {
+      "title": "Treo By Milton Lyon Glass Set Of 6, 265 ml @174.",
+      "price": 174,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07P8MXV2C?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T09:57:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515694.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07P8MXV2C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07P8MXV2C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🪙 24 KT GOLD Grab LOWER THAN MARKET WHP Jewellers 24kt (999) 1 gram at Rs.12705 Pay Using SBi Credit/Debit Cards to get 750 Discount + 500 Cashback 👉",
       "price": 12705,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HBB6W6GQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HBB6W6GQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "LOOT Deal 🔥 The Souled Store Clogs Size: 6 & 7",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GZQ1M3ST?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T04:53:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514499.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GZQ1M3ST.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GZQ1M3ST.01.LZZZZZZZ.jpg"
       ]
     }
   ]
