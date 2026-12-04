@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T00:53:30Z",
+  "updated_at": "2026-12-04T01:07:19Z",
   "deals": [
+    {
+      "title": "Axe Gold Temptation Bodyspray For Men 150 ml, Pack of 2 at Rs. 201.",
+      "price": 201,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DVT7C7KG?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T01:07:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515602.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DVT7C7KG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DVT7C7KG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Upto 78% Off On Rare Rabbit Clothing. Jeans : Tshirts : Jackets : Sweatshirts : Sweaters : Trousers : Shirts : Shorts : Trackpants : Shoes : London Fog Analog Watch for Women at Rs.899.",
       "price": 899,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BTPSW1WM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BTPSW1WM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Novel 99% Pure Water Baby Wipes 80 Wipes x Pack of 5 (400 Wipes) at Rs.321.",
-      "price": 321,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CB3DB5QJ?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T01:32:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CB3DB5QJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CB3DB5QJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CB3DB5QJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
