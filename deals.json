@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T03:08:11Z",
+  "updated_at": "2026-12-04T03:23:18Z",
   "deals": [
+    {
+      "title": "Van Heusen Men Blazer @2519.",
+      "price": 2519,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HPFFKHQ2?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T03:23:18Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0HPFFKHQ2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HPFFKHQ2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HPFFKHQ2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "American Tourister Polyester Harp Duffle Bag 52 Cm @ Rs.719",
       "price": 719,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CMF25TKG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CMF25TKG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Himalaya Baby Pants Diaper, Size XXL, 44 Count @511",
-      "price": 511,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H6BHM738?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T03:16:03Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0H6BHM738.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H6BHM738.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H6BHM738.01.LZZZZZZZ.jpg"
       ]
     }
   ]
