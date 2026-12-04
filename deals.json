@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T02:08:10Z",
+  "updated_at": "2026-12-04T02:52:56Z",
   "deals": [
+    {
+      "title": "UNITED COLORS Of BENETTON 25L Laptop Bag @659",
+      "price": 659,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CHS75QYV?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T02:52:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515618.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CHS75QYV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CHS75QYV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "**HRX Icon 3Pc Suitcase Set at Rs.3399.** **",
       "price": 3399,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D9YMT9KM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D9YMT9KM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "59% Off : Dabur Gulabari Shower Gel, 250 ml @89",
-      "price": 89,
-      "original_price": 217,
-      "category": "Shopping",
-      "badge": "59% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CJLY8XS3?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T02:59:15Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0CJLY8XS3.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CJLY8XS3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CJLY8XS3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
