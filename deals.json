@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T09:57:55Z",
+  "updated_at": "2026-12-04T10:12:21Z",
   "deals": [
+    {
+      "title": "9",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HG5G3YZ9?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T10:12:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HG5G3YZ9.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HG5G3YZ9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HG5G3YZ9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Treo By Milton Lyon Glass Set Of 6, 265 ml @174.",
       "price": 174,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FN4TPX19.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FN4TPX19.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AJIO : Black Friday Sale Upto 85% Off On Clothing Men's Fashion Jack & Jones - USPA - Ra re Rabbit - Pepe Jeans - Women's Fashion Sassafras & Street 9 - Tokyo Talkies - Lulu & Sky - Max - Pantaloons - Haier Smart Choice ",
-      "price": 12890,
-      "original_price": 85933,
-      "category": "Fashion",
-      "badge": "85% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HBB6W6GQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T05:25:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514502.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HBB6W6GQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HBB6W6GQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
