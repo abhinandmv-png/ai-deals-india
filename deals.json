@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T11:12:35Z",
+  "updated_at": "2026-12-04T11:27:23Z",
   "deals": [
+    {
+      "title": ". Aristocrat Comet Unisex Cabin Trolley Bag 1166 Apply Coupon : EORSLTA15 . Lavie Women's Ellen Colourblock Horizantal Cross Body Sling Bag 799₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F23WNRYP?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T11:27:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515716.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F23WNRYP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F23WNRYP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". DANIEL KLEIN Analog Blue Dial Women's Leather Watch 1,035₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H9L3H1D1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H9L3H1D1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "399",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GSX7G6HT?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T06:38:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514509.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GSX7G6HT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GSX7G6HT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
