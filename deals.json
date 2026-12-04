@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T13:48:16Z",
+  "updated_at": "2026-12-04T16:03:12Z",
   "deals": [
+    {
+      "title": ". Sparx Men's Sx0738g Sneaker 🔥 969₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BC8W1SN8?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T16:03:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515770.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BC8W1SN8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BC8W1SN8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Arrow Sport Solid Polo T Shirt for Men 703₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H4ZJHRHB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H4ZJHRHB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "ADORA Teddy Soft Toy Cute Plush Teddy Bear with Hoodie at 180",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FTVFG95C?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T10:08:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FTVFG95C.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FTVFG95C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FTVFG95C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
