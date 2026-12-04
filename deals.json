@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T13:33:04Z",
+  "updated_at": "2026-12-04T13:33:16Z",
   "deals": [
+    {
+      "title": "289",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H6N1H6M6?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T13:33:15Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515747.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H6N1H6M6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H6N1H6M6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Maybelline New York Fit Me Spot Rescue Concealer 25 489",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01CFS5U5O.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01CFS5U5O.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@4199",
-      "price": 4199,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F544FHF6?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T09:54:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514534.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F544FHF6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F544FHF6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
