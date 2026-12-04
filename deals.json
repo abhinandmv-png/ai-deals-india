@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T06:59:11Z",
+  "updated_at": "2026-12-04T07:10:41Z",
   "deals": [
+    {
+      "title": "boAt FlexiCharge with 4-in-1 Cable at 299.",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GZWD7LF9?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T07:10:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GZWD7LF9.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GZWD7LF9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GZWD7LF9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Reebok Men’s Running Shoes for ₹881 Regular Price ₹1,400+",
       "price": 881,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DBVWQRS2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DBVWQRS2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply ₹700 Coupon] Tribit FlyBuds C3 Noise Cancelling Wireless Earbuds, at Rs.4599.",
-      "price": 4599,
-      "original_price": 4599,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H1DCLB4Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T03:47:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514485.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H1DCLB4Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H1DCLB4Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
