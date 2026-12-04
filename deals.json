@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T01:07:19Z",
+  "updated_at": "2026-12-04T01:22:20Z",
   "deals": [
+    {
+      "title": "Philips 4-Watt Candle(Cool White, Pack of 3) at Rs.285.",
+      "price": 285,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B086GXKP64?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T01:22:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515603.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B086GXKP64.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B086GXKP64.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Axe Gold Temptation Bodyspray For Men 150 ml, Pack of 2 at Rs. 201.",
       "price": 201,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F4DPL9SD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F4DPL9SD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Fastrack Reflex Nitro with Revolutionary ATS Chipset at Rs.2495.",
-      "price": 2495,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BTPSW1WM?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T01:32:22Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514466.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BTPSW1WM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BTPSW1WM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
