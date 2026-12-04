@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T11:48:06Z",
+  "updated_at": "2026-12-04T12:18:06Z",
   "deals": [
+    {
+      "title": ". French Connection FCUK Escarp Quartz 1,821",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GQGF7DJF?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T12:18:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515731.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQGF7DJF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GQGF7DJF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Google Pay ₹200 Cashback Offer Add Your Master Credit Card > Do Tap & Pay Txn > Get ₹50 Instant Cashback > Valid 4 Times Per Account > Min Txn ₹200 Valid for All Users . Safari Torque 37L Casual Printed Backpack 838₹",
       "price": 200,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07SFR68Y3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07SFR68Y3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Fridge Storage Box at Rs.104",
-      "price": 104,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DBHBC7JC?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T07:53:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DBHBC7JC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DBHBC7JC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DBHBC7JC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
