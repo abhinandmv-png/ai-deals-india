@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T17:03:12Z",
+  "updated_at": "2026-12-04T17:03:22Z",
   "deals": [
+    {
+      "title": ". Preethi Boltz 1000W Mixer Grinder 5999",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08N6DZ668?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T17:03:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B08N6DZ668.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08N6DZ668.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08N6DZ668.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1367",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07S8PXYVH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07S8PXYVH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "454",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HG5S12GP?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T10:56:41Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0HG5S12GP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HG5S12GP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HG5S12GP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
