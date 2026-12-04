@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T11:43:55Z",
+  "updated_at": "2026-12-04T11:44:57Z",
   "deals": [
+    {
+      "title": "Myntra Loot : Upto 90% Off On Women's Clothing. Tokyo Talkies : Pluss : Sassafras : Style Quotient : DressBerry : HRX : Roadster : Berrylush : . Calvin Klein Modern Analog Black Dial Men's Watch 5040",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09S5H8KC7?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T11:44:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09S5H8KC7.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09S5H8KC7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09S5H8KC7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Adidas Samba for ₹4,200 With ICICI Card Apply Coupon : EPIC15 More : Puma Dezyphr Sneaker for ₹2,262 Puma Rebound Retro Leather Sneaker for ₹2,344 Coupon : EPIC10 499",
       "price": 4200,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F6YJZSL9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F6YJZSL9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Olay Regenerist Retinol Night Cream 50g for ₹624.",
-      "price": 624,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08698TW6X?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T06:53:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08698TW6X.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08698TW6X.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08698TW6X.01.LZZZZZZZ.jpg"
       ]
     }
   ]
