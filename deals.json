@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T11:12:19Z",
+  "updated_at": "2026-12-04T11:12:35Z",
   "deals": [
+    {
+      "title": ". DANIEL KLEIN Analog Blue Dial Women's Leather Watch 1,035₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07V56JHDX?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T11:12:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515714.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07V56JHDX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07V56JHDX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "5 :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GSX7G6HT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GSX7G6HT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Havells Fabia Slim 10L Horizontal Right Storage Water Heater(Geyser)|Faster Heating|Safer to use|Saves electricity|Anti Rust Tank|Incoloy Element|7 Year Tank Warranty| Free Installation & Flexi Pipes ₹8111 Apply coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FBLW1946?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T06:23:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514508.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FBLW1946.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FBLW1946.01.LZZZZZZZ.jpg"
       ]
     }
   ]
