@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T11:44:57Z",
+  "updated_at": "2026-12-04T11:48:06Z",
   "deals": [
+    {
+      "title": ". Google Pay ₹200 Cashback Offer Add Your Master Credit Card > Do Tap & Pay Txn > Get ₹50 Instant Cashback > Valid 4 Times Per Account > Min Txn ₹200 Valid for All Users . Safari Torque 37L Casual Printed Backpack 838₹",
+      "price": 200,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B097B37JDH?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T11:48:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515729.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B097B37JDH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B097B37JDH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Upto 90% Off On Women's Clothing. Tokyo Talkies : Pluss : Sassafras : Style Quotient : DressBerry : HRX : Roadster : Berrylush : . Calvin Klein Modern Analog Black Dial Men's Watch 5040",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DBHBC7JC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DBHBC7JC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Gap Men Pullover Sweater at 539/",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F6YJZSL9?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T06:53:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514512.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F6YJZSL9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F6YJZSL9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
