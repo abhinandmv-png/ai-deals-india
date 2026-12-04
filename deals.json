@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T13:03:16Z",
+  "updated_at": "2026-12-04T13:03:26Z",
   "deals": [
+    {
+      "title": "🔥🔥 1,299₹ CADLEC CookMate 2000W Induction Cooktop for Home & Kitchen",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DP9GKKPL?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T13:03:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515741.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DP9GKKPL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DP9GKKPL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 299₹ Portronics Toad 27 Wireless Mouse, Silent Buttons, 2.4 GHz with USB Nano Dongle",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CXNSCCVW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CXNSCCVW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Looooooot 🔥 1040",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DQ7R3YVY?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T08:53:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514523.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DQ7R3YVY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DQ7R3YVY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
