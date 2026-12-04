@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T06:29:12Z",
+  "updated_at": "2026-12-04T06:59:11Z",
   "deals": [
+    {
+      "title": "Reebok Men’s Running Shoes for ₹881 Regular Price ₹1,400+",
+      "price": 881,
+      "original_price": 1400,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08TLZVTDT?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T06:59:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515659.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08TLZVTDT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08TLZVTDT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Puma Shoes upto 75% off + 20% off Apply Coupon : EPIC20 Case for iPhone 13 Pro Max @100.",
       "price": 100,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H1DCLB4Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H1DCLB4Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Coupon + Any CC Offer ] Sony ULT Field 3 Bluetooth Speaker, at Rs.10,789.",
-      "price": 10789,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DYB6KMJH?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T03:47:25Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514484.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DYB6KMJH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DYB6KMJH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
