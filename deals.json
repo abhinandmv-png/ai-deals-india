@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T12:18:17Z",
+  "updated_at": "2026-12-04T13:03:16Z",
   "deals": [
+    {
+      "title": "🔥🔥 299₹ Portronics Toad 27 Wireless Mouse, Silent Buttons, 2.4 GHz with USB Nano Dongle",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BQRPS4FQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T13:03:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515740.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BQRPS4FQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BQRPS4FQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". ONEPLUS Nord Buds 3R 1,631₹ Apply Coupon : ONEPLUS13 . Lavie Women's Eira Bow Crush Envelope Clutch 549 Apply 5% Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DQ7R3YVY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DQ7R3YVY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "iPhone 18 Pro at ₹1,54,990 Pay with AXIS/SBI/ICICI Credit Card",
-      "price": 154990,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HJBCGNFM?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T08:53:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HJBCGNFM.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HJBCGNFM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HJBCGNFM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
