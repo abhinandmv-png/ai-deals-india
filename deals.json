@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T16:33:11Z",
+  "updated_at": "2026-12-04T17:03:12Z",
   "deals": [
+    {
+      "title": "1367",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0928PLNFF?tag=premiumde066c-21",
+      "posted_at": "2026-12-04T17:03:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0928PLNFF.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0928PLNFF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0928PLNFF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Red Chief Brown Leather Sneakers for Men 900₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HG5S12GP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HG5S12GP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Himalaya Hydrating Aloe Vera Face Wash 200 ml 170₹",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F6TZBQK4?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T10:38:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514545.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F6TZBQK4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F6TZBQK4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
