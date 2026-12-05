@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T13:02:48Z",
+  "updated_at": "2026-12-05T13:17:11Z",
   "deals": [
+    {
+      "title": ". Crompton 1 HP Residential Water Pump 4299 + Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CGQ834KW?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T13:17:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CGQ834KW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CGQ834KW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CGQ834KW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Loottt fasttt💥💥💥 Loot : ZAIRA Hair Oil Applicator Comb with Refillable Reservoir – Only ₹235🤯 🎟️18% Coupon Available! ✨Refillable Liquid Reservoir for Easy Application ✨Suitable for Hair Oils, Serums & Essential Oils ",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FCFW7QB5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FCFW7QB5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "60% Off : Boroplus Gentle Baby Shampoo (200 ml) @85.",
-      "price": 85,
-      "original_price": 212,
-      "category": "Beauty",
-      "badge": "60% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H1M1R263?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T15:11:43Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0H1M1R263.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H1M1R263.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H1M1R263.01.LZZZZZZZ.jpg"
       ]
     }
   ]
