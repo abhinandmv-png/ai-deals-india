@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T08:47:09Z",
+  "updated_at": "2026-12-05T10:49:20Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 45% Off On Bonkers Corner Hoodies & Sweatshirts. 499",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "45% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00KA7VUD4?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T10:49:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515906.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00KA7VUD4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00KA7VUD4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loottt fasttt💥💥💥 Loot : Marwar Bites Mixed Dry Fruits (1kg) – Only ₹429🤯 ✨Nutritious Assorted Nuts & Dry Fruits ✨1kg Premium Mixed Dry Fruits Pack ✨Perfect for Daily Snacking & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE C",
       "price": 429,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HP5RTG8Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HP5RTG8Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Puma Men's Stride Lite Running Shoe 2340",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FBRXS68G?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T13:47:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FBRXS68G.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FBRXS68G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FBRXS68G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
