@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T05:49:19Z",
+  "updated_at": "2026-12-05T06:32:06Z",
   "deals": [
+    {
+      "title": "EVEREADY 9W LED Bulb, Pack of 10 at Rs.378 💥 Link:",
+      "price": 378,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0743BLWWD?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T06:32:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0743BLWWD.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0743BLWWD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0743BLWWD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Upto 90% Off On Roadster Clothing. Men's : Shirt : Jeans : Trousers : T-Shirt : Sweatshirt : Sweaters : Shorts : Jackets : Women's : Jeans : Trousers : T-Shirt : Top & Shirt : Dresses : Sweatshirt : Sweater",
       "price": 22240,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FP2T7VTW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FP2T7VTW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 122₹ Pond's, Detan, Face Wash, 100gm, for all Skin Types",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C6QHP7VK?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T13:08:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514572.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C6QHP7VK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C6QHP7VK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
