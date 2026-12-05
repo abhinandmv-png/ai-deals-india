@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T01:28:01Z",
+  "updated_at": "2026-12-05T01:28:09Z",
   "deals": [
+    {
+      "title": "Jam & Honey Baby Pony Push On Ride On for Kids at Rs.659.",
+      "price": 659,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DSPS7827?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T01:28:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515833.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DSPS7827.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DSPS7827.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Ambrane 20000mAh Small Pocket Size Powerbank, at Rs.1799.",
       "price": 1799,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BV23KFGY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BV23KFGY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "35",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GNYRMXHP?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T12:38:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GNYRMXHP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GNYRMXHP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GNYRMXHP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
