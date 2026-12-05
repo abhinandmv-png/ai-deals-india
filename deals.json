@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T18:47:17Z",
+  "updated_at": "2026-12-05T19:02:52Z",
   "deals": [
+    {
+      "title": "Myntra Loot : Upto 79% Off On H&M Clothing + Extra 10% Off. Apply Code : MYNHFEST Men : Women : Boys : Girls : 190",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "79% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08BP9DMCQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T19:02:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B08BP9DMCQ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08BP9DMCQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08BP9DMCQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab Apply 50% Coupon on Perfumes",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FXST3BBD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FXST3BBD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Saffola Muesli 266 Apply 50% Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CWLP15LD?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T18:29:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CWLP15LD.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CWLP15LD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CWLP15LD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
