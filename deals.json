@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T12:32:22Z",
+  "updated_at": "2026-12-05T12:32:31Z",
   "deals": [
+    {
+      "title": ".. Loottt fasttt💥💥💥 Lowest : Premium Makhana – 1Kg Only ₹699🤯 ✨Light & Crunchy Snack for Anytime Munching ✨Perfect for Roasting, Cooking & Healthy Snacking ✨1kg Pack for Daily Use Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGE",
+      "price": 699,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HSYHLMXZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T12:32:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515927.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HSYHLMXZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HSYHLMXZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 1,278₹ Aristocrat Altitude 8-Wheel Cabin Size Hard Case Trolley Bag, Brown",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B4WHRCVZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B4WHRCVZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". French Connection Sunray Gun Round Dial 1284 Apply 12% Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FHWS726S?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T14:47:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FHWS726S.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FHWS726S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FHWS726S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
