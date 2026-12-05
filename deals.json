@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T01:43:00Z",
+  "updated_at": "2026-12-05T01:43:33Z",
   "deals": [
+    {
+      "title": "Freed Fine Like Wine & Marina Bae Perfume for Women (80ml X 2) at Rs.349.",
+      "price": 349,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H8THJ623?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T01:43:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515837.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H8THJ623.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H8THJ623.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ SBI CC] Puma Mens Ultragrip Running Shoe at Rs. 1171.",
       "price": 1171,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HNT2BWYG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HNT2BWYG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "122",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FF3GYM52?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T12:54:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514569.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FF3GYM52.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FF3GYM52.01.LZZZZZZZ.jpg"
       ]
     }
   ]
