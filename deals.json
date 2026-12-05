@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-04T19:02:07Z",
+  "updated_at": "2026-12-05T00:43:05Z",
   "deals": [
+    {
+      "title": "Upto 77% Off on HE Men's Deodorants. Link: Myntra Loot: Upto 90% Off on Cahoot Men’s Clothing Link: [ SBI/AXIS CC EMI] Lenovo Smartchoice ThinkBook 14,laptop at Rs.77,740. .",
+      "price": 77740,
+      "original_price": 338000,
+      "category": "Electronics",
+      "badge": "77% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H6PW8WQC?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T00:43:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515829.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H6PW8WQC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H6PW8WQC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". ONEPLUS Nord Buds 3R 1631 Coupon : ONEPLUS13 999",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GW2JYSDR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GW2JYSDR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1822 Coupon + Bank Offer",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GGRMXMYP?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T11:39:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514558.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GGRMXMYP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GGRMXMYP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
