@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T13:32:12Z",
+  "updated_at": "2026-12-05T13:47:12Z",
   "deals": [
+    {
+      "title": ". Gesto 4W Solar Wall Light 575₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GH83BYFC?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T13:47:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GH83BYFC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GH83BYFC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GH83BYFC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "199",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FC2MC76Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FC2MC76Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 442₹ Gear Agent Graphic Printed Large Ergonomic Water Resistant Structured Backpacks .. Loottt fasttt 💥💥💥 Loot : Detergent & Dishwash Concentrate Combo (2*1L) 467 : 490 : *Add 8L Water to Make 10L *Blue For Detergent ",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HMX2JQX3?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T15:32:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514595.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HMX2JQX3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HMX2JQX3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
