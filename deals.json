@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T10:49:20Z",
+  "updated_at": "2026-12-05T11:32:08Z",
   "deals": [
+    {
+      "title": ". Kamiliantby American Tourister Small Harrier Edge 1399",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GPQNB9NF?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T11:32:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GPQNB9NF.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GPQNB9NF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GPQNB9NF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 45% Off On Bonkers Corner Hoodies & Sweatshirts. 499",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H6BNSVRK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H6BNSVRK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "98",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HP5RTG8Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T14:02:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HP5RTG8Z.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HP5RTG8Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HP5RTG8Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
