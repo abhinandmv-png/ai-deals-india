@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T18:24:10Z",
+  "updated_at": "2026-12-05T18:32:18Z",
   "deals": [
+    {
+      "title": ". Rare Rabbit Leather Sneaker 1,924 White : Black : . U.S. POLO ASSN. womens Jores Flat Sandal 1,096",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GP6S7H7R?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T18:32:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GP6S7H7R.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GP6S7H7R.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GP6S7H7R.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bosch 187 L, 3 Star, Direct-Cool Single Door Refrigerator at 13,990/- Get 3000 discount using SBI card",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BPNST6PM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BPNST6PM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥💥💥 131 400 Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09YYW56DQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T17:59:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09YYW56DQ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09YYW56DQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09YYW56DQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
