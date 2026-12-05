@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T05:02:02Z",
+  "updated_at": "2026-12-05T05:49:19Z",
   "deals": [
+    {
+      "title": "Myntra Loot : Upto 90% Off On Roadster Clothing. Men's : Shirt : Jeans : Trousers : T-Shirt : Sweatshirt : Sweaters : Shorts : Jackets : Women's : Jeans : Trousers : T-Shirt : Top & Shirt : Dresses : Sweatshirt : Sweater",
+      "price": 22240,
+      "original_price": 222400,
+      "category": "Electronics",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GHMQSFB8?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T05:49:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515855.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GHMQSFB8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GHMQSFB8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot Deal : IFB 187L 5 Star Advanced Inverter Refrigerator @13,690 • Apply ₹1000 Coupon • Apply ₹1500 Off Code at Checkout ➡️ IFBCHILLDEAL • ₹2500 Off With SBI CC",
       "price": 13690,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C6QHP7VK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C6QHP7VK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "90 Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HGR8YXGB?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T13:08:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HGR8YXGB.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HGR8YXGB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HGR8YXGB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
