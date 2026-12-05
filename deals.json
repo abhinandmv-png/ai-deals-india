@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T00:43:05Z",
+  "updated_at": "2026-12-05T00:58:00Z",
   "deals": [
+    {
+      "title": "The Indian Garage Co Men's Cotton Trucker Jacket at Rs. 714.",
+      "price": 714,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BP1DLWMX?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T00:58:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515830.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BP1DLWMX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BP1DLWMX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 77% Off on HE Men's Deodorants. Link: Myntra Loot: Upto 90% Off on Cahoot Men’s Clothing Link: [ SBI/AXIS CC EMI] Lenovo Smartchoice ThinkBook 14,laptop at Rs.77,740. .",
       "price": 77740,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FFBCK5MB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FFBCK5MB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". IFB 187L 5 Star Advanced Inverter Refrigerator 14815 Apply 1000 Coupon Apply 1250 Off Code at Checkout : BFCMIFB1250 1625 Off With HDFC / ICICI CC",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GW2JYSDR?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T12:23:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GW2JYSDR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GW2JYSDR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GW2JYSDR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
