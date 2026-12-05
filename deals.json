@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T17:33:54Z",
+  "updated_at": "2026-12-05T18:17:19Z",
   "deals": [
+    {
+      "title": "87",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07PHTMMVP?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T18:17:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07PHTMMVP.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07PHTMMVP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07PHTMMVP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "211",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FVLMC8PB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FVLMC8PB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. GRAB: Boldfit Walking Pad for Home Treadmill for Home @7999",
-      "price": 7999,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HJZVN6ZP?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T17:33:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HJZVN6ZP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HJZVN6ZP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HJZVN6ZP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
