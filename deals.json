@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-05T18:34:03Z",
+  "updated_at": "2026-12-05T18:47:17Z",
   "deals": [
+    {
+      "title": "Grab Apply 50% Coupon on Perfumes",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/A1B2FRCJYG?tag=premiumde066c-21",
+      "posted_at": "2026-12-05T18:47:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/A1B2FRCJYG.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/A1B2FRCJYG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/A1B2FRCJYG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Free Apply Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CWLP15LD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CWLP15LD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "399",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BDFWQ6L3?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T18:14:22Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0BDFWQ6L3.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BDFWQ6L3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BDFWQ6L3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
