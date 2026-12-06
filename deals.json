@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-06T04:32:25Z",
+  "updated_at": "2026-12-06T05:02:24Z",
   "deals": [
+    {
+      "title": ". TRESemme Hydra Matrix Hydrating Shampoo 580 ml 366₹",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FXSRTTFB?tag=premiumde066c-21",
+      "posted_at": "2026-12-06T05:02:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FXSRTTFB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FXSRTTFB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FXSRTTFB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". RR Signature 400 MM Pedestal Fan 2149",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D8LH326T.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D8LH326T.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply 2% Coupon] Parampara Ayurved Honey Face & Body Wash,300 ml at Rs.269.",
-      "price": 269,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09HBVC9HH?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T01:14:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514647.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09HBVC9HH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09HBVC9HH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
