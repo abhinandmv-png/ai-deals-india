@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-06T10:32:30Z",
+  "updated_at": "2026-12-06T10:47:33Z",
   "deals": [
+    {
+      "title": ". Ferro Men Brass Dial Analogue Watch 6011 . Puma Unisex-Adult Rushx Running Shoe 2407",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GSGHRSZ9?tag=premiumde066c-21",
+      "posted_at": "2026-12-06T10:47:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516104.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GSGHRSZ9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GSGHRSZ9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 1,579₹ Coupon Casio Ladies LTP-VT03BL-7BDF Analog White Dial Women",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F2TCWG8J.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F2TCWG8J.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lavie Sport 47cm Osprey 28 litres Laptop Backpack for Men & — ₹602.",
-      "price": 602,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CWR2BX1V?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T03:14:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514659.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CWR2BX1V.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CWR2BX1V.01.LZZZZZZZ.jpg"
       ]
     }
   ]
