@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-06T02:54:14Z",
+  "updated_at": "2026-12-06T04:18:01Z",
   "deals": [
+    {
+      "title": "587 Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F1MP12VP?tag=premiumde066c-21",
+      "posted_at": "2026-12-06T04:18:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516040.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F1MP12VP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F1MP12VP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Portronics Wired Optical Mouse at ₹99",
       "price": 99,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B098XR65MP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B098XR65MP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Skechers Go Run Consistent Shoes at Rs.2061",
-      "price": 2061,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F9X3759J?tag=premiumde066c-21",
-      "posted_at": "2026-11-28T19:46:23Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0F9X3759J.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F9X3759J.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F9X3759J.01.LZZZZZZZ.jpg"
       ]
     }
   ]
