@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-06T10:17:29Z",
+  "updated_at": "2026-12-06T10:32:30Z",
   "deals": [
+    {
+      "title": "🔥🔥 1,579₹ Coupon Casio Ladies LTP-VT03BL-7BDF Analog White Dial Women",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DWV3NLXY?tag=premiumde066c-21",
+      "posted_at": "2026-12-06T10:32:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516100.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DWV3NLXY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DWV3NLXY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Glen Apex LPG Gas Stove 3 Burner 3799",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CWR2BX1V.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CWR2BX1V.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Eyewearlabs OKNO Sunglasses at Rs.745.",
-      "price": 745,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09B3DPCNQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T02:44:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514655.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09B3DPCNQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09B3DPCNQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
