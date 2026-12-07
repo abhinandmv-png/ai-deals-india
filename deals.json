@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T09:47:55Z",
+  "updated_at": "2026-12-07T10:04:04Z",
   "deals": [
+    {
+      "title": "Longway 10Ltr 5 Star Rated Automatic Storage Water Heater Geyser @3,199",
+      "price": 3199,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D97RT2WK?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T10:04:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516244.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D97RT2WK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D97RT2WK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Havells 1000W Hair Dryer @599.",
       "price": 599,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07X6MKT5N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07X6MKT5N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Nirlon Kitchenware Pots and Pan 3 Layer Set Of 3 Pieces @810",
-      "price": 810,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08HQWZ14W?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T07:44:17Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514685.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08HQWZ14W.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08HQWZ14W.01.LZZZZZZZ.jpg"
       ]
     }
   ]
