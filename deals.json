@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T11:54:41Z",
+  "updated_at": "2026-12-07T12:02:59Z",
   "deals": [
+    {
+      "title": "58",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FV7RD43Q?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T12:02:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FV7RD43Q.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FV7RD43Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FV7RD43Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "**Lowest : **Eureka Forbes 700W Vacuum Cleaner at 2699.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BY4VBJD2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BY4VBJD2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GAMDIAS Aura Gc12 ARGB - Panoramic Argb Mid-tower at ₹5899",
-      "price": 5899,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FXNHNT5S?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T08:59:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514696.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FXNHNT5S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FXNHNT5S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
