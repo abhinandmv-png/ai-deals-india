@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T12:17:53Z",
+  "updated_at": "2026-12-07T12:18:06Z",
   "deals": [
+    {
+      "title": "🔥🔥 999₹ Portronics Luxcell Mini 10K Advanced 10000 mAh Nano Power Bank with 22.5W Max Output",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CS9NNS5C?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T12:18:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516267.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CS9NNS5C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CS9NNS5C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "429",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BGQF6MGK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BGQF6MGK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apply 50% Coupon on Parachute Shampoo",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GQV895L5?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T09:44:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GQV895L5.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GQV895L5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GQV895L5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
