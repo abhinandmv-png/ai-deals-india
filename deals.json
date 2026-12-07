@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T03:54:35Z",
+  "updated_at": "2026-12-07T04:32:46Z",
   "deals": [
+    {
+      "title": "Milton Insulated Inner Steel Casserole 3pcs @492",
+      "price": 492,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DZ219VL4?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T04:32:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516196.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DZ219VL4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DZ219VL4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 70% Off On Under Armour Clothing. Men: Women : **Acer Flow Wireless Mouse at Rs.399.**",
       "price": 399,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08BD7BZBG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08BD7BZBG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Larah by BOROSIL Dinner Set, (19-Pieces) @1063.",
-      "price": 1063,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07G43LZHH?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T05:29:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514675.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07G43LZHH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07G43LZHH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
