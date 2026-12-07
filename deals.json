@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T12:02:59Z",
+  "updated_at": "2026-12-07T12:03:08Z",
   "deals": [
+    {
+      "title": "🔥🔥 1,269₹ Amazon Basics Multi-Kettle Steamer 1.2L Adjustable Power Modes 600W",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F6V8QHWH?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T12:03:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516265.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F6V8QHWH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F6V8QHWH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "58",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B071ZQ2MZ1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B071ZQ2MZ1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@3704 GODOX MoveLink II M1 Compact Wireless Microphone System for Cameras & Smartphones, Black",
-      "price": 3704,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BY4VBJD2?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T09:02:28Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514698.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BY4VBJD2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BY4VBJD2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
