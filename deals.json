@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T15:21:52Z",
+  "updated_at": "2026-12-07T15:22:18Z",
   "deals": [
+    {
+      "title": "🔥🔥 548₹ ASUS AP1601 Laptop Backpack for Up to 16-Inch Laptops, 18L Capacity",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CRDRHHKR?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T15:22:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516298.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CRDRHHKR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CRDRHHKR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "One more 220",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CTH4KJWL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CTH4KJWL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Treo by Milton Opalware Aurelia Meena Dinner Set of 21 1373",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G818B3VX?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T13:21:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0G818B3VX.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G818B3VX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G818B3VX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
