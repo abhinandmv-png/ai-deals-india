@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T15:06:56Z",
+  "updated_at": "2026-12-07T15:21:44Z",
   "deals": [
+    {
+      "title": ". French Connection White Dial Automatic Women Watch 2959",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CSSMW6F4?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T15:21:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CSSMW6F4.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CSSMW6F4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CSSMW6F4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥 2089 220",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B088FLHXJX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B088FLHXJX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Acer 108cm 43 inch Ultra I Series 4K HD LED Google TV @20,749 Using Card",
-      "price": 20749,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FDW1R3WG?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T12:16:35Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0FDW1R3WG.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FDW1R3WG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FDW1R3WG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
