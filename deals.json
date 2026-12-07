@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T07:02:52Z",
+  "updated_at": "2026-12-07T07:03:00Z",
   "deals": [
+    {
+      "title": "RR Signature 1200 MM Wavia High Speed Ceiling @1667 .",
+      "price": 1667,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D5H8Z43K?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T07:03:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516219.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D5H8Z43K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D5H8Z43K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Buff Unisex UPF 50 5 Panel Go Hiking and Trekking Cap at 789",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FBKCFSKY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FBKCFSKY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Amazon Basics Memory Foam Travel Neck Pillow Combo at ₹301",
-      "price": 301,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H7X6PW4B?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T07:14:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H7X6PW4B.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H7X6PW4B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H7X6PW4B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
