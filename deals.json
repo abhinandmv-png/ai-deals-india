@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T12:47:55Z",
+  "updated_at": "2026-12-07T13:02:23Z",
   "deals": [
+    {
+      "title": "829",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09VH29PR1?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T13:02:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516273.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09VH29PR1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09VH29PR1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Grab 💥💥 1,199₹ PUMA Men's Spectrum Sneaker",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FXWWSPX5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FXWWSPX5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bajaj Bajaj MX 17 Steam Iron | 1600W at 1259/",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H8YBTV14?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T09:57:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514703.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H8YBTV14.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H8YBTV14.01.LZZZZZZZ.jpg"
       ]
     }
   ]
