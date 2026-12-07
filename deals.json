@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T16:01:38Z",
+  "updated_at": "2026-12-07T16:01:51Z",
   "deals": [
+    {
+      "title": ". adidas Men's Textile Quid-PRO Running Shoes 2106",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CKYNK849?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T16:01:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CKYNK849.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CKYNK849.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CKYNK849.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Studds Thunder Full Face Helmet 1,296₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HT39WNNJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HT39WNNJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥 1,457₹ RR SIGNATURE NEOAIR DECO Ceiling Fan 1200 MM [SPARKLE WHITE]",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FC2NZ8PC?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T14:21:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514739.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FC2NZ8PC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FC2NZ8PC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
