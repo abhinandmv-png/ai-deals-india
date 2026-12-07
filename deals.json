@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T06:17:45Z",
+  "updated_at": "2026-12-07T06:24:36Z",
   "deals": [
+    {
+      "title": "Fortune Basmati Rice 5 KG at Rs.412",
+      "price": 412,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00YGMM2MM?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T06:24:35Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B00YGMM2MM.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00YGMM2MM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00YGMM2MM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot 366 Pack of 6",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HK7Y7BYQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HK7Y7BYQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Foldable 5-Step Ladder at 882",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D1MMF994?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T05:59:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0D1MMF994.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D1MMF994.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D1MMF994.01.LZZZZZZZ.jpg"
       ]
     }
   ]
