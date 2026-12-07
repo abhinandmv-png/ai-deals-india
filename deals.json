@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T15:48:11Z",
+  "updated_at": "2026-12-07T16:01:25Z",
   "deals": [
+    {
+      "title": ". Himalaya Natural Glow Rose Face Serum 30ml 175₹",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DDQ83Z1Z?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T16:01:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DDQ83Z1Z.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DDQ83Z1Z.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DDQ83Z1Z.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 75% Off : Raymond & Park Avenue Blazers & Suits. Park Avenue : Suits : Blazers : Raymond : Suits : Blazers : Peter England : Arrow : Van Heusen : Allen Solly : Color Plus : Louis Philippe : Blackberry : Killer : Tur",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BXL7W5SP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BXL7W5SP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "64% Off : Dove Hydration Boost Serum Body Wash, 300 ML @ Rs.199",
-      "price": 199,
-      "original_price": 553,
-      "category": "Beauty",
-      "badge": "64% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FKH56184?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T14:01:34Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0FKH56184.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FKH56184.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FKH56184.01.LZZZZZZZ.jpg"
       ]
     }
   ]
