@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T12:03:08Z",
+  "updated_at": "2026-12-07T12:17:53Z",
   "deals": [
+    {
+      "title": "429",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CQRNWJM2?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T12:17:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516266.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CQRNWJM2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CQRNWJM2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 1,269₹ Amazon Basics Multi-Kettle Steamer 1.2L Adjustable Power Modes 600W",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GQV895L5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GQV895L5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Secret Temptation Te Amo Aqua Perfume Body Spray for Women 120 ml @100",
-      "price": 100,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B071ZQ2MZ1?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T09:26:57Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B071ZQ2MZ1.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B071ZQ2MZ1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B071ZQ2MZ1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
