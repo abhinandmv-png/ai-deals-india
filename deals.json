@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T09:39:39Z",
+  "updated_at": "2026-12-07T09:47:55Z",
   "deals": [
+    {
+      "title": "Havells 1000W Hair Dryer @599.",
+      "price": 599,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H5L55GJY?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T09:47:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516237.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H5L55GJY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H5L55GJY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Sony HT-S20R Real 5.1ch Dolby Digital Soundbar at ₹15,788 with bank offer",
       "price": 15788,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08HQWZ14W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08HQWZ14W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "RR Signature 1200mm Designer High Speed Ceiling Fan @ 1,423",
-      "price": 1423,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CP42JSBF?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T07:44:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514684.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CP42JSBF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CP42JSBF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
