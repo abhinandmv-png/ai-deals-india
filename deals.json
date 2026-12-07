@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T15:36:43Z",
+  "updated_at": "2026-12-07T15:48:11Z",
   "deals": [
+    {
+      "title": "Upto 75% Off : Raymond & Park Avenue Blazers & Suits. Park Avenue : Suits : Blazers : Raymond : Suits : Blazers : Peter England : Arrow : Van Heusen : Allen Solly : Color Plus : Louis Philippe : Blackberry : Killer : Tur",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "75% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CGX69BFY?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T15:48:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516305.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CGX69BFY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CGX69BFY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥💥 1,999₹ . Arrow Men Business Suit Pants Set 5599",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FKH56184.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FKH56184.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Dove Deep Repair Treatment Hair Mask 300ml at 356",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CNXZ6LHW?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T13:46:33Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0CNXZ6LHW.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CNXZ6LHW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CNXZ6LHW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
