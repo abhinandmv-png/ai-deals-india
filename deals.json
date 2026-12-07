@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T13:02:23Z",
+  "updated_at": "2026-12-07T13:23:31Z",
   "deals": [
+    {
+      "title": "129",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H6KF41LC?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T13:23:31Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0H6KF41LC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H6KF41LC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H6KF41LC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "829",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DG5Y5KZ1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DG5Y5KZ1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Treo By Milton Whiskey Glass Set Of 6 @321",
-      "price": 321,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FXWWSPX5?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T09:57:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FXWWSPX5.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FXWWSPX5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FXWWSPX5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
