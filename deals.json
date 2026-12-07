@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T14:02:23Z",
+  "updated_at": "2026-12-07T14:17:25Z",
   "deals": [
+    {
+      "title": ". Wonderchef Nutri-blend Activ Mixer Grinder Blender Smoothie Maker 500W 1,799₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CRVSFL3T?tag=premiumde066c-21",
+      "posted_at": "2026-12-07T14:17:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516284.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CRVSFL3T.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CRVSFL3T.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "396",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BSV42486.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BSV42486.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "182",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GX64XSBK?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T11:12:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514716.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GX64XSBK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GX64XSBK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
