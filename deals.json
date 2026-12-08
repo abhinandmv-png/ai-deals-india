@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T01:01:31Z",
+  "updated_at": "2026-12-08T02:31:31Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 30% Off On Nike Air Jordan. Men : Women : Grab @397 Other sizes costs more🔥",
+      "price": 397,
+      "original_price": 567,
+      "category": "Shopping",
+      "badge": "30% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H4Z84BWF?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T02:31:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516364.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H4Z84BWF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H4Z84BWF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Red Tape Lifestyle Casual Shoes for Men at Rs.965.",
       "price": 965,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DHLBLFXQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DHLBLFXQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Haier 325L Triple Inverter Double Door Bottom Mount Refrigerator 33,990 4,000 Off With HDFC CC",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H34P66XV?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T15:36:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H34P66XV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H34P66XV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H34P66XV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
