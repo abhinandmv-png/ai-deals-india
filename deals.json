@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-07T18:46:31Z",
+  "updated_at": "2026-12-08T00:31:31Z",
   "deals": [
+    {
+      "title": "boAt Newly Launched Ultima Regal Smart Watch at Rs.2013.",
+      "price": 2013,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DFLNMPK7?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T00:31:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516353.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DFLNMPK7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DFLNMPK7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Upto 60% Off On Premium Watches + Extra 20% Off + 10% Bank Discount. Apply Code : TIME2SAVE 10% Off With ICICI/Kotak/Yes Bank Credit Card LOOOT 🔥🔥 905 Reg: 3499 Google 45W USB-C Power Charger",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B093XCZ9TP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B093XCZ9TP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "149",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GJ5W7HG7?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T14:51:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GJ5W7HG7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GJ5W7HG7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GJ5W7HG7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
