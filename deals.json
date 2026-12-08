@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T15:38:28Z",
+  "updated_at": "2026-12-08T15:38:37Z",
   "deals": [
+    {
+      "title": "Grab 💥 349₹ Ant Master10 Full Size Wired Combo Keyboard and Mouse",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FH25BLFV?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T15:38:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516484.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FH25BLFV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FH25BLFV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Havells FAB BLDC LED Ceiling Fan 1200MM 3670",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DXBV371N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DXBV371N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Prestige PRWO 1.8 Liters Red Colour Rice Cooker at 2095",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B083KGRPZF?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T05:23:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514829.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B083KGRPZF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B083KGRPZF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
