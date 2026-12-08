@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T04:01:35Z",
+  "updated_at": "2026-12-08T04:01:49Z",
   "deals": [
+    {
+      "title": "SNITCH Blink Cabin Size Grey Polycarbonate Hard Travel Suitcase 🔥 @1699",
+      "price": 1699,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GY1H39BM?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T04:01:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516377.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GY1H39BM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GY1H39BM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥🔥 SNITCH Rubik Laptop Cabin Size Off White Polycarbonate Hard Travel Suitcase @2999",
       "price": 2999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CKVW61BH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CKVW61BH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Upto 76% Off On Guess Clothing. Handbags: 99",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "76% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GV1STQZN?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T16:51:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GV1STQZN.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GV1STQZN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GV1STQZN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
