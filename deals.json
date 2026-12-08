@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T03:46:34Z",
+  "updated_at": "2026-12-08T04:01:35Z",
   "deals": [
+    {
+      "title": "Grab 🔥🔥 SNITCH Rubik Laptop Cabin Size Off White Polycarbonate Hard Travel Suitcase @2999",
+      "price": 2999,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GY145CCD?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T04:01:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516375.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GY145CCD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GY145CCD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Sukun Mens Slippers at Rs.403.",
       "price": 403,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GV1STQZN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GV1STQZN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". VLCC Gold Facial Kit, 60gm 🔥 187₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B006LXBTMI?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T16:06:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B006LXBTMI.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B006LXBTMI.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B006LXBTMI.01.LZZZZZZZ.jpg"
       ]
     }
   ]
