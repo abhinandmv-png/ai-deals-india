@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T00:31:31Z",
+  "updated_at": "2026-12-08T00:31:39Z",
   "deals": [
+    {
+      "title": "Zilka Air Quality Monitor at Rs.999.",
+      "price": 999,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FQJBV8Q8?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T00:31:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516354.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FQJBV8Q8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FQJBV8Q8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "boAt Newly Launched Ultima Regal Smart Watch at Rs.2013.",
       "price": 2013,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01H6KS8AK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01H6KS8AK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 399₹ LENSKART BLU | Zero Power Blue Cut Computer Glasses | Anti Glare, Lightweight & Blocks Harmful Rays",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B093XCZ9TP?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T14:51:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514746.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B093XCZ9TP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B093XCZ9TP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
