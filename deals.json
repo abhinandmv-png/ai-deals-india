@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T00:31:39Z",
+  "updated_at": "2026-12-08T00:46:30Z",
   "deals": [
+    {
+      "title": "Avantika Fashion Women's Saree With Blouse at Rs.499.",
+      "price": 499,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F1385NBF?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T00:46:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516355.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F1385NBF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F1385NBF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Zilka Air Quality Monitor at Rs.999.",
       "price": 999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DWLY6NBJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DWLY6NBJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Riya Creator Eau De Parfum 100ml 282₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01H6KS8AK?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T15:06:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B01H6KS8AK.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01H6KS8AK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01H6KS8AK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
