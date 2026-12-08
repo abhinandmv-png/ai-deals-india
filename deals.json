@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T13:24:12Z",
+  "updated_at": "2026-12-08T13:38:28Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 90% Off On Kook N Keech Clothing. Men’s : Women’s : .. Loottt fasttt💥💥💥 Loot : Shoe Cleaning Kit with Brush – Only ₹197🤯 🎟️26% Coupon Available! ✨Easy-to-Use Sneaker Cleaning Kit ✨Suitable for White Shoes, ",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07HRJMNH4?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T13:38:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516463.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07HRJMNH4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07HRJMNH4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "279",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHJFXZFW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHJFXZFW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "RR Signature OPUL AIR 1200mm BLDC Underlight Ceiling Fan at Rs.**3,252**.",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H3CC4K48?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T03:53:14Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H3CC4K48.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H3CC4K48.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H3CC4K48.01.LZZZZZZZ.jpg"
       ]
     }
   ]
