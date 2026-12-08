@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T10:01:40Z",
+  "updated_at": "2026-12-08T10:16:44Z",
   "deals": [
+    {
+      "title": ". boAt 20000 mAh 35W Power Bank 1,899 349",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08D5ZLRCD?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T10:16:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516432.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08D5ZLRCD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08D5ZLRCD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 85% Off On CAHOOT Sweatshirt. ZEBRONICS Havoc Premium Gaming Over Ear Wired Headphone @ ₹1,303",
       "price": 1303,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B012J1BTLQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B012J1BTLQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Casio Gshock Watch 🔥 5,520₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D2J3JNFQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T19:21:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0D2J3JNFQ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D2J3JNFQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D2J3JNFQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
