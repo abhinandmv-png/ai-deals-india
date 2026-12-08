@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T17:09:36Z",
+  "updated_at": "2026-12-08T17:09:48Z",
   "deals": [
+    {
+      "title": ". USHA Aquerra 10L Storage Water Heater 8,276₹",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HKZGN1KX?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T17:09:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HKZGN1KX.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HKZGN1KX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HKZGN1KX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". HP v236w 32GB USB 2.0 Pen Drive, Metal Silver 899₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D73PGL4Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D73PGL4Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Treo by Milton Ridge 210 Coffee Mugs, 6 Pieces, 210 ml Each, Ceramic Mugs — ₹279.",
-      "price": 279,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FGKCFFD8?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T05:52:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FGKCFFD8.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FGKCFFD8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FGKCFFD8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
