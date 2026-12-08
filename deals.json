@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T14:23:27Z",
+  "updated_at": "2026-12-08T14:54:03Z",
   "deals": [
+    {
+      "title": ".. Loottt fasttt💥💥💥 Loot : Marwar Bites Anjeer Dried Figs (1kg) – Only ₹420🤯 ✨Naturally Sweet & Nutritious Dried Figs ✨1kg Pack of Premium Anjeer ✨Perfect for Daily Snacking & Recipes Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CH",
+      "price": 420,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HTQP2G4H?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T14:54:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516477.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HTQP2G4H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HTQP2G4H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Lee Cooper Multifunction Gun Square Dial Men's Watch 5,509₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GSZ2PHQF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GSZ2PHQF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "441",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GFLSRY1N?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T04:57:13Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0GFLSRY1N.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GFLSRY1N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GFLSRY1N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
