@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T04:02:00Z",
+  "updated_at": "2026-12-08T04:02:08Z",
   "deals": [
+    {
+      "title": "Havells Atomica Mixer Grinder | 1000W, 3 Jars @3684. Apply ₹1000 Coupon + ₹464 Off With SBI CC.",
+      "price": 3684,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GZG82CJ2?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T04:02:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516380.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GZG82CJ2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GZG82CJ2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Whirlpool 60cm 1500 m3/hr Filterless Autoclean Kitchen Chimney | Free Installation @10,590 Apply 1k off coupon",
       "price": 10590,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHJDCSZW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHJDCSZW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. Lowest: Boldfit Badminton Kit Bag @599",
-      "price": 599,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FWRF8DHK?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T17:06:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FWRF8DHK.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FWRF8DHK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FWRF8DHK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
