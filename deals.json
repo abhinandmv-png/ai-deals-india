@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T13:38:28Z",
+  "updated_at": "2026-12-08T13:53:30Z",
   "deals": [
+    {
+      "title": "🔥🔥 589₹ Gear Triumph Backpack Navy Blue-Beige",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00VWM11HQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T13:53:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516464.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00VWM11HQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00VWM11HQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 90% Off On Kook N Keech Clothing. Men’s : Women’s : .. Loottt fasttt💥💥💥 Loot : Shoe Cleaning Kit with Brush – Only ₹197🤯 🎟️26% Coupon Available! ✨Easy-to-Use Sneaker Cleaning Kit ✨Suitable for White Shoes, ",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BJ663D77.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BJ663D77.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Ninja Air Fryer PRO, 4.7L Air Fryer, 1750W High-Power Motor at 6999",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HHJFXZFW?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T04:06:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514815.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HHJFXZFW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HHJFXZFW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
