@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T00:46:30Z",
+  "updated_at": "2026-12-08T00:46:41Z",
   "deals": [
+    {
+      "title": "Lee Cooper Men's Watch at Rs.4792.",
+      "price": 4792,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D8QBQ6LT?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T00:46:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516356.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D8QBQ6LT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D8QBQ6LT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Avantika Fashion Women's Saree With Blouse at Rs.499.",
       "price": 499,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H1WXV25D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H1WXV25D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Timex Moonphase Watch 🔥 2,397₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DWLY6NBJ?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T15:21:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DWLY6NBJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DWLY6NBJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DWLY6NBJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
