@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T03:02:05Z",
+  "updated_at": "2026-12-08T03:46:34Z",
   "deals": [
+    {
+      "title": "Sukun Mens Slippers at Rs.403.",
+      "price": 403,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FMFTPQZ5?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T03:46:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516374.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FMFTPQZ5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FMFTPQZ5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "MILTON Water Bottle Set Of 4, 1 Litre Each @223",
       "price": 223,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B006LXBTMI.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B006LXBTMI.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Havells Prisma Mixer Grinder 750 W 2490",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FNM7XWFD?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T15:51:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FNM7XWFD.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FNM7XWFD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FNM7XWFD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
