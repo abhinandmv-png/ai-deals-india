@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T12:53:26Z",
+  "updated_at": "2026-12-08T13:08:58Z",
   "deals": [
+    {
+      "title": "999",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FN691BPR?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T13:08:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516459.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FN691BPR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FN691BPR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". HP Travel Plus 30L 17-inch Laptop Backpack 3,823",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FLWR7XFK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FLWR7XFK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lenovo Legion M220 Wireless RGB Gaming Mouse Tri-Mode connectivity at 1806/",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FZDMGLXV?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T03:06:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514809.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FZDMGLXV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FZDMGLXV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
