@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-08T04:01:49Z",
+  "updated_at": "2026-12-08T04:02:00Z",
   "deals": [
+    {
+      "title": "Whirlpool 60cm 1500 m3/hr Filterless Autoclean Kitchen Chimney | Free Installation @10,590 Apply 1k off coupon",
+      "price": 10590,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DFHZC7FS?tag=premiumde066c-21",
+      "posted_at": "2026-12-08T04:01:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516378.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DFHZC7FS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DFHZC7FS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "SNITCH Blink Cabin Size Grey Polycarbonate Hard Travel Suitcase 🔥 @1699",
       "price": 1699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FWRF8DHK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FWRF8DHK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "20",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CKVW61BH?tag=premiumde066c-21",
-      "posted_at": "2026-11-29T16:51:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CKVW61BH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CKVW61BH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CKVW61BH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
