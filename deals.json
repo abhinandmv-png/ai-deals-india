@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T01:29:50Z",
+  "updated_at": "2026-12-09T01:30:03Z",
   "deals": [
+    {
+      "title": "[ Apply 3% Coupon] tu casa Table Lamp at Rs.415.",
+      "price": 415,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CFVY8XBQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T01:29:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516548.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CFVY8XBQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CFVY8XBQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "adidas Men Running Shoes at Rs.1840.",
       "price": 1840,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H4RYXR64.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H4RYXR64.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@660",
-      "price": 660,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DHRHQG5D?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T08:51:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514862.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DHRHQG5D.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DHRHQG5D.01.LZZZZZZZ.jpg"
       ]
     }
   ]
