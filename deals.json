@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T01:29:23Z",
+  "updated_at": "2026-12-09T01:29:32Z",
   "deals": [
+    {
+      "title": "TIMEX Analog Watch for Men at Rs.2247.",
+      "price": 2247,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FLXPPD5N?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T01:29:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516545.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FLXPPD5N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FLXPPD5N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Move-Meant TRAVELFY Cabin Size Trolley Bag at Rs.1199.",
       "price": 1199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F9YQF74H.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F9YQF74H.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab faaaast 🔥 ASICS Running Shoes at Rs.3999 Other colour costs more 🔥",
-      "price": 3999,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H4MH316X?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T08:21:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514856.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H4MH316X.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H4MH316X.01.LZZZZZZZ.jpg"
       ]
     }
   ]
