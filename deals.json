@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T01:30:03Z",
+  "updated_at": "2026-12-09T01:30:12Z",
   "deals": [
+    {
+      "title": "Bewakoof Women's Oversized T-Shirt at Rs.467.",
+      "price": 467,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BZZB4MC3?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T01:30:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516549.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BZZB4MC3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BZZB4MC3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ Apply 3% Coupon] tu casa Table Lamp at Rs.415.",
       "price": 415,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FC2YFSN4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FC2YFSN4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bajaj Prohot 5 Litre Instant Water Heater @4099",
-      "price": 4099,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H4RYXR64?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T09:06:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514863.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H4RYXR64.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H4RYXR64.01.LZZZZZZZ.jpg"
       ]
     }
   ]
