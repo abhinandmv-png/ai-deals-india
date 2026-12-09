@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T17:12:58Z",
+  "updated_at": "2026-12-09T17:28:01Z",
   "deals": [
+    {
+      "title": "2139",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HFJY2K36?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T17:28:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HFJY2K36.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HFJY2K36.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HFJY2K36.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". FAAASSTT 💥 349₹ 200₹ Coupon Extra Off With SuperCoins . Monte Carlo Mens Solid Slip on Genuine Leather Loafers 2,373",
       "price": 2373,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F8Q5GVPK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F8Q5GVPK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Casio Vintage Watch 🔥 2290",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C8FY7C29?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T18:52:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0C8FY7C29.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C8FY7C29.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C8FY7C29.01.LZZZZZZZ.jpg"
       ]
     }
   ]
