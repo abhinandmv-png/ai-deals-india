@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T00:44:40Z",
+  "updated_at": "2026-12-09T00:44:48Z",
   "deals": [
+    {
+      "title": "Mini Travel Fridge at Rs.2250.",
+      "price": 2250,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GWPYHTSZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T00:44:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516539.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GWPYHTSZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GWPYHTSZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Butterfly Smart 750 Watts Mixer Grinder with 4 Jars at Rs. 2431.",
       "price": 2431,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HN1XG551.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HN1XG551.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Deal Price ₹1430",
-      "price": 1430,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DDQBCM3Z?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T07:21:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514849.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DDQBCM3Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DDQBCM3Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
