@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T03:14:46Z",
+  "updated_at": "2026-12-09T03:59:30Z",
   "deals": [
+    {
+      "title": "Upto 70% Off On New Balance Clothing. Men : Shoes : Women : Shoes : Amazon Basics Rolling Organizer Container,25L at Rs.918.",
+      "price": 918,
+      "original_price": 3060,
+      "category": "Fashion",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HHFH6V5G?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T03:59:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516566.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HHFH6V5G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HHFH6V5G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "390 :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DSKHG8F9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DSKHG8F9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "479",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BDS2S7PY?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T11:22:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514884.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BDS2S7PY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BDS2S7PY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
