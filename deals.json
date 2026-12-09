@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T02:29:26Z",
+  "updated_at": "2026-12-09T03:14:33Z",
   "deals": [
+    {
+      "title": "Cello Munch Mate Lunch Box with Bag 800ml @ 407. Apply 30% Off Coupon",
+      "price": 407,
+      "original_price": 581,
+      "category": "Fashion",
+      "badge": "30% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H3P8W2LZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T03:14:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516559.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H3P8W2LZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H3P8W2LZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Aeropostale Sweatshirt upto 79% off London Fog Chronograph Watch for Men at Rs.999.",
       "price": 999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HLPWTQGH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HLPWTQGH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". adidas Mens Saber Run Running Shoe 2,100",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BJL2MNSY?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T10:51:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0BJL2MNSY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BJL2MNSY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BJL2MNSY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
