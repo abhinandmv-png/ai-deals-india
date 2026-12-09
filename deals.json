@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T07:44:28Z",
+  "updated_at": "2026-12-09T10:14:36Z",
   "deals": [
+    {
+      "title": "🔥🔥 202₹ Amazon Basics Laptop Bag Sleeve Case Cover Pouch for Men & Women",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CPJ55B1J?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T10:14:35Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516624.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CPJ55B1J.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CPJ55B1J.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "French Connection Elegant Analog Wall Clock @498.",
       "price": 498,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GS5BHX4N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GS5BHX4N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Crompton 20W LED Batten 🔥 125₹",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D2LM7J1X?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T13:36:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514907.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D2LM7J1X.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D2LM7J1X.01.LZZZZZZZ.jpg"
       ]
     }
   ]
