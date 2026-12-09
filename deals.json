@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T00:44:27Z",
+  "updated_at": "2026-12-09T00:44:40Z",
   "deals": [
+    {
+      "title": "Butterfly Smart 750 Watts Mixer Grinder with 4 Jars at Rs. 2431.",
+      "price": 2431,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B075JJ5NQC?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T00:44:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516538.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B075JJ5NQC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B075JJ5NQC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Symbol Winter Jacket for Men at arms.609.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DDQBCM3Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DDQBCM3Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab @1698 JETech Case for iPad Pro 12.9\" 6/5/4/3,",
-      "price": 1698,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BF9M19QQ?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T07:21:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514848.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BF9M19QQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BF9M19QQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
