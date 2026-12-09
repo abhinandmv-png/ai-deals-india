@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T03:14:33Z",
+  "updated_at": "2026-12-09T03:14:46Z",
   "deals": [
+    {
+      "title": "390 :",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CM1266X7?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T03:14:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516560.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CM1266X7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CM1266X7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Cello Munch Mate Lunch Box with Bag 800ml @ 407. Apply 30% Off Coupon",
       "price": 407,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BDS2S7PY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BDS2S7PY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". USHA Aquerra 15L Storage Water Heater | 2000W 9,799",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HLPWTQGH?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T11:07:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HLPWTQGH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HLPWTQGH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HLPWTQGH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
