@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T03:59:30Z",
+  "updated_at": "2026-12-09T04:14:32Z",
   "deals": [
+    {
+      "title": "RR Signature 25L Water Heater @5749.",
+      "price": 5749,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D8LH326T?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T04:14:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516569.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D8LH326T.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D8LH326T.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 70% Off On New Balance Clothing. Men : Shoes : Women : Shoes : Amazon Basics Rolling Organizer Container,25L at Rs.918.",
       "price": 918,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HM7GFYCZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HM7GFYCZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. Loottt fasttt💥💥💥 Loot : R3SET Natural Pain Relief Spray (30ml) – Only ₹199🤯 ✨Contains Boswellia, Wintergreen & Eucalyptus Oils ✨For Muscle, Knee, Back & Joint Pain ✨Easy-to-Apply Spray Formula Buy Now👇🏻 🛒 BUY FAST BEF",
-      "price": 199,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DSKHG8F9?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T11:36:28Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514886.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DSKHG8F9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DSKHG8F9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
