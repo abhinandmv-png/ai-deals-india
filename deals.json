@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-09T00:59:27Z",
+  "updated_at": "2026-12-09T01:29:23Z",
   "deals": [
+    {
+      "title": "Move-Meant TRAVELFY Cabin Size Trolley Bag at Rs.1199.",
+      "price": 1199,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GF2CX43H?tag=premiumde066c-21",
+      "posted_at": "2026-12-09T01:29:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516544.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GF2CX43H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GF2CX43H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Giordano Analog Watch for Women at Rs.1249. Other colour costs more 🔥",
       "price": 1249,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H4MH316X.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H4MH316X.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@349",
-      "price": 349,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FFNBN68H?tag=premiumde066c-21",
-      "posted_at": "2026-11-30T07:36:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514851.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FFNBN68H.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FFNBN68H.01.LZZZZZZZ.jpg"
       ]
     }
   ]
