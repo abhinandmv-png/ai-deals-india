@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T12:26:37Z",
+  "updated_at": "2026-12-10T12:56:40Z",
   "deals": [
+    {
+      "title": "Ajio | Upto 77% Off On Marks & Spencer Clothing Men : Women : 10",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "77% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HBWWRF1Y?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T12:56:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HBWWRF1Y.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HBWWRF1Y.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HBWWRF1Y.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1711",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07N8RQ6W7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07N8RQ6W7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Amazon Brand - Solimo Stainless Steel Water Bottle Pack of 2 900ml — ₹407.",
-      "price": 407,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CTMS52RB?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T08:06:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515042.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CTMS52RB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CTMS52RB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
