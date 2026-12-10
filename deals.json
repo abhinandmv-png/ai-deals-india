@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T01:43:05Z",
+  "updated_at": "2026-12-10T01:43:14Z",
   "deals": [
+    {
+      "title": "Lifelong Digital Kitchen Weighing Scale, 5kg Capacity, at Rs.179.",
+      "price": 179,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FLK6VLKT?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T01:43:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516746.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FLK6VLKT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FLK6VLKT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Yardley London| Shower Gel,500 ml at Rs.212.",
       "price": 212,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09W66VNY1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09W66VNY1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Havells Glaze 1250 Watts Steam Iron at Rs.1199.",
-      "price": 1199,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FG7JPPVY?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T01:21:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514986.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FG7JPPVY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FG7JPPVY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
