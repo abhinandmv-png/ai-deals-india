@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T02:28:26Z",
+  "updated_at": "2026-12-10T02:28:41Z",
   "deals": [
+    {
+      "title": "₹295 : Apply ₹200 Coupon at Checkout HAMMER Drop X1 5W Bluetooth Speaker at Rs.449.",
+      "price": 449,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GMDNKHP5?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T02:28:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516759.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GMDNKHP5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GMDNKHP5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "₹295 : Apply ₹200 Coupon at Checkout Boldfit Bicycle Pump with Pressure Gauge at Rs.299.",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FRG6HCBD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FRG6HCBD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Spykar Women Sweatshirt @320.",
-      "price": 320,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CH833VG5?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T03:57:33Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0CH833VG5.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CH833VG5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CH833VG5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
