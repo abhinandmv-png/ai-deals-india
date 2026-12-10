@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T02:28:41Z",
+  "updated_at": "2026-12-10T02:28:54Z",
   "deals": [
+    {
+      "title": "₹295 : Apply ₹200 Coupon at Checkout Wildcraft WIKI CHAMP 3 2 Compartment Backpack 18 L at 585",
+      "price": 295,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D11KWH5R?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T02:28:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516761.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D11KWH5R.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D11KWH5R.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "₹295 : Apply ₹200 Coupon at Checkout HAMMER Drop X1 5W Bluetooth Speaker at Rs.449.",
       "price": 449,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01GT8JSH2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01GT8JSH2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab🔥 Lifelong Smart Air Purifier for Home & Office @8949",
-      "price": 8949,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FRG6HCBD?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T04:06:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515004.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FRG6HCBD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FRG6HCBD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
