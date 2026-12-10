@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T01:43:36Z",
+  "updated_at": "2026-12-10T01:43:50Z",
   "deals": [
+    {
+      "title": "Amazon Basics OTG Card Reader and Hub with Type-C, USB & Micro Ports at Rs.354.",
+      "price": 354,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DH7XTK7R?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T01:43:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516750.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DH7XTK7R.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DH7XTK7R.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ Apply 5% Coupon] Krevia Binocular for Long Distance at Rs.950.",
       "price": 950,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DJ3CBZYC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DJ3CBZYC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Nike Brown Man Deodorant 200ml at Rs.152.",
-      "price": 152,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00V30CE32?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T01:51:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B00V30CE32.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00V30CE32.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00V30CE32.01.LZZZZZZZ.jpg"
       ]
     }
   ]
