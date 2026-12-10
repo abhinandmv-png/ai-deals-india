@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T16:11:45Z",
+  "updated_at": "2026-12-10T17:26:50Z",
   "deals": [
+    {
+      "title": ". BATA Leather Sandal 🔥 892₹ Coupon : FOOTWEAR10 and EXTRA50 . SINGER LEO RAPID 5.9L Instant Water Heater (3000W) 2556",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FYGSLVRW?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T17:26:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FYGSLVRW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FYGSLVRW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FYGSLVRW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Ant MASTER35 Wireless Keyboard and Mouse Combo 599₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B2JZMKZZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B2JZMKZZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Tata Coffee Gold Original 407",
-      "price": null,
-      "original_price": 407,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09SQ5XM4B?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T10:51:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09SQ5XM4B.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09SQ5XM4B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09SQ5XM4B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
