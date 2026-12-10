@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T01:43:23Z",
+  "updated_at": "2026-12-10T01:43:36Z",
   "deals": [
+    {
+      "title": "[ Apply 5% Coupon] Krevia Binocular for Long Distance at Rs.950.",
+      "price": 950,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B078MPTF2F?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T01:43:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516749.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B078MPTF2F.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B078MPTF2F.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ Apply ₹400 Coupon] Havells 1200mm Festiva Ceiling Fan at Rs.2790.",
       "price": 2790,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00V30CE32.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00V30CE32.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "MILTON Graze Lunch Box, with Insulated Bag, at Rs.240.",
-      "price": 240,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DHCRCC3M?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T01:36:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514988.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DHCRCC3M.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DHCRCC3M.01.LZZZZZZZ.jpg"
       ]
     }
   ]
