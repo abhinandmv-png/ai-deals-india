@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T04:58:09Z",
+  "updated_at": "2026-12-10T05:10:33Z",
   "deals": [
+    {
+      "title": "Aristocrat Altitude Set of 3 at Rs.5,323",
+      "price": 5323,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H1MZV6FH?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T05:10:32Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0H1MZV6FH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H1MZV6FH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H1MZV6FH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Amul Comfy Men’s Vest,pack of 6 at Rs.299.",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F8J9K5H3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F8J9K5H3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lifelong Yoga Mat at Rs.229",
-      "price": 229,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C2CT5GDJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T04:22:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0C2CT5GDJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C2CT5GDJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C2CT5GDJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
