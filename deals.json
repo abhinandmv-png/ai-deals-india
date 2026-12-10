@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T09:13:15Z",
+  "updated_at": "2026-12-10T11:11:39Z",
   "deals": [
+    {
+      "title": "Myntra : Flat 50% Off On Victoria's Secret (Premium Brand). Bra : Briefs : Nightsuits : Nightdress : More : 🔥🔥 439₹ Wesley Milestone 2.0 Casual Waterproof Laptop Backpack",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "50% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B084JGJ8PF?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T11:11:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516837.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B084JGJ8PF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B084JGJ8PF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 70% Off On ALDO Shoes & Accessories Men : Women : @1990",
       "price": 1990,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00RTC7V5E.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00RTC7V5E.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "70% Off : Set Wet Perfume, 100ml X 2 @359.",
-      "price": 359,
-      "original_price": 1197,
-      "category": "Beauty",
-      "badge": "70% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F6D57KHJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T06:06:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F6D57KHJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F6D57KHJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F6D57KHJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
