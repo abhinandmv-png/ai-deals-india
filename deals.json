@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T13:26:42Z",
+  "updated_at": "2026-12-10T14:25:28Z",
   "deals": [
+    {
+      "title": "428",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HG97GN9R?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T14:25:27Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0HG97GN9R.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HG97GN9R.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HG97GN9R.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Crompton Energion HS Wood 1200mm (48 inch) High Speed 5S Energy Efficient BLDC Ceiling Fan 2,982",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DWFR85ZJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DWFR85ZJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Portronics Bluetooth Speaker at Rs.937",
-      "price": 937,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B095HBHKHB?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T08:36:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515047.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B095HBHKHB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B095HBHKHB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
