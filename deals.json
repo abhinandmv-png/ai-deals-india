@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T00:59:15Z",
+  "updated_at": "2026-12-10T01:28:07Z",
   "deals": [
+    {
+      "title": "AGARO Beard Trimmer, at Rs.720.",
+      "price": 720,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FPQKBLYK?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T01:28:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516743.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FPQKBLYK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FPQKBLYK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra: Upto 70% Off On Rare Rabbit Clothing Jeans: T-Shirts: Jackets: Sweatshirts: Sweaters: Trousers: Shirts: Shorts: Trackpants: Shoes: Halonix 14W Rechargeable Emergency Inverter LED Bulb,pack of 10 at Rs.1864.",
       "price": 1864,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FRS6GXT7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FRS6GXT7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Secret Temptation Diva Luxury Perfume for Women at Rs.179.",
-      "price": 179,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DJF77QKK?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T00:36:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514983.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DJF77QKK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DJF77QKK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
