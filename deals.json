@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T11:56:39Z",
+  "updated_at": "2026-12-10T12:11:40Z",
   "deals": [
+    {
+      "title": "🔥🔥 279₹ wipro Garnet 14W LED Emergency Bulb | Cool Day White (6500K)",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H32V5VZG?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T12:11:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516845.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H32V5VZG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H32V5VZG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Panasonic 20 L Solo Microwave Oven 6,290₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GSWN8RHX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GSWN8RHX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Flexnest Commercial Grade Adjustable And Foldable Gym Bench Incline 4998",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D941VNH5?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T06:52:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515032.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D941VNH5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D941VNH5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
