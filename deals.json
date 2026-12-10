@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T01:28:07Z",
+  "updated_at": "2026-12-10T01:28:16Z",
   "deals": [
+    {
+      "title": "Gear Alphamount 48L travel backpack at Rs.859.",
+      "price": 859,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B097KFYPCG?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T01:28:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516744.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B097KFYPCG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B097KFYPCG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "AGARO Beard Trimmer, at Rs.720.",
       "price": 720,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D9P3QLGY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D9P3QLGY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Treo by Milton All Fresh Glass Tiffin Containers with Insulated Bag at Rs.45⁵4.",
-      "price": 45,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FRS6GXT7?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T00:51:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514984.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FRS6GXT7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FRS6GXT7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
