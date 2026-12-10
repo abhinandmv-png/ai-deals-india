@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T06:55:35Z",
+  "updated_at": "2026-12-10T06:58:14Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 70% Off On ALDO Shoes & Accessories Men : Women : HP 330 15.6-inch Laptop Backpack @382",
+      "price": 382,
+      "original_price": 1273,
+      "category": "Electronics",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BYDWD4VL?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T06:58:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516801.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BYDWD4VL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BYDWD4VL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Boat Bluetooth Earphones at Rs.997",
       "price": 997,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01IFD4VCQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01IFD4VCQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab🔥🔥 Razer Viper V3 Pro Faker Edition - Ultralight Wireless Esports Gaming Mouse 10,999 Reg : 19k+",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DT19Z5XL?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T05:51:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515019.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DT19Z5XL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DT19Z5XL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
