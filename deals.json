@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T12:11:40Z",
+  "updated_at": "2026-12-10T12:11:56Z",
   "deals": [
+    {
+      "title": ". JBL Grip Wireless Portable Bluetooth Speaker 6,460",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FMGSJN6H?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T12:11:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FMGSJN6H.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FMGSJN6H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FMGSJN6H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 279₹ wipro Garnet 14W LED Emergency Bulb | Cool Day White (6500K)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GVKJTS9L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GVKJTS9L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@4878",
-      "price": 4878,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GSWN8RHX?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T07:06:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515033.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GSWN8RHX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GSWN8RHX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
