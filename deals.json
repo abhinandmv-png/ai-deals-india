@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T12:56:40Z",
+  "updated_at": "2026-12-10T13:11:39Z",
   "deals": [
+    {
+      "title": ". Sleepsia Orthopedic Back Support for Office Chair 2999",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FY6WPM44?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T13:11:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FY6WPM44.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FY6WPM44.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FY6WPM44.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Ajio | Upto 77% Off On Marks & Spencer Clothing Men : Women : 10",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HLPF8QZX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HLPF8QZX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Mobile Stand at Rs.87",
-      "price": 87,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07N8RQ6W7?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T08:21:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07N8RQ6W7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07N8RQ6W7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07N8RQ6W7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
