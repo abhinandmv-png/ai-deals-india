@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T15:26:51Z",
+  "updated_at": "2026-12-10T16:11:45Z",
   "deals": [
+    {
+      "title": ". Ant MASTER35 Wireless Keyboard and Mouse Combo 599₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GY8GTP3P?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T16:11:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516881.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GY8GTP3P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GY8GTP3P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". DANIEL KLEIN Metal Analog White Dial Women's Watch 1,187",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09SQ5XM4B.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09SQ5XM4B.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "2490",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BHJCC4S5?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T10:21:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515064.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BHJCC4S5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BHJCC4S5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
