@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T01:43:14Z",
+  "updated_at": "2026-12-10T01:43:23Z",
   "deals": [
+    {
+      "title": "[ Apply ₹400 Coupon] Havells 1200mm Festiva Ceiling Fan at Rs.2790.",
+      "price": 2790,
+      "original_price": 2790,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BRG3DHW7?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T01:43:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516747.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BRG3DHW7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BRG3DHW7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lifelong Digital Kitchen Weighing Scale, 5kg Capacity, at Rs.179.",
       "price": 179,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DHCRCC3M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DHCRCC3M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Floryn Decor Paraffin Wax Tea Light Candles,pack of 30 at Rs.251.",
-      "price": 251,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09W66VNY1?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T01:21:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514987.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09W66VNY1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09W66VNY1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
