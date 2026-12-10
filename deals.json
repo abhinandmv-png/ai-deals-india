@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T01:44:02Z",
+  "updated_at": "2026-12-10T02:28:09Z",
   "deals": [
+    {
+      "title": "₹295 : Apply ₹200 Coupon at Checkout PHILIPS 18W Type-A to Type-C Fast Charging Cable at Rs.270.",
+      "price": 270,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GPF15F6L?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T02:28:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516756.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GPF15F6L.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GPF15F6L.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ Apply 10% Coupon] Havells Aqua Plus Electric Kettle 1.2L, at Rs.1556.",
       "price": 1556,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H4RWWT6W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H4RWWT6W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "pure and Herbal Green Tea Aloe Vera Hair Conditioner pack of 3 pcs (600 ml) at Rs.179.",
-      "price": 179,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09KDJ27NZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T01:54:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_514993.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09KDJ27NZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09KDJ27NZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
