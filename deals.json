@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T07:10:35Z",
+  "updated_at": "2026-12-10T08:28:10Z",
   "deals": [
+    {
+      "title": "3-in-1 Desktop Smart Stand at ₹129",
+      "price": 129,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08KHHZJKX?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T08:28:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B08KHHZJKX.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08KHHZJKX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08KHHZJKX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Zebronics 120 Watts Soundbar at Rs.3,699",
       "price": 3699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C2391JPH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C2391JPH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "60% Off : Himalaya Erina Fresh Dry Shampoo 150 ml @139.",
-      "price": 139,
-      "original_price": 348,
-      "category": "Beauty",
-      "badge": "60% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GQ9S911N?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T05:57:41Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0GQ9S911N.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GQ9S911N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GQ9S911N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
