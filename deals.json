@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-10T11:26:41Z",
+  "updated_at": "2026-12-10T11:26:53Z",
   "deals": [
+    {
+      "title": ". Kwality Corn Flakes 800g 150",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07G75YX15?tag=premiumde066c-21",
+      "posted_at": "2026-12-10T11:26:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07G75YX15.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07G75YX15.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07G75YX15.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "394",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07B9XBZQF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07B9XBZQF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "FAST 527",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FH6XN8SL?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T06:36:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515025.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FH6XN8SL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FH6XN8SL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
