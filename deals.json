@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T15:23:28Z",
+  "updated_at": "2026-12-11T17:08:08Z",
   "deals": [
+    {
+      "title": "Solimo Sleek Induction Bottom Aluminium Pressure Cooker 5L @979₹",
+      "price": 979,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C77WSF76?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T17:08:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C77WSF76.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C77WSF76.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C77WSF76.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Epson EB-W53 WXGA 3LCD Projector, 4,000 lumens, Full HD, Built-in 16W Speaker @28073₹(With Bank offer+ Cashback)",
       "price": 28073,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F2G8YZ3H.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F2G8YZ3H.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Crompton Ameo Edge 5L Digital Air Fryer NutriGuard 10 Preset Menus 5,911",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HF8GZC9W?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T15:37:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HF8GZC9W.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HF8GZC9W.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HF8GZC9W.01.LZZZZZZZ.jpg"
       ]
     }
   ]
