@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T14:52:20Z",
+  "updated_at": "2026-12-11T15:22:24Z",
   "deals": [
+    {
+      "title": "Loot : Aquaguard (RO+UV+UF+MC, 2 Yr Filter Life) Water Purifier @12999₹ (With Bank offer)",
+      "price": 12999,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GTM4HHD1?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T15:22:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517008.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GTM4HHD1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GTM4HHD1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot For Needy IFB 197L 5 Star Advanced Inverter Refrigerator @14,489₹ Apply 1500₹ Off Code at Checkout ➡️ IFBSAVE1500 2500₹ Off With SBI CC",
       "price": 14489,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G251XNVZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G251XNVZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. Loottt fasttt💥💥💥 Loot : Mix Dry Fruits 1KG – Only ₹429🤯 ✨1KG Pack of Mixed Dry Fruits ✨Perfect for Snacking & Daily Use ✨Convenient Mix for Home & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
-      "price": 429,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DNMHTSVR?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T15:07:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515122.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DNMHTSVR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DNMHTSVR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
