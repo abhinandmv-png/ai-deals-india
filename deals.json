@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T01:04:43Z",
+  "updated_at": "2026-12-11T01:11:52Z",
   "deals": [
+    {
+      "title": "[ Apply 10% Coupon] Puma Mens Running Shoe at Rs. 1782.",
+      "price": 1782,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D35Q1TJJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T01:11:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516930.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D35Q1TJJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D35Q1TJJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bajaj 600W Mixer Grinder at Rs. 3440.",
       "price": 3440,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FF2C2PHJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FF2C2PHJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Murano Winston 27 LTR Laptop Backpack 1,949₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07B2RV16G?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T12:37:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515092.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07B2RV16G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07B2RV16G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
