@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T01:43:01Z",
+  "updated_at": "2026-12-11T01:43:10Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 80% off on The Souled Store Clothing. Men’s : Women’s : Myntra : Upto 76% Off On Branded Blazer. Park Avenue : Raymond : Peter England : Van Heusen’s : Louis Philippe : Blackberry : Colorplus : Giordano Ana",
+      "price": 1668,
+      "original_price": 8340,
+      "category": "Electronics",
+      "badge": "80% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FDGR7ZYQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T01:43:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516935.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FDGR7ZYQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FDGR7ZYQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 80% off on The Souled Store Clothing. Men’s : Women’s : Myntra : Upto 76% Off On Branded Blazer. Park Avenue : Raymond : Peter England : Van Heusen’s : Louis Philippe : Blackberry : Colorplus : Safari Omega",
       "price": 999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01IAELKZ6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01IAELKZ6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Treo by Milton Belly Storage Jar With Wooden lid Set of 2 429₹",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CMTC8SNZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T12:52:17Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CMTC8SNZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CMTC8SNZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CMTC8SNZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
