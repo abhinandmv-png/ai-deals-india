@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T04:40:49Z",
+  "updated_at": "2026-12-11T04:42:29Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 73% Off On Branded Blazer. Raymond : Park Avenue : Peter England : Van Heusen's : Louis Philippe : Blackberry : Colorplus : Grab faaaast 🔥 Puma Amp-x Running Shoe @1729. Apply 10% Off Coupon : Other colours",
+      "price": 1729,
+      "original_price": 6404,
+      "category": "Fashion",
+      "badge": "73% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FK32D9WS?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T04:42:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516946.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FK32D9WS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FK32D9WS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "377",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BMVG2CJK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BMVG2CJK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Puma Mens Evoflex Optifit Running Shoe 1759",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FG1NR2HT?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T13:22:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515100.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FG1NR2HT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FG1NR2HT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
