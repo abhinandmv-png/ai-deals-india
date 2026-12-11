@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T04:42:29Z",
+  "updated_at": "2026-12-11T04:56:53Z",
   "deals": [
+    {
+      "title": "34",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C6FPVTGW?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T04:56:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516949.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C6FPVTGW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C6FPVTGW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 73% Off On Branded Blazer. Raymond : Park Avenue : Peter England : Van Heusen's : Louis Philippe : Blackberry : Colorplus : Grab faaaast 🔥 Puma Amp-x Running Shoe @1729. Apply 10% Off Coupon : Other colours",
       "price": 1729,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B008KH5258.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B008KH5258.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Orient Electric Apex-FX 1200mm Ceiling Fan 1,549₹",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BMVG2CJK?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T13:22:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0BMVG2CJK.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BMVG2CJK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BMVG2CJK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
