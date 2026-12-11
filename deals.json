@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T17:22:34Z",
+  "updated_at": "2026-12-11T17:37:38Z",
   "deals": [
+    {
+      "title": "F Gear Capri Black 20L Tech Laptop Backpack, USB (20 Litre) at 2666₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GJDLLJMV?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T17:37:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GJDLLJMV.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GJDLLJMV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GJDLLJMV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Orient Electric Instaflo Neo Geyser 3 Litre Instant Water Heater @3099₹",
       "price": 3099,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CV11XTCV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CV11XTCV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Reebok Mens Walking Shoes - Fusion LUX 2 0 M Walking Sh... & more from at 910",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/ieLOtxbVt1?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T16:22:25Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/IELOTXBVT1.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/ieLOtxbVt1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/ieLOtxbVt1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
