@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T00:35:09Z",
+  "updated_at": "2026-12-11T00:56:51Z",
   "deals": [
+    {
+      "title": "Tupperware | Stainless Steel Bowl | 1.5 L | Set of 2 at Rs.589.",
+      "price": 589,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HLP7PJXL?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T00:56:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516927.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HLP7PJXL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HLP7PJXL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bathroom Cleaning Brush at Rs.199.",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H5KDJCQQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H5KDJCQQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "FAST 🔥 Asics for Women 🔥 2700 Reg: 4999",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FB9HFS54?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T12:22:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515088.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FB9HFS54.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FB9HFS54.01.LZZZZZZZ.jpg"
       ]
     }
   ]
