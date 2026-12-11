@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T11:26:01Z",
+  "updated_at": "2026-12-11T14:11:06Z",
   "deals": [
+    {
+      "title": "Timex Fria Round 33mm Dial Analog Women Watch @2,698 Apply 5% Off Coupon:",
+      "price": 2698,
+      "original_price": 2840,
+      "category": "Electronics",
+      "badge": "5% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08X3Q32H6?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T14:11:06Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B08X3Q32H6.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08X3Q32H6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08X3Q32H6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Timex Fria Round 30mm Dial Analog Women Watch @2086.",
       "price": 2086,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H3PQ6MW4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H3PQ6MW4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 109₹ Philips SceneSwitch 12W LED Bulb | 3-in-1 Light Modes CDL-NW-WW | B22 Base",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GHQBLW1G?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T14:52:25Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515116.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GHQBLW1G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GHQBLW1G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
