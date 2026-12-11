@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T18:22:28Z",
+  "updated_at": "2026-12-11T18:22:39Z",
   "deals": [
+    {
+      "title": "Grab FAST 🔥 135 Pack of 3",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01F6XA816?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T18:22:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517039.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01F6XA816.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01F6XA816.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Gap Men T-Shirt at 562",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GSZYPF15.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GSZYPF15.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "27",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07MJ99VP5?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T17:52:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07MJ99VP5.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07MJ99VP5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07MJ99VP5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
