@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T14:11:06Z",
+  "updated_at": "2026-12-11T14:27:35Z",
   "deals": [
+    {
+      "title": "Women Crepe Kurti @179. Check All Sizes & Colours :",
+      "price": 179,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GHDFPRDN?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T14:27:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GHDFPRDN.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GHDFPRDN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GHDFPRDN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Timex Fria Round 33mm Dial Analog Women Watch @2,698 Apply 5% Off Coupon:",
       "price": 2698,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F66P26F6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F66P26F6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". OnePlus Nord Buds 4 TWS Earbuds 3299",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H3PQ6MW4?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T15:07:22Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H3PQ6MW4.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H3PQ6MW4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H3PQ6MW4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
