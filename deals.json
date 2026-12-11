@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T05:56:52Z",
+  "updated_at": "2026-12-11T09:42:01Z",
   "deals": [
+    {
+      "title": "NOBERO Oversized Solid Hooded Sweatshirt at 679",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CHYLXKCS?tag=premiumde066c-21",
+      "posted_at": "2026-12-11T09:42:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CHYLXKCS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CHYLXKCS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CHYLXKCS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 75% Off On HE Men’s Perfume/Deo’s. Himalaya Hydrating Aloe Vera Face Wash 200 ml @175",
       "price": 175,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G25MTZD3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G25MTZD3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Solimo Insulated Hot or Cold Bottle 1000 ml 503",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08FXNP7CH?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T13:37:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08FXNP7CH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08FXNP7CH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08FXNP7CH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
