@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T04:52:40Z",
+  "updated_at": "2026-12-12T05:07:41Z",
   "deals": [
+    {
+      "title": "Min.70% Off - Puma Men's Sneakers Vaux Ibex 27.5T MTB Cycle for Men @ ₹6,499",
+      "price": 6499,
+      "original_price": 21663,
+      "category": "Fashion",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BHQDT4MH?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T05:07:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0BHQDT4MH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BHQDT4MH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BHQDT4MH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Logitech MX Master 3S Bluetooth Edition Wireless Mouse @ ₹5,994 Link : Get Apply ₹2,000 off coupon",
       "price": 5994,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FG34VR4L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FG34VR4L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Timex Marlin Automatic Watch 9897",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GCD7H8QL?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T18:52:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GCD7H8QL.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GCD7H8QL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GCD7H8QL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
