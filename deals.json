@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T15:21:13Z",
+  "updated_at": "2026-12-12T16:21:47Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 87% off on Libas Women Clothing. Kurta : Kurta Sets : Livon Keratin Shampoo for Women & Men 1L at 279 Apply 247 Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "87% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HFKCYBQV?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T16:21:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HFKCYBQV.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HFKCYBQV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HFKCYBQV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Big Loot : Anjeer 1KG @379. Buy FAST 🔥🔥🔥",
       "price": 379,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CBJXSD2P.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CBJXSD2P.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "127",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B592CP68?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T11:06:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515262.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B592CP68.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B592CP68.01.LZZZZZZZ.jpg"
       ]
     }
   ]
