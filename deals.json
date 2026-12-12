@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T10:46:51Z",
+  "updated_at": "2026-12-12T10:46:57Z",
   "deals": [
+    {
+      "title": "ACTIVA 3L Instant Water Heater Geyser @1949₹",
+      "price": 1949,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B7BFZ31S?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T10:46:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0B7BFZ31S.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B7BFZ31S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B7BFZ31S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bosch 7 kg 5 Star Fully Automatic Top Load Washing Machine,PowerWave Wash,Inbuilt Dual Lint Filter, Stainless Steel VarioDrum with 5 fin Pulsator, Water Save, Flex Drain, Dark Grey (WOE70AH0IN) @16140₹(With Bank offer)",
       "price": 16140,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DV92LTHN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DV92LTHN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Giordano Analog Watch for Men at Rs.1,999.",
-      "price": 1999,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BQMDP15R?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T01:52:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515175.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BQMDP15R.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BQMDP15R.01.LZZZZZZZ.jpg"
       ]
     }
   ]
