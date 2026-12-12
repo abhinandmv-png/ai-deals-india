@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T04:37:37Z",
+  "updated_at": "2026-12-12T04:52:40Z",
   "deals": [
+    {
+      "title": "Logitech MX Master 3S Bluetooth Edition Wireless Mouse @ ₹5,994 Link : Get Apply ₹2,000 off coupon",
+      "price": 5994,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FNV6GP6K?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T04:52:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517097.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FNV6GP6K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FNV6GP6K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lowest : AGARO Elite Cleaning Mop & Brush Set @469. Regular Price 1K",
       "price": 469,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GCD7H8QL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GCD7H8QL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Cello Melamine Joycee Mugs - Set Of 4 499",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07XY4XQNT?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T18:37:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07XY4XQNT.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07XY4XQNT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07XY4XQNT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
