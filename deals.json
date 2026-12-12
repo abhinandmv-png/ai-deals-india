@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T14:41:42Z",
+  "updated_at": "2026-12-12T14:41:47Z",
   "deals": [
+    {
+      "title": "5-in-1 Dissolvable Magic Laundry Pods Detergent Capsules At 99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HV9PTQ3M?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T14:41:47Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0HV9PTQ3M.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HV9PTQ3M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HV9PTQ3M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Electric Head,Scalp Massager Rs. 460",
       "price": 460,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HM737J2W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HM737J2W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 949₹ Coupon UN1QUE Tyre Inflator for Car, 150PSI Car Air Pump, 12V DC Portable Air Compressor",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F6MLBYNF?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T10:21:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515256.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F6MLBYNF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F6MLBYNF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
