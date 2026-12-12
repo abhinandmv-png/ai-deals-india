@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T18:39:31Z",
+  "updated_at": "2026-12-12T19:11:05Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 88% Off On House Of Pataudi Clothing. Women : Men : Footwears : Women : Men : Myntra Loot : Upto 60% off on Nike + 10% Off With Coupon Apply Coupon : PREPAIDNIKEOFF10 Men’s : Women : Extra 15% OFF on Buying",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "88% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HGM4F5S5?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T19:11:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HGM4F5S5.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HGM4F5S5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HGM4F5S5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "69% Off : Smart & Handsome Face Wash, 150g at 117.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GV44K8KS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GV44K8KS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Pigeon By Stovekraft Pure | Grinder Juicer Blender 976₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FCFLX7WD?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T12:36:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515282.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FCFLX7WD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FCFLX7WD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
