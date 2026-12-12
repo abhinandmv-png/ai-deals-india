@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T11:16:54Z",
+  "updated_at": "2026-12-12T11:31:54Z",
   "deals": [
+    {
+      "title": "LuvLap Reusable Baby Cloth Diapers Combo Pack of 10 (5 Shell + 5 Pads) @1,498₹",
+      "price": 1498,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GTWD3HTB?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T11:31:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GTWD3HTB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GTWD3HTB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GTWD3HTB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "vdlooks Men Regular Fit Striped Spread Collar Casual Shirt @298₹ Check all colours Upto 79% Off On Timex Watch Men’s : Women’s : Levi's Women's mid Rise Skinny fit Jeans | Size 28 @757₹",
       "price": 298,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G48HZ2GL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G48HZ2GL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 105",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09CPN8QZZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T03:52:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515183.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09CPN8QZZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09CPN8QZZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
