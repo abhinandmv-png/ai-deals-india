@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T10:01:53Z",
+  "updated_at": "2026-12-12T10:31:49Z",
   "deals": [
+    {
+      "title": "Loot Fast : A2 Gir Cow Ghee @599.",
+      "price": 599,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H9F34MBH?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T10:31:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H9F34MBH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H9F34MBH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H9F34MBH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@872",
       "price": 872,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00OGHZK1C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00OGHZK1C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "PHILIPS Bluetooth Headphones with Mic, at Rs.1199.",
-      "price": 1199,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H3VRDFN2?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T01:20:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515171.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H3VRDFN2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H3VRDFN2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
