@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T06:08:18Z",
+  "updated_at": "2026-12-12T06:22:39Z",
   "deals": [
+    {
+      "title": "Myntra Grab : Upto 90% Off On Moda Rapido Mens Clothing. Master Link : Shirt : T-Shirt : Jeans : Trousers : Shorts : Womens : Being Human Clothing. T-Shirts : Jeans : Shirts : Shorts : Jackets : Sweatshirts : Trackpants ",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B79ZDD4P?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T06:22:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517118.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B79ZDD4P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B79ZDD4P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 90% Off On Lee Cooper Watches. Men's : Women's : Myntra : Upto 90% Off On Dodo And Moa Clothing For Women. Dresses: Tops: Jumpsuit's: Trousers & Palazzo: Apply ₹1150 Off Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0000TIIVE.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0000TIIVE.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". adidas Men Sneakout Tennis Shoe 2,023",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GPR95833?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T19:22:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GPR95833.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GPR95833.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GPR95833.01.LZZZZZZZ.jpg"
       ]
     }
   ]
