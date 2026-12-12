@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T11:31:54Z",
+  "updated_at": "2026-12-12T11:32:21Z",
   "deals": [
+    {
+      "title": "Portronics Luxcell B 10K 10000 mAh 22.5W Fast Charging Power Bank @789₹",
+      "price": 789,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CQK537RQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T11:32:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CQK537RQ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CQK537RQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CQK537RQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "LuvLap Reusable Baby Cloth Diapers Combo Pack of 10 (5 Shell + 5 Pads) @1,498₹",
       "price": 1498,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FS23TZ4N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FS23TZ4N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Good Knight Flash Liquid Vaporiser Pack Of 6 @378.",
-      "price": 378,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G48HZ2GL?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T04:08:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515188.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G48HZ2GL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G48HZ2GL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
