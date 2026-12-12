@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T13:51:24Z",
+  "updated_at": "2026-12-12T13:51:30Z",
   "deals": [
+    {
+      "title": "Min. 2 Qnty | 59% Off : Dabur Gulabari Shower Gel, 250 ml @89.",
+      "price": 89,
+      "original_price": 217,
+      "category": "Shopping",
+      "badge": "59% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CJLY8XS3?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T13:51:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CJLY8XS3.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CJLY8XS3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CJLY8XS3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Set Wet Perfume for Men (100ml X 2 Packs) @197₹ *Apply 45% coupon*:",
       "price": 197,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F8HX9S5R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F8HX9S5R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot: CARESMITH 2 In 1 Face Steamer @1,560 Apply 389 Off Coupon",
-      "price": 1560,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HRZL7L9X?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T06:51:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515216.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HRZL7L9X.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HRZL7L9X.01.LZZZZZZZ.jpg"
       ]
     }
   ]
