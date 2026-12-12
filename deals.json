@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T14:06:44Z",
+  "updated_at": "2026-12-12T14:21:13Z",
   "deals": [
+    {
+      "title": "Zebronics Silencio Wireless Headphones @2999₹",
+      "price": 2999,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GS8W4NXG?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T14:21:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517228.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GS8W4NXG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GS8W4NXG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Cult Foot Massager with Air Compression @ 3499₹ Apply ₹500 Off Coupon : Additional ₹349 Off Using PNB/J&K Bank Cards",
       "price": 3499,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FCBWN172.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FCBWN172.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "SUGAR POP 4 in 1 Mini Matte Lipcolour Kit @199.",
-      "price": 199,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F1NHQGZB?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T07:52:47Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0F1NHQGZB.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F1NHQGZB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F1NHQGZB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
