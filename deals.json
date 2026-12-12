@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T11:02:25Z",
+  "updated_at": "2026-12-12T11:16:54Z",
   "deals": [
+    {
+      "title": "vdlooks Men Regular Fit Striped Spread Collar Casual Shirt @298₹ Check all colours Upto 79% Off On Timex Watch Men’s : Women’s : Levi's Women's mid Rise Skinny fit Jeans | Size 28 @757₹",
+      "price": 298,
+      "original_price": 1419,
+      "category": "Electronics",
+      "badge": "79% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GSKV83HW?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T11:16:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GSKV83HW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GSKV83HW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GSKV83HW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 69% Off On Tommy Hilfiger Clothing Men : Women : Boys : Girls : Upto 69% Off On Calvin Klein Clothing Men : Women : Havells Aquas Lite Water Purifier 7L @5841₹(Apply coupon)",
       "price": 5841,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09CPN8QZZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09CPN8QZZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Jivo 4Ltr Cold Pressed Mustard Oil @ 711 Add 4 Qty : Pay ₹801-Rs.90 Cashback at Checkout.",
-      "price": 711,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09NYCSQLF?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T03:52:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09NYCSQLF.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09NYCSQLF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09NYCSQLF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
