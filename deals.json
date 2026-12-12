@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T10:46:57Z",
+  "updated_at": "2026-12-12T11:02:25Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 69% Off On Tommy Hilfiger Clothing Men : Women : Boys : Girls : Upto 69% Off On Calvin Klein Clothing Men : Women : Havells Aquas Lite Water Purifier 7L @5841₹(Apply coupon)",
+      "price": 5841,
+      "original_price": 18842,
+      "category": "Fashion",
+      "badge": "69% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F8Q58VV8?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T11:02:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0F8Q58VV8.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F8Q58VV8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F8Q58VV8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ACTIVA 3L Instant Water Heater Geyser @1949₹",
       "price": 1949,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09NYCSQLF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09NYCSQLF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "249 | Regular: 349",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DV92LTHN?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T03:22:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515180.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DV92LTHN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DV92LTHN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
