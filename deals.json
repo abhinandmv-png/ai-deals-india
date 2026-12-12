@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T06:22:39Z",
+  "updated_at": "2026-12-12T07:16:52Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 65% off on Beauty Products LOréal Paris : Pantene : FILA Mens Asher Combo Sneakers @1799",
+      "price": 1799,
+      "original_price": 5140,
+      "category": "Electronics",
+      "badge": "65% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FFT931Q2?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T07:16:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517125.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FFT931Q2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FFT931Q2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Grab : Upto 90% Off On Moda Rapido Mens Clothing. Master Link : Shirt : T-Shirt : Jeans : Trousers : Shorts : Womens : Being Human Clothing. T-Shirts : Jeans : Shirts : Shorts : Jackets : Sweatshirts : Trackpants ",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H3VQTN58.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H3VQTN58.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "3654",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0000TIIVE?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T19:22:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0000TIIVE.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0000TIIVE.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0000TIIVE.01.LZZZZZZZ.jpg"
       ]
     }
   ]
