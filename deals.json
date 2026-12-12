@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T05:07:41Z",
+  "updated_at": "2026-12-12T05:08:12Z",
   "deals": [
+    {
+      "title": "Min.70% Off - Puma Men's Sneakers Grab 242 Apply 250 off Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08XQQD59F?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T05:08:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517102.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08XQQD59F.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08XQQD59F.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Min.70% Off - Puma Men's Sneakers Vaux Ibex 27.5T MTB Cycle for Men @ ₹6,499",
       "price": 6499,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B092549XJM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B092549XJM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". CELLO 1000W Juicer Mixer Grinder 2999 2000 Off Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FG34VR4L?tag=premiumde066c-21",
-      "posted_at": "2026-12-01T18:52:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FG34VR4L.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FG34VR4L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FG34VR4L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
