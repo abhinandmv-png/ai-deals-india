@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T16:21:47Z",
+  "updated_at": "2026-12-12T16:21:56Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 87% off on Libas Women Clothing. Kurta : Kurta Sets : Larah by Borosil Moon Milky Way Dinner Set at ₹1698.",
+      "price": 1698,
+      "original_price": 13062,
+      "category": "Fashion",
+      "badge": "87% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C73YCKFN?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T16:21:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C73YCKFN.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C73YCKFN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C73YCKFN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 87% off on Libas Women Clothing. Kurta : Kurta Sets : Livon Keratin Shampoo for Women & Men 1L at 279 Apply 247 Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DR2KY86J.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DR2KY86J.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Havells Instanio 10L Storage Water Heater Geyser Faster Heating Safer Saves 7,341",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CBJXSD2P?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T11:06:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CBJXSD2P.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CBJXSD2P.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CBJXSD2P.01.LZZZZZZZ.jpg"
       ]
     }
   ]
