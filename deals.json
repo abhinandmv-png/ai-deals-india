@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T08:02:21Z",
+  "updated_at": "2026-12-12T09:48:01Z",
   "deals": [
+    {
+      "title": "Myntra Loot : Upto 71% Off On H&M Clothing. Men’s : Cargos & Trousers : Tshirts : Shirts : Jeans : Sweatshirts & Hoodies : Sweaters : Women’s : Boys : Girls : @1436",
+      "price": 1436,
+      "original_price": 4952,
+      "category": "Fashion",
+      "badge": "71% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C7MLQK7F?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T09:48:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517151.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C7MLQK7F.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C7MLQK7F.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB : Salt. Oral Care Jamun Mint Stain Removal Toothpaste (100g) @189. Buy Max Qty : Regular Price 290+",
       "price": 189,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CZ99XM2J.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CZ99XM2J.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Biotique Almond Oil Ultra Rich Body Wash,200 ml at Rs.121.",
-      "price": 121,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07QD4F5S1?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T01:07:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07QD4F5S1.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07QD4F5S1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07QD4F5S1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
