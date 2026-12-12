@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T12:51:24Z",
+  "updated_at": "2026-12-12T13:06:14Z",
   "deals": [
+    {
+      "title": "GRAB OneOdio A70 BT Over Ear Wireless Headphones @4065₹(Coupon+ Bank offer)",
+      "price": 4065,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FNJZXR26?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T13:06:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517201.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FNJZXR26.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FNJZXR26.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ABOUT SPACE Coffee Table - Portable Wooden Centre Table with Partition Storage - DIY Furniture - Sofa Tea Poyee for Living Room, Home, Office (White & Teak - L 90 x B 40 x H 43 cm) @2084₹(Apply coupon + Bank offer)",
       "price": 2084,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FXFG8QL4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FXFG8QL4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Park Avenue Perfume Deodorant Spray for Men 150 ml at 112",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B007E9I11K?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T05:22:53Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B007E9I11K.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B007E9I11K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B007E9I11K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
