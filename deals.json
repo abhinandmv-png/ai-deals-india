@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T12:51:09Z",
+  "updated_at": "2026-12-12T12:51:14Z",
   "deals": [
+    {
+      "title": "iBall IEM Earphones With Hi-Fi Sound @799₹",
+      "price": 799,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HMJGTSH3?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T12:51:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HMJGTSH3.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HMJGTSH3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HMJGTSH3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Judge by Prestige InstaAir Digital 4L Air Fryer 80% less Oil Consumption @2,999₹",
       "price": 2999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07572NZLN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07572NZLN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Dabur Honey 750g Refill Pouch at ₹178.",
-      "price": 178,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CJ4VSDLJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T05:22:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CJ4VSDLJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CJ4VSDLJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CJ4VSDLJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
