@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T14:22:48Z",
+  "updated_at": "2026-12-12T14:36:12Z",
   "deals": [
+    {
+      "title": "Maxoshine Fan Duster @490.",
+      "price": 490,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DHV7SSSF?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T14:36:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DHV7SSSF.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DHV7SSSF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DHV7SSSF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB : Pack Of 6 Women’s Thermal Socks at 169.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00LTKL1ZS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00LTKL1ZS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "₹199 :",
-      "price": 199,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08HZTK4HW?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T09:06:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515243.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08HZTK4HW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08HZTK4HW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
