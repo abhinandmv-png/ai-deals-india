@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T13:21:43Z",
+  "updated_at": "2026-12-12T13:36:19Z",
   "deals": [
+    {
+      "title": "AGARO Grand Egg Boiler And Poacher, 2-in1 Boils 8 Eggs, Poach 4 Eggs, Steamed Vegetables, 3 Boiling Types, Stainless Steel Body, Transparent Lid, 500W, Silver @990₹",
+      "price": 990,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B257ZYVB?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T13:36:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517213.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B257ZYVB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B257ZYVB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "💥💥 Garbage Bags (Pack of 3, 90Pcs) @ 90₹ Apply 50% Off Coupon",
       "price": 90,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HGR7233H.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HGR7233H.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loottt fasttt💥💥💥 Loot : Rexivo Shoe Cleaning Wipes (80 Pcs) – Only ₹88🤯 ✨Instant Sneaker & Shoe Cleaner Wipes ✨Suitable for White Shoes, Sports Shoes & Leather Footwear ✨Portable Stain Remover for Travel & Daily Use Buy ",
-      "price": 88,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HLRLJGB4?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T06:21:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515212.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HLRLJGB4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HLRLJGB4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
