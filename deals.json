@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T14:41:28Z",
+  "updated_at": "2026-12-12T14:41:34Z",
   "deals": [
+    {
+      "title": "Presto! Detergent Bar | 250g | 4 Count Rs. 125",
+      "price": 125,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DTF7SRB7?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T14:41:33Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0DTF7SRB7.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DTF7SRB7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DTF7SRB7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pigeon Electric Kettle 1.5L @479.",
       "price": 479,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GDMC31K2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GDMC31K2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "215",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08F7WGMWG?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T09:07:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515247.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08F7WGMWG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08F7WGMWG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
