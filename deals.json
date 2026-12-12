@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T13:06:14Z",
+  "updated_at": "2026-12-12T13:06:24Z",
   "deals": [
+    {
+      "title": "🔥 VYORA Storage Box and Organiser Saree Covers with Zip Transparent | Storage Bags for Clothes Large,22L @465₹",
+      "price": 465,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HJWTX6C4?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T13:06:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517202.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HJWTX6C4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HJWTX6C4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB OneOdio A70 BT Over Ear Wireless Headphones @4065₹(Coupon+ Bank offer)",
       "price": 4065,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FMPBQ8L5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FMPBQ8L5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Xiaomi (164 cm) 65 inch X Pro 4K QLED Google TV @ ₹54,999 Get Flat ₹5,000 off with HDFC EMI",
-      "price": 54999,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FXFG8QL4?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T05:52:34Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0FXFG8QL4.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FXFG8QL4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FXFG8QL4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
