@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T13:36:19Z",
+  "updated_at": "2026-12-12T13:51:12Z",
   "deals": [
+    {
+      "title": "Loot 749₹ Apply ₹250 Off Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HQCJZ2FL?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T13:51:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517214.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HQCJZ2FL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HQCJZ2FL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "AGARO Grand Egg Boiler And Poacher, 2-in1 Boils 8 Eggs, Poach 4 Eggs, Steamed Vegetables, 3 Boiling Types, Stainless Steel Body, Transparent Lid, 500W, Silver @990₹",
       "price": 990,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09V12PT9H.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09V12PT9H.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Boldfit Jackets for Men Stylish Casual Winter Jacket for Men All Weather Lightweight Jacket Man Full Sleeves Jackets for Man Winter Wear Sweatshirt",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HGR7233H?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T06:36:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515214.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HGR7233H.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HGR7233H.01.LZZZZZZZ.jpg"
       ]
     }
   ]
