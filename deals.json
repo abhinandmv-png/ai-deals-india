@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T17:23:25Z",
+  "updated_at": "2026-12-12T17:23:32Z",
   "deals": [
+    {
+      "title": "Myntra | Upto 88% Off On Handbags Lavie : Caprese : Lino Perros : Baggit : DressBerry : MasterLink : Myntra : Upto 88% Off On House Of Pataudi Clothing. Women : Men : Footwears : Women : Men : Boys Cotton Vest Tank Top @",
+      "price": 69,
+      "original_price": 575,
+      "category": "Fashion",
+      "badge": "88% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HKKFD9ZD?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T17:23:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HKKFD9ZD.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HKKFD9ZD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HKKFD9ZD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra | Upto 88% Off On Handbags Lavie : Caprese : Lino Perros : Baggit : DressBerry : MasterLink : Myntra : Upto 88% Off On House Of Pataudi Clothing. Women : Men : Footwears : Women : Men : Spykar Men Ricardo Straight",
       "price": 1055,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07KYPZHJ9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07KYPZHJ9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. Loottt fasttt💥💥💥 Loot : Stainless Steel Clothes Drying Rope 10 Meter with Hooks – Only ₹199🤯 ✨Strong Steel Clothesline for Everyday Use ✨Rust-Resistant Design for Long-Term Convenience ✨Suitable for Balcony, Travel, C",
-      "price": 199,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HM7LSKZ3?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T11:36:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515270.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HM7LSKZ3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HM7LSKZ3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
