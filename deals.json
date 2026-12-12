@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T14:36:12Z",
+  "updated_at": "2026-12-12T14:41:28Z",
   "deals": [
+    {
+      "title": "Pigeon Electric Kettle 1.5L @479.",
+      "price": 479,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07WMS7TWB?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T14:41:27Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07WMS7TWB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Maxoshine Fan Duster @490.",
       "price": 490,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08F7WGMWG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08F7WGMWG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab faaaast 🔥 Havells Florence 1200mm Ceiling Fan at ₹6,079. Other colour costs more 🔥",
-      "price": 6079,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00LTKL1ZS?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T09:07:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515246.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00LTKL1ZS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00LTKL1ZS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
