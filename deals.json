@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T13:51:42Z",
+  "updated_at": "2026-12-12T13:51:48Z",
   "deals": [
+    {
+      "title": "DROGO Alpha-X Ergonomic Gaming Chair with Footrest at ₹11,389 + Card Discount.",
+      "price": 11389,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H41M73HT?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T13:51:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H41M73HT.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H41M73HT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H41M73HT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Story@home 400 GSM Sherpa Blanket for Winter @1529₹ Apply 10% Off Coupon :",
       "price": 1529,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B099WQ8J9H.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B099WQ8J9H.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "HRX Parabola 3-Piece Luggage Set @3799",
-      "price": 3799,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HHPBQKPB?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T07:23:36Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0HHPBQKPB.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HHPBQKPB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HHPBQKPB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
