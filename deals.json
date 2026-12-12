@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T12:51:14Z",
+  "updated_at": "2026-12-12T12:51:24Z",
   "deals": [
+    {
+      "title": "ABOUT SPACE Coffee Table - Portable Wooden Centre Table with Partition Storage - DIY Furniture - Sofa Tea Poyee for Living Room, Home, Office (White & Teak - L 90 x B 40 x H 43 cm) @2084₹(Apply coupon + Bank offer)",
+      "price": 2084,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FCC6BP8Z?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T12:51:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517199.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FCC6BP8Z.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FCC6BP8Z.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "iBall IEM Earphones With Hi-Fi Sound @799₹",
       "price": 799,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B007E9I11K.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B007E9I11K.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "449 | Regular: 649",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07572NZLN?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T05:22:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07572NZLN.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07572NZLN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07572NZLN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
