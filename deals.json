@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T16:21:56Z",
+  "updated_at": "2026-12-12T17:22:53Z",
   "deals": [
+    {
+      "title": "Myntra | Upto 88% Off On Handbags Lavie : Caprese : Lino Perros : Baggit : DressBerry : MasterLink : Myntra : Upto 88% Off On House Of Pataudi Clothing. Women : Men : Footwears : Women : Men : Palmolive Luminous Oil Invi",
+      "price": 308,
+      "original_price": 2567,
+      "category": "Fashion",
+      "badge": "88% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08CFPCVR4?tag=premiumde066c-21",
+      "posted_at": "2026-12-12T17:22:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B08CFPCVR4.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08CFPCVR4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08CFPCVR4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 87% off on Libas Women Clothing. Kurta : Kurta Sets : Larah by Borosil Moon Milky Way Dinner Set at ₹1698.",
       "price": 1698,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C4DNVPX5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C4DNVPX5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1099",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DR2KY86J?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T11:21:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515266.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DR2KY86J.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DR2KY86J.01.LZZZZZZZ.jpg"
       ]
     }
   ]
