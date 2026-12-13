@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T01:40:18Z",
+  "updated_at": "2026-12-13T01:40:30Z",
   "deals": [
+    {
+      "title": "[SBI CC] Wipro Elato CAF 201 Digital Air Fryer at Rs.3688.",
+      "price": 3688,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FGPMXG9P?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T01:40:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517301.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FGPMXG9P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FGPMXG9P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ Apply 3% Coupon] Solimo Microfibre Reversible Comforter, Double at Rs. 1163.",
       "price": 1163,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G3WRHNFF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G3WRHNFF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. Loottt fasttt💥💥💥 Loot : Bhuvenika Premium Mixed Dry Fruits (1kg) – Only ₹464🤯 ✨Mix of Almonds, Cashews & Pistachios ✨Includes Raisins, Black Raisins & Apricots ✨Assorted Crunchy Trail Mix for Daily Snacking Buy Now👇🏻 ",
-      "price": 464,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HLG1JX2V?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T14:07:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515300.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HLG1JX2V.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HLG1JX2V.01.LZZZZZZZ.jpg"
       ]
     }
   ]
