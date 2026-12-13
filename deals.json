@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T17:28:27Z",
+  "updated_at": "2026-12-13T17:42:56Z",
   "deals": [
+    {
+      "title": "MAHARAJA Classic Plastic Table & Chair Set (4 Chair+1 Table) at ₹4,490",
+      "price": 4490,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FBWCHZHH?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T17:42:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FBWCHZHH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FBWCHZHH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FBWCHZHH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 50% Off : Adidas Samba Shoes. More :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H2PW7WKN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H2PW7WKN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Crompton Amica Pro 15L | @7209",
-      "price": 7209,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D62M6S8N?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T05:22:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515398.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D62M6S8N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D62M6S8N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
