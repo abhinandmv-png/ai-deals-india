@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T02:09:59Z",
+  "updated_at": "2026-12-13T02:54:37Z",
   "deals": [
+    {
+      "title": "wipro 4+1 Extension Board,pack of 2 at Rs.591.",
+      "price": 591,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BBZSHLP7?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T02:54:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517307.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BBZSHLP7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BBZSHLP7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "PSF20 2-Inch (58mm) Inkless Portable Bluetooth Thermal Label Printer, at Rs.2048.",
       "price": 2048,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01GFTEV5Y.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01GFTEV5Y.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Safari Roma Hard Luggage Trolley Bag 2279",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B097G8FB4C?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T15:06:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515310.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B097G8FB4C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B097G8FB4C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
