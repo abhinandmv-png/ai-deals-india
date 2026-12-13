@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T06:24:45Z",
+  "updated_at": "2026-12-13T06:25:12Z",
   "deals": [
+    {
+      "title": "Aristocrat Backpack at 289 + 20 SC Apply Coupon + Supercoin Head & Shoulders Anti Dandruff Shampoo 1L @381",
+      "price": 381,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0764M9QVV?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T06:25:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517333.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0764M9QVV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0764M9QVV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Aristocrat Backpack at 289 + 20 SC Apply Coupon + Supercoin Pureit 25 Litre Water Geyser @5993.",
       "price": 5993,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DCG5GBYV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DCG5GBYV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "55% Off : Dabur Gulabari Rose Soap (Pack Of 4) @131.",
-      "price": 131,
-      "original_price": 291,
-      "category": "Shopping",
-      "badge": "55% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D6B9HZ6N?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T23:22:58Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0D6B9HZ6N.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D6B9HZ6N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D6B9HZ6N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
