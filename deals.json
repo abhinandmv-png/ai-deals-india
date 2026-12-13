@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T13:27:45Z",
+  "updated_at": "2026-12-13T13:27:52Z",
   "deals": [
+    {
+      "title": "Spykar Deep Nylon Standard Length Full Sleeve Jacket Men @1649₹",
+      "price": 1649,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BCG6Y81D?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T13:27:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0BCG6Y81D.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BCG6Y81D.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BCG6Y81D.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB : India's 1st Voice-Controlled Pedestal Fan @6998. Apply ₹1000 Off Coupon : 40W | 8 Speeds | Remote Control | Touch Display | 3D Movement | 2 Year Warranty",
       "price": 6998,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B097GCHTM4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B097GCHTM4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Marks & Spencer Women's Slim High Rise Jeans @ Rs.599",
-      "price": 599,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D9Y2Y29D?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T03:22:51Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0D9Y2Y29D.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D9Y2Y29D.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D9Y2Y29D.01.LZZZZZZZ.jpg"
       ]
     }
   ]
