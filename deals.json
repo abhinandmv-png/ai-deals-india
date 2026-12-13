@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T16:42:52Z",
+  "updated_at": "2026-12-13T17:28:27Z",
   "deals": [
+    {
+      "title": "Upto 50% Off : Adidas Samba Shoes. More :",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "50% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B097JJ2CK6?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T17:28:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517408.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B097JJ2CK6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B097JJ2CK6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "LOOT 🔥 955",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D62M6S8N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D62M6S8N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AJIO Grab : Upto 85% Off On Jack & Jones Clothing. Master Link : T-Shirts : Shirts : Jeans : Sweatshirts & Sweaters : Jackets : Shorts : Trackpants : Trousers : #ajio Park Avenue Ultimate Grooming Kit 9in1 Combo Grooming",
-      "price": 765,
-      "original_price": 5100,
-      "category": "Fashion",
-      "badge": "85% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GV4FTGLW?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T05:08:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515397.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GV4FTGLW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GV4FTGLW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
