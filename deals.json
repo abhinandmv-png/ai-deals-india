@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T05:39:39Z",
+  "updated_at": "2026-12-13T05:39:47Z",
   "deals": [
+    {
+      "title": "Apply ₹1000 Off Coupon 4999 :",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HQC2P8CD?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T05:39:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517321.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HQC2P8CD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HQC2P8CD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "MamyPoko Pants Baby Diapers (M), 87 Count @723.",
       "price": 723,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H5QS4JC1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H5QS4JC1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "835",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H5R5WLV9?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T17:51:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515340.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H5R5WLV9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H5R5WLV9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
