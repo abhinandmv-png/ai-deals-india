@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T02:09:41Z",
+  "updated_at": "2026-12-13T02:09:50Z",
   "deals": [
+    {
+      "title": "Go24 pexpo Stainless Steel Water Bottle,1000 ml at Rs.219.",
+      "price": 219,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C9TT3K1K?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T02:09:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517304.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C9TT3K1K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C9TT3K1K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Red Tape Athleisure Sports Shoes for Men at Rs.1336.",
       "price": 1336,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08CRW18NN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08CRW18NN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "29",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HTJSW3GD?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T14:52:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HTJSW3GD.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HTJSW3GD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HTJSW3GD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
