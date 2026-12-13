@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T19:11:05Z",
+  "updated_at": "2026-12-13T00:54:35Z",
   "deals": [
+    {
+      "title": "Bajaj Almond Drops Ultralight Body Lotion, 600 ml at Rs.223.",
+      "price": 223,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FDWZ7JJN?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T00:54:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517294.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FDWZ7JJN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FDWZ7JJN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 88% Off On House Of Pataudi Clothing. Women : Men : Footwears : Women : Men : Myntra Loot : Upto 60% off on Nike + 10% Off With Coupon Apply Coupon : PREPAIDNIKEOFF10 Men’s : Women : Extra 15% OFF on Buying",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HKZB24SP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HKZB24SP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". AmazonBasics Pop-Up Toaster 2 Slice 600W 921",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GV44K8KS?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T12:36:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GV44K8KS.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GV44K8KS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GV44K8KS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
