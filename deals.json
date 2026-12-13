@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T05:26:43Z",
+  "updated_at": "2026-12-13T05:39:39Z",
   "deals": [
+    {
+      "title": "MamyPoko Pants Baby Diapers (M), 87 Count @723.",
+      "price": 723,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B8HJGLRH?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T05:39:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0B8HJGLRH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B8HJGLRH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B8HJGLRH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "850",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H5R5WLV9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H5R5WLV9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "89",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B06XBXHCCY?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T17:22:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B06XBXHCCY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B06XBXHCCY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B06XBXHCCY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
