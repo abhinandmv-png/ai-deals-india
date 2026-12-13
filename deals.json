@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T01:39:50Z",
+  "updated_at": "2026-12-13T01:39:59Z",
   "deals": [
+    {
+      "title": "Presto! Bamboo Kitchen Towel at Rs.112.",
+      "price": 112,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HGGHYNQB?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T01:39:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517298.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HGGHYNQB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HGGHYNQB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "EcoLink Pocket Pal Handheld Fan at Rs.1144.",
       "price": 1144,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DSW8HFX8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DSW8HFX8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "FAAASSSTTT 🔥 699₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B749CCHF?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T13:21:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515290.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B749CCHF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B749CCHF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
