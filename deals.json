@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T05:39:47Z",
+  "updated_at": "2026-12-13T05:54:40Z",
   "deals": [
+    {
+      "title": "@331",
+      "price": 331,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HFYVDKCS?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T05:54:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517324.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HFYVDKCS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HFYVDKCS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Apply ₹1000 Off Coupon 4999 :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FN3W6MMH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FN3W6MMH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "47",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H5QS4JC1?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T18:06:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H5QS4JC1.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H5QS4JC1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H5QS4JC1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
