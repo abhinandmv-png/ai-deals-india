@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T13:42:48Z",
+  "updated_at": "2026-12-13T14:12:11Z",
   "deals": [
+    {
+      "title": "Lowest : Aquaguard Delight Aquasaver RO+UV+UF | 2 Year Filter Life at 9400. *Apply ₹2000 Off Coupon + Pay Using Credit Card.",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F5PXXWM9?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T14:12:11Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0F5PXXWM9.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F5PXXWM9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F5PXXWM9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 67% Off + Extra 20% Off On Puma Clothing Men's : Women's : Apply Both Codes : EPIC10 | PREMIUM10 GRAB : AGEasy Fully Automatic Digital BP Monitor @999.",
       "price": 999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09268KD7J.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09268KD7J.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pack of 3 402 : Regular price -- 2500₹",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HQCBJRJG?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T04:07:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515389.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HQCBJRJG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HQCBJRJG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
