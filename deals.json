@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T06:12:01Z",
+  "updated_at": "2026-12-13T06:24:45Z",
   "deals": [
+    {
+      "title": "Aristocrat Backpack at 289 + 20 SC Apply Coupon + Supercoin Pureit 25 Litre Water Geyser @5993.",
+      "price": 5993,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HP9DQ7ST?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T06:24:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517331.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HP9DQ7ST.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HP9DQ7ST.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pandhal Mattanchere Spice Matured Plum Cake, Rich Fruit Cake, 850g at 149 **Edit : Over Now**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D6B9HZ6N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D6B9HZ6N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Puma Sweatshirt 🔥 875₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G49N9LT8?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T19:36:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0G49N9LT8.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G49N9LT8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G49N9LT8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
