@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T17:42:56Z",
+  "updated_at": "2026-12-13T18:13:23Z",
   "deals": [
+    {
+      "title": "Deal Price ₹7749",
+      "price": 7749,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HDPLHJ35?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T18:13:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517416.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HDPLHJ35.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HDPLHJ35.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "MAHARAJA Classic Plastic Table & Chair Set (4 Chair+1 Table) at ₹4,490",
       "price": 4490,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F7LVXWP5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F7LVXWP5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Jam & Honey Boys Co-ord set at 191.",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H2PW7WKN?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T05:37:54Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H2PW7WKN.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H2PW7WKN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H2PW7WKN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
