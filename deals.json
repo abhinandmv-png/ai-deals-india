@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T02:54:37Z",
+  "updated_at": "2026-12-13T03:27:00Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 75% Off On Van Heusen Clothing. Set Wet Ice Perfume for Men, 100ml @ Rs.148 **Apply 46% Off Coupon** :",
+      "price": 148,
+      "original_price": 592,
+      "category": "Fashion",
+      "badge": "75% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CM3FCQ2B?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T03:27:00Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0CM3FCQ2B.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CM3FCQ2B.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CM3FCQ2B.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "wipro 4+1 Extension Board,pack of 2 at Rs.591.",
       "price": 591,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HPNMLHFX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HPNMLHFX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 1,599₹ Pigeon by Stovekraft Cruise 1800 watt Induction Cooktop With Crystal Glass",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01GFTEV5Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-02T15:07:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515311.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01GFTEV5Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01GFTEV5Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
