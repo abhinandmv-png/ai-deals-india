@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T06:57:38Z",
+  "updated_at": "2026-12-13T07:42:04Z",
   "deals": [
+    {
+      "title": "547",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B097JM3NX5?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T07:42:03Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B097JM3NX5.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B097JM3NX5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B097JM3NX5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Party Propz Led Crystal Ball Lights - 3.5m, 14 LED Christmas Decoration @119₹",
       "price": 119,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00YGH0FQC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00YGH0FQC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Longway Infralite Pro 2200W Infrared Hot Plate Cooktop at Rs.2376.",
-      "price": 2376,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DYDVWM89?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T01:07:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515370.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DYDVWM89.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DYDVWM89.01.LZZZZZZZ.jpg"
       ]
     }
   ]
