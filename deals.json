@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T13:27:52Z",
+  "updated_at": "2026-12-13T13:42:48Z",
   "deals": [
+    {
+      "title": "Upto 67% Off + Extra 20% Off On Puma Clothing Men's : Women's : Apply Both Codes : EPIC10 | PREMIUM10 GRAB : AGEasy Fully Automatic Digital BP Monitor @999.",
+      "price": 999,
+      "original_price": 3027,
+      "category": "Electronics",
+      "badge": "67% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FPCXNVPL?tag=premiumde066c-21",
+      "posted_at": "2026-12-13T13:42:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517385.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FPCXNVPL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FPCXNVPL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Spykar Deep Nylon Standard Length Full Sleeve Jacket Men @1649₹",
       "price": 1649,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HQCBJRJG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HQCBJRJG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Safari School Backpack 36L @589",
-      "price": 589,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B097GCHTM4?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T03:52:52Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B097GCHTM4.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B097GCHTM4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B097GCHTM4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
