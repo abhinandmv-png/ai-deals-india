@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T05:19:38Z",
+  "updated_at": "2026-12-14T05:19:51Z",
   "deals": [
+    {
+      "title": "🔥🔥 Available in many more colours",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HLPXS5T4?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T05:19:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517458.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HLPXS5T4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HLPXS5T4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab @3757",
       "price": 3757,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HDCYV7KF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HDCYV7KF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "4499",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F5BDTR4K?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T10:52:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515454.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F5BDTR4K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F5BDTR4K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
