@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T18:28:56Z",
+  "updated_at": "2026-12-14T18:58:52Z",
   "deals": [
+    {
+      "title": "81",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09ZBDX3PG?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T18:58:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09ZBDX3PG.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09ZBDX3PG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09ZBDX3PG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Tata Grand Coffee - 200g 317",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H46BLM4L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H46BLM4L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "13",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CP7GSDHS?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T18:22:23Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CP7GSDHS.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CP7GSDHS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CP7GSDHS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
