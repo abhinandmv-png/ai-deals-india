@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T05:49:12Z",
+  "updated_at": "2026-12-14T06:03:34Z",
   "deals": [
+    {
+      "title": "@599",
+      "price": 599,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HRFRHCHX?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T06:03:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517465.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HRFRHCHX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HRFRHCHX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@338 Grab🔥🔥 Other colour costs more 🔥",
       "price": 338,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CZ4BLF8W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CZ4BLF8W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "224 🔥🔥 2040 Coupon Havells 1200mm Ambrose Energy Saving High Speed Ceiling Fan",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CSMZBLWJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T11:22:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515459.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CSMZBLWJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CSMZBLWJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
