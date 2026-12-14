@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T11:48:36Z",
+  "updated_at": "2026-12-14T11:48:49Z",
   "deals": [
+    {
+      "title": ". Crompton Quartz Heater | 800 Watt Room Heater with 2 Heat Settings 1,610",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HQ6TL4WQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T11:48:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HQ6TL4WQ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HQ6TL4WQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HQ6TL4WQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "793",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HD7JWTND.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HD7JWTND.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 2,690₹ Morphy Richards 2-in-1 Blend Master 400W",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CPY6ZZ6Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T15:07:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515499.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CPY6ZZ6Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CPY6ZZ6Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
