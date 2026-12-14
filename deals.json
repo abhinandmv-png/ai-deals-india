@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T14:28:35Z",
+  "updated_at": "2026-12-14T14:43:35Z",
   "deals": [
+    {
+      "title": ".. Lowest: Nippon Paint Multipurpose Chain Lubricant Spray, 150ml @149",
+      "price": 149,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FPD153TS?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T14:43:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517545.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FPD153TS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FPD153TS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Bajaj Frore Neo Table Fan 400 MM 2369",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H9FFQ1ZC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H9FFQ1ZC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "LuvLap Baby Girls Pyjama Set @190.",
-      "price": 190,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FSKVPCSS?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T17:23:17Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0FSKVPCSS.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FSKVPCSS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FSKVPCSS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
