@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T15:13:42Z",
+  "updated_at": "2026-12-14T16:44:49Z",
   "deals": [
+    {
+      "title": ". PUMA Mens Smash Pop Sneaker 1,479",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D4D94K3Q?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T16:44:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D4D94K3Q.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D4D94K3Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D4D94K3Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "2204",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DLH1KM8W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DLH1KM8W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "207",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HC2TSRZ9?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T17:52:23Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HC2TSRZ9.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HC2TSRZ9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HC2TSRZ9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
