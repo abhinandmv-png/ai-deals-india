@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T18:42:50Z",
+  "updated_at": "2026-12-14T01:03:28Z",
   "deals": [
+    {
+      "title": "Kenneth Cole Analog-Digital Men's Watch at Rs.2569.",
+      "price": 2569,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09KYFG25V?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T01:03:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517421.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09KYFG25V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09KYFG25V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1989",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HC8J82DC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HC8J82DC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "₹150 :",
-      "price": 150,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C5HN2QLV?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T06:07:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515404.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C5HN2QLV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C5HN2QLV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
