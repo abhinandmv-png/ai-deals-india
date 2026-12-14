@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T02:03:29Z",
+  "updated_at": "2026-12-14T02:03:38Z",
   "deals": [
+    {
+      "title": "Morphy Richards Europa Drip Espresso Coffee Machine at Rs.1349.",
+      "price": 1349,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09G9MVJ64?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T02:03:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517428.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09G9MVJ64.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09G9MVJ64.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Skybags Trooper Large Size Abs Hardshell Luggage (75 Cm) at Rs.2756.",
       "price": 2756,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GT56VTYH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GT56VTYH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Nike Grab @411 : Apply 40% Off Coupon.",
-      "price": 411,
-      "original_price": 685,
-      "category": "Shopping",
-      "badge": "40% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08GM7CLRT?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T07:22:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515421.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08GM7CLRT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08GM7CLRT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
