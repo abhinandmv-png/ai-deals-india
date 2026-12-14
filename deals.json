@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T01:18:43Z",
+  "updated_at": "2026-12-14T01:48:31Z",
   "deals": [
+    {
+      "title": "Toyzone Ride-On Baby Car at Rs.659.",
+      "price": 659,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D7S9RF9N?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T01:48:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517426.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D7S9RF9N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D7S9RF9N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Havells Plastic Era 1000-Watt Dry Iron at Rs.939.",
       "price": 939,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DGVBYX8P.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DGVBYX8P.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "₹99 :",
-      "price": 99,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FN47XDZR?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T06:52:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515413.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FN47XDZR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FN47XDZR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
