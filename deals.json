@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T14:43:35Z",
+  "updated_at": "2026-12-14T15:13:35Z",
   "deals": [
+    {
+      "title": ".. Loottt fasttt💥💥💥 Loot : Flavour Foodie Premium Anjeer (1kg) – Only ₹389🤯 ✨Soft, Juicy & Naturally Dried Figs ✨Rich in Fibre & Low in Fat ✨1kg Jar Pack Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
+      "price": 389,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GWV8VDXW?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T15:13:35Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517549.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GWV8VDXW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GWV8VDXW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Lowest: Nippon Paint Multipurpose Chain Lubricant Spray, 150ml @149",
       "price": 149,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CNCY6BTG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CNCY6BTG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "3598 . Bosch 302L, MaxFlex Convert Triple Door Refrigerator 28,865₹ Flat 9,125₹ Off With SBI CC",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H9FFQ1ZC?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T17:37:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H9FFQ1ZC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H9FFQ1ZC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H9FFQ1ZC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
