@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T02:34:12Z",
+  "updated_at": "2026-12-14T02:48:31Z",
   "deals": [
+    {
+      "title": "GOBOULT Newly Launched Tenet Pro Earbuds at Rs.1499.",
+      "price": 1499,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H6B3HXXG?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T02:48:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517434.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H6B3HXXG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H6B3HXXG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@499 @1249",
       "price": 499,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08HDT835B.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08HDT835B.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "FRONTECH 27 Inch (68.58cm) Curved Gaming Monitor at 9,789",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HPK93W1V?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T08:07:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515427.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HPK93W1V.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HPK93W1V.01.LZZZZZZZ.jpg"
       ]
     }
   ]
