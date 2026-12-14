@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T15:13:35Z",
+  "updated_at": "2026-12-14T15:13:42Z",
   "deals": [
+    {
+      "title": "2204",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B7MMYBFR?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T15:13:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0B7MMYBFR.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B7MMYBFR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B7MMYBFR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Loottt fasttt💥💥💥 Loot : Flavour Foodie Premium Anjeer (1kg) – Only ₹389🤯 ✨Soft, Juicy & Naturally Dried Figs ✨Rich in Fibre & Low in Fat ✨1kg Jar Pack Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
       "price": 389,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HC2TSRZ9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HC2TSRZ9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". CAHOOT Men's Jeans 🔥 279₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CNCY6BTG?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T17:52:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CNCY6BTG.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CNCY6BTG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CNCY6BTG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
