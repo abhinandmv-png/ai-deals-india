@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T07:19:17Z",
+  "updated_at": "2026-12-14T08:04:06Z",
   "deals": [
+    {
+      "title": "Loot : 11 : All colors",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GHX4B44B?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T08:04:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GHX4B44B.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GHX4B44B.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GHX4B44B.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Prestige 500W Nexus Mixer Grinder with 3 Stainless Steel jars|1200ml Wet Jar,800ml dry jar, 400ml chutney jar|3 Super-efficient Blades|3 motor setting|Sturdy Handles |2 Yrs Warranty|White & Rose Gold Deal Price ₹1663",
       "price": 1663,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C5MXF7GF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C5MXF7GF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 699₹ Tygot 3366 Aluminum Tripod (55-Inch), Universal Lightweight Tripod",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08MCDZH1G?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T12:07:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515471.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08MCDZH1G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08MCDZH1G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
