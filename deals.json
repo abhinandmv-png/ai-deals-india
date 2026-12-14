@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T02:03:38Z",
+  "updated_at": "2026-12-14T02:18:34Z",
   "deals": [
+    {
+      "title": "Bombay Shaving Company Beard Trimmer for Man at Rs.599.",
+      "price": 599,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D2HFN2N1?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T02:18:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517430.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D2HFN2N1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D2HFN2N1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Morphy Richards Europa Drip Espresso Coffee Machine at Rs.1349.",
       "price": 1349,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B096MP8YC7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B096MP8YC7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Portable Mini Fan with LED Light @ 605.",
-      "price": 605,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GT56VTYH?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T07:37:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515423.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GT56VTYH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GT56VTYH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
