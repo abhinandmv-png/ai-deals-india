@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T01:03:28Z",
+  "updated_at": "2026-12-14T01:03:37Z",
   "deals": [
+    {
+      "title": "Maniac Mens Solid Full Sleeve T-Shirt at Rs.768. Apply 3% coupon.",
+      "price": 768,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FQNX65G7?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T01:03:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517422.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FQNX65G7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FQNX65G7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Kenneth Cole Analog-Digital Men's Watch at Rs.2569.",
       "price": 2569,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GTVH6J5S.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GTVH6J5S.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loottt fasttt💥💥💥 Loot : Stainless Steel Clothes Drying Rope 10 Meter with Hooks – Only ₹199🤯 ✨Strong Steel Clothesline for Everyday Use ✨Rust-Resistant Design for Long-Term Convenience ✨Suitable for Balcony, Travel, Camp",
-      "price": 199,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HC8J82DC?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T06:07:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515405.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HC8J82DC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HC8J82DC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
