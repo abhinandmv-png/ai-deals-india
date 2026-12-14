@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T04:33:33Z",
+  "updated_at": "2026-12-14T05:18:35Z",
   "deals": [
+    {
+      "title": "Sony 164 cm (65 inches) BRAVIA 8M2 Series 4K Ultra HD Smart OLED Google TV K-65XR80M2 @2,72,490",
+      "price": 272490,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F7X3XBNC?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T05:18:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517454.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F7X3XBNC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F7X3XBNC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "85% off on snitch clothing🔥 Prestige Ace Aluminium Non-Stick Cookware Set 3 pcs @790",
       "price": 790,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07FW8H9C1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07FW8H9C1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "849",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08C33DRZY?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T10:08:08Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B08C33DRZY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08C33DRZY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08C33DRZY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
