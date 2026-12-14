@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T08:04:06Z",
+  "updated_at": "2026-12-14T08:04:20Z",
   "deals": [
+    {
+      "title": "Grab🔥🔥 UPTO 83% OFF On MANGO CLOTHING (PREMIUM BRAND ) Women Men Boys Girls IFB 9 Kg 5 Star Fully Automatic Front Load Washing Machine at ₹30,865 With bank offers 🔥🔥🔥",
+      "price": 30865,
+      "original_price": 181559,
+      "category": "Fashion",
+      "badge": "83% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F8QV7RCR?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T08:04:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517485.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F8QV7RCR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F8QV7RCR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot : 11 : All colors",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07VX71FZP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07VX71FZP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 6,149₹ Coupon + Bank Offer AO Smith Geyser 15 Litre 5 Star Rating (BEE) | Powerful 2KW Heating",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C5MXF7GF?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T12:22:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515472.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C5MXF7GF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C5MXF7GF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
