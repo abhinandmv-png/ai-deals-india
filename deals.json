@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T05:18:35Z",
+  "updated_at": "2026-12-14T05:18:44Z",
   "deals": [
+    {
+      "title": "@268 Other colour costs more 🔥",
+      "price": 268,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09NNG1P81?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T05:18:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517455.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09NNG1P81.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09NNG1P81.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Sony 164 cm (65 inches) BRAVIA 8M2 Series 4K Ultra HD Smart OLED Google TV K-65XR80M2 @2,72,490",
       "price": 272490,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GPQR66B7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GPQR66B7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "98",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07FW8H9C1?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T10:22:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07FW8H9C1.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07FW8H9C1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07FW8H9C1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
