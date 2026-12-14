@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T08:43:43Z",
+  "updated_at": "2026-12-14T09:03:37Z",
   "deals": [
+    {
+      "title": "@545",
+      "price": 545,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DTF6JY8R?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T09:03:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517493.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DTF6JY8R.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DTF6JY8R.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Shree Murli Jumbo Handpicked Phool Makhana 100g At.169",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09NLWX4J1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09NLWX4J1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Symbol Quilted Puffer Jacket for Woman at 699",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07V28C85R?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T12:53:03Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B07V28C85R.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07V28C85R.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07V28C85R.01.LZZZZZZZ.jpg"
       ]
     }
   ]
