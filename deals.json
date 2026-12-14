@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T18:58:52Z",
+  "updated_at": "2026-12-14T19:13:40Z",
   "deals": [
+    {
+      "title": ". Timex Marlin Moonphase Watch 6,739₹ Coupon : TIME2SAVE Myntra : Roadster Casual Shoes Upto 90% Off Men : 50",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07ZD3C54L?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T19:13:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07ZD3C54L.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07ZD3C54L.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07ZD3C54L.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "81",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HPTFH4ZL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HPTFH4ZL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "8",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H46BLM4L?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T18:37:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H46BLM4L.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H46BLM4L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H46BLM4L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
