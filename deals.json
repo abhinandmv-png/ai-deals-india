@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T08:43:25Z",
+  "updated_at": "2026-12-14T08:43:31Z",
   "deals": [
+    {
+      "title": "Happer Premium Clothes Stand 3 Layer 24 Hanger Rods At.1698",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08243CLRL?tag=premiumde066c-21",
+      "posted_at": "2026-12-14T08:43:31Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B08243CLRL.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08243CLRL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08243CLRL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "LION BRAND SAFFRON 1g Premium Kashmiri (Pack Of 1 (1Gm))At.389",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D5V3VFDM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D5V3VFDM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 🔥 4,479₹ Lee Cooper Chronograph Black Round Dial Men's Watch",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BHHC9D3H?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T12:22:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515475.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BHHC9D3H.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BHHC9D3H.01.LZZZZZZZ.jpg"
       ]
     }
   ]
