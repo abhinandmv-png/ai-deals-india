@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T02:28:53Z",
+  "updated_at": "2026-12-15T03:13:45Z",
   "deals": [
+    {
+      "title": "Portronics Toad 9 Wireless Bluetooth Mouse at Rs.541.",
+      "price": 541,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GQV8QS26?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T03:13:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517594.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQV8QS26.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GQV8QS26.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Sanas Tin Container 6Pc Gift boxes Unicorn Box Storage At.399",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F6WCM19M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F6WCM19M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apply 25% Off Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "25% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FGJ4KPCN?tag=premiumde066c-21",
-      "posted_at": "2026-12-03T19:07:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FGJ4KPCN.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FGJ4KPCN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FGJ4KPCN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
