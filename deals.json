@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T14:59:03Z",
+  "updated_at": "2026-12-15T14:59:19Z",
   "deals": [
+    {
+      "title": ". Ant Esports GS170 Gaming Speaker for PC 399₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C4B6DT63?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T14:59:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517691.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C4B6DT63.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C4B6DT63.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". JBL Wave Buds 2 Ear Buds Wireless Bluetooth 2,799₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H9T73HJ7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H9T73HJ7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 1,299₹ CADLEC CookMate 2000W Induction Cooktop for Home & Kitchen",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DP9GKKPL?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T13:03:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515741.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DP9GKKPL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DP9GKKPL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
