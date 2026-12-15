@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T09:43:56Z",
+  "updated_at": "2026-12-15T09:58:55Z",
   "deals": [
+    {
+      "title": "GRAB : Quilt Cover Double Bed @689.",
+      "price": 689,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HVYBR2FY?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T09:58:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517640.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HVYBR2FY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HVYBR2FY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Nike Grab (Pack Of 2) @190.",
       "price": 190,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CYSWYSD5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CYSWYSD5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "388 | Regular: 555",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DTHYV32X?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T05:29:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515634.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DTHYV32X.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DTHYV32X.01.LZZZZZZZ.jpg"
       ]
     }
   ]
