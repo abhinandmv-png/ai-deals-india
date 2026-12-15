@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T15:59:04Z",
+  "updated_at": "2026-12-15T17:59:07Z",
   "deals": [
+    {
+      "title": "1098",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B079HR6H53?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T17:59:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517712.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B079HR6H53.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B079HR6H53.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". FCUK Black Dial Analog Watch 1203",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F89KKB91.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F89KKB91.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Vaseline Daily Brightening Body Lotion 400ml 198₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09ZL9QY3B?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T13:48:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515748.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09ZL9QY3B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09ZL9QY3B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
