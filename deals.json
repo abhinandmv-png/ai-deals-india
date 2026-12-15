@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T12:59:22Z",
+  "updated_at": "2026-12-15T13:13:58Z",
   "deals": [
+    {
+      "title": ". Giordano Analog Stylish Women Watch 1999",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CFHDCNQV?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T13:13:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CFHDCNQV.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CFHDCNQV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CFHDCNQV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 239₹ ZEBRONICS Wireless Mouse, 2.4GHz, 3200 DPI, 3 Buttons, Comfortable & Ergonomic",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B8QC4TXG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B8QC4TXG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "9",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HG5G3YZ9?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T10:12:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HG5G3YZ9.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HG5G3YZ9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HG5G3YZ9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
