@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T14:14:06Z",
+  "updated_at": "2026-12-15T14:14:30Z",
   "deals": [
+    {
+      "title": "419 Apply 40% Off Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "40% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HJ5YHPM2?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T14:14:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HJ5YHPM2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HJ5YHPM2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HJ5YHPM2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "NutriGlow Wine Facial Kit , 250gm+10ml Free Face Massager Rs. 441",
       "price": 441,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F23WNRYP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F23WNRYP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". DANIEL KLEIN Analog Blue Dial Women's Leather Watch 1,035₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07V56JHDX?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T11:12:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515714.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07V56JHDX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07V56JHDX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
