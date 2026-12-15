@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T12:46:29Z",
+  "updated_at": "2026-12-15T12:59:04Z",
   "deals": [
+    {
+      "title": ". RR Signature 1200 MM Morpheus Deco High Speed Ceiling Fan 1199",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CTKQT7ZL?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T12:59:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CTKQT7ZL.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CTKQT7ZL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CTKQT7ZL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "129",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07P8MXV2C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07P8MXV2C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🪙 24 KT GOLD Grab LOWER THAN MARKET WHP Jewellers 24kt (999) 1 gram at Rs.12705 Pay Using SBi Credit/Debit Cards to get 750 Discount + 500 Cashback 👉",
-      "price": 12705,
-      "original_price": 12705,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CZTGRS2S?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T09:27:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CZTGRS2S.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CZTGRS2S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CZTGRS2S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
