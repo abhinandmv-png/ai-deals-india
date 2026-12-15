@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T11:44:00Z",
+  "updated_at": "2026-12-15T11:58:55Z",
   "deals": [
+    {
+      "title": ". GUESS Round 44mm Black Dial Analog Men Watch 9,421",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CCDR34MH?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T11:58:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CCDR34MH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CCDR34MH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CCDR34MH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". MMTC PAMP 24K (999.9+) Purest 1g Gold Bar, Lotus 1g Coin 11,632 With Bank Offer",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GZWD7LF9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GZWD7LF9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Reebok Men’s Running Shoes for ₹881 Regular Price ₹1,400+",
-      "price": 881,
-      "original_price": 1400,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08TLZVTDT?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T06:59:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515659.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08TLZVTDT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08TLZVTDT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
