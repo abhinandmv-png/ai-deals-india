@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T11:58:55Z",
+  "updated_at": "2026-12-15T12:13:55Z",
   "deals": [
+    {
+      "title": ". TCL 189 cm (75 inches) 4K Ultra HD Smart QLED Google TV 61990 Apply Coupon + Bank Offer",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G44MZWQV?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T12:13:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0G44MZWQV.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G44MZWQV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G44MZWQV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". GUESS Round 44mm Black Dial Analog Men Watch 9,421",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07C6CSF6K.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07C6CSF6K.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "boAt FlexiCharge with 4-in-1 Cable at 299.",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GZWD7LF9?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T07:10:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GZWD7LF9.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GZWD7LF9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GZWD7LF9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
