@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T06:58:57Z",
+  "updated_at": "2026-12-15T06:59:11Z",
   "deals": [
+    {
+      "title": "@499",
+      "price": 499,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07SDMR636?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T06:59:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07SDMR636.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07SDMR636.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07SDMR636.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@999",
       "price": 999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BTHN2MGH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BTHN2MGH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "UNITED COLORS Of BENETTON 25L Laptop Bag @659",
-      "price": 659,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CHS75QYV?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T02:52:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515618.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CHS75QYV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CHS75QYV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
