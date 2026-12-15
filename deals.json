@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T14:13:59Z",
+  "updated_at": "2026-12-15T14:14:06Z",
   "deals": [
+    {
+      "title": "NutriGlow Wine Facial Kit , 250gm+10ml Free Face Massager Rs. 441",
+      "price": 441,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07DXVJSQ5?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T14:14:06Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B07DXVJSQ5.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07DXVJSQ5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07DXVJSQ5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Electric Hair trimmer At.548",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07V56JHDX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07V56JHDX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "5 :",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GBTRB8LY?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T11:12:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GBTRB8LY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GBTRB8LY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GBTRB8LY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
