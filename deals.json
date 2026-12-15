@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T14:44:06Z",
+  "updated_at": "2026-12-15T14:44:32Z",
   "deals": [
+    {
+      "title": "299",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00UHF3XDO?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T14:44:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517687.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00UHF3XDO.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00UHF3XDO.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Puma X Harry Potter Jersey 2212 . Grab 🔥 1,499₹ PUMA Men's Scorch Runner V2 Running Shoes",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C77GNKWW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C77GNKWW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". French Connection FCUK Escarp Quartz 1,821",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GQGF7DJF?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T12:18:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515731.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GQGF7DJF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GQGF7DJF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
