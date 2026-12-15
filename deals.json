@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T06:28:46Z",
+  "updated_at": "2026-12-15T06:43:55Z",
   "deals": [
+    {
+      "title": "Upto 80% Off - Snitch Men Clothing LOOOT 🔥 All sizes 🔥",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "80% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D131WJHG?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T06:43:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517624.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D131WJHG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D131WJHG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB 1499 :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HLQ3MKDR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HLQ3MKDR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Milton Stainless Steel Electric Kettle 1.2L @527",
-      "price": 527,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B092SX1C6Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T01:53:27Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B092SX1C6Y.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B092SX1C6Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B092SX1C6Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
