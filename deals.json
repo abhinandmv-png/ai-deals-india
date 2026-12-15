@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T09:58:55Z",
+  "updated_at": "2026-12-15T09:59:04Z",
   "deals": [
+    {
+      "title": "Kobo Slip-in Shinguard @66.",
+      "price": 66,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0794XV8V4?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T09:59:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517641.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0794XV8V4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0794XV8V4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB : Quilt Cover Double Bed @689.",
       "price": 689,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FGJ63JKK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FGJ63JKK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apply 4% coupon 218 (final) | Regular: 506",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CYSWYSD5?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T05:44:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515640.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CYSWYSD5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CYSWYSD5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
