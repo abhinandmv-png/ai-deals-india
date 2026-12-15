@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T14:44:42Z",
+  "updated_at": "2026-12-15T14:59:03Z",
   "deals": [
+    {
+      "title": ". JBL Wave Buds 2 Ear Buds Wireless Bluetooth 2,799₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DKJKTPWJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T14:59:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DKJKTPWJ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DKJKTPWJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DKJKTPWJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 199₹ EVEREADY 26W LED Bulb, 65K Lumen, 4KV Surge Protection",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DP9GKKPL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DP9GKKPL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 299₹ Portronics Toad 27 Wireless Mouse, Silent Buttons, 2.4 GHz with USB Nano Dongle",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BQRPS4FQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T13:03:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515740.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BQRPS4FQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BQRPS4FQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
