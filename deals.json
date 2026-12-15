@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T18:44:41Z",
+  "updated_at": "2026-12-15T18:59:05Z",
   "deals": [
+    {
+      "title": ". Amazon Brand - Solimo Sketchbooks, Spiral-Bound, Mini Size, Professional-Grade Sheets 222₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C6KDBFYM?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T18:59:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C6KDBFYM.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C6KDBFYM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C6KDBFYM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 85% Off On Branded Clothing & Shoes. FCUK : Shoes : Aeropostale : Shoes : 586",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0928PLNFF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0928PLNFF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Red Chief Brown Leather Sneakers for Men 900₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BZVHNR29?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T16:33:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515773.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BZVHNR29.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BZVHNR29.01.LZZZZZZZ.jpg"
       ]
     }
   ]
