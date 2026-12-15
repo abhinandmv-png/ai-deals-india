@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T09:59:04Z",
+  "updated_at": "2026-12-15T10:58:55Z",
   "deals": [
+    {
+      "title": "10",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00LXTGSOO?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T10:58:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B00LXTGSOO.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00LXTGSOO.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00LXTGSOO.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Kobo Slip-in Shinguard @66.",
       "price": 66,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09D2ZH5HL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09D2ZH5HL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "439 | Regular: 739",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FGJ63JKK?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T05:44:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515641.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FGJ63JKK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FGJ63JKK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
