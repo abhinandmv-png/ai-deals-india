@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T08:43:55Z",
+  "updated_at": "2026-12-15T09:43:56Z",
   "deals": [
+    {
+      "title": "Nike Grab (Pack Of 2) @190.",
+      "price": 190,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HPTLM9LV?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T09:43:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517639.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HPTLM9LV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HPTLM9LV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "3-in-1 Soap Dispenser with Sponge Holder at 169",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DTHYV32X.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DTHYV32X.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@433 Reg : 699",
-      "price": 433,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GW9HY9T3?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T04:14:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515625.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GW9HY9T3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GW9HY9T3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
