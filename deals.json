@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T12:43:56Z",
+  "updated_at": "2026-12-15T12:46:04Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 70% Off On Branded Men’s Trousers. Raymond : Peter England : Park Avenue : Allen Solly : Blackberry : Van Heusen : Louis Philippe : Myntra : Upto 75% Off On Puma Shoes & Clothing. Men : Women : Clothing: Me",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CRVMLRLH?tag=premiumde066c-21",
+      "posted_at": "2026-12-15T12:46:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517665.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CRVMLRLH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CRVMLRLH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Boldfit Walking Pad for Home Treadmill for Home @ ₹7,999",
       "price": 7999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GWCYKN28.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GWCYKN28.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Guess Round 37mm Black Dial Analog Men Watch - U11576G1M at 5700",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B005PFF1TK?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T08:12:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515676.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B005PFF1TK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B005PFF1TK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
