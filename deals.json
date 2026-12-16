@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T04:14:27Z",
+  "updated_at": "2026-12-16T04:14:36Z",
   "deals": [
+    {
+      "title": "Amazon Basics USB Type-C to VGA Adapter, at Rs.379.",
+      "price": 379,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CFLPFYV4?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T04:14:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517755.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CFLPFYV4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CFLPFYV4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Adidas Womens Shoe upto 64% off starting From Rs.1424.",
       "price": 1424,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HD7LNGKZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HD7LNGKZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "EVEREADY 9W LED Bulb, Pack of 10 at Rs.378 💥 Link:",
-      "price": 378,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0743BLWWD?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T06:32:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0743BLWWD.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0743BLWWD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0743BLWWD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
