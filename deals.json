@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T04:14:53Z",
+  "updated_at": "2026-12-16T04:15:05Z",
   "deals": [
+    {
+      "title": "Havells Standard 1.0 SQMM Copper conductive Wire at Rs.2288.",
+      "price": 2288,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FHWLJ69D?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T04:15:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517758.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FHWLJ69D.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FHWLJ69D.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Fargo PU Women's Handbag at Rs.424.",
       "price": 424,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GPQNB9NF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GPQNB9NF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 45% Off On Bonkers Corner Hoodies & Sweatshirts. 499",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "45% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00KA7VUD4?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T10:49:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515906.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00KA7VUD4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00KA7VUD4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
