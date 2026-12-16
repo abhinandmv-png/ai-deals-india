@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T01:29:20Z",
+  "updated_at": "2026-12-16T01:29:32Z",
   "deals": [
+    {
+      "title": "Borosilicate Glass Teapot with Stainless Steel Infuser, 650ml at Rs.298.",
+      "price": 298,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H7593X5K?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T01:29:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517735.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H7593X5K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H7593X5K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ZEBRONICS 2026 Launch 60W Bluetooth Speaker at Rs.2999.",
       "price": 2999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CX92QQ6L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CX92QQ6L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Puma Unisex-Adult Softride Carson Walking Shoe 1,799",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CKJ7WGFS?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T17:33:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CKJ7WGFS.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CKJ7WGFS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CKJ7WGFS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
