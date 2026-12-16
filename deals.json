@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T16:00:11Z",
+  "updated_at": "2026-12-16T16:00:32Z",
   "deals": [
+    {
+      "title": ". LOTTO Women Mavin Classic Sneakers 1011",
+      "price": 1011,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FQQTJ4MZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T16:00:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FQQTJ4MZ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FQQTJ4MZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FQQTJ4MZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Lakme Glycolic Illuminate Night Cream 50 g 314",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B084685MT1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B084685MT1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "RR Signature 1200 MM Wavia High Speed Ceiling @1667 .",
-      "price": 1667,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D5H8Z43K?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T07:03:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516219.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D5H8Z43K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D5H8Z43K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
