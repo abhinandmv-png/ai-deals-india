@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T01:59:28Z",
+  "updated_at": "2026-12-16T02:01:25Z",
   "deals": [
+    {
+      "title": "FUR JADEN Anti Theft Number Lock Backpack at Rs.499.",
+      "price": 499,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09VTC876Z?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T02:01:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517740.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09VTC876Z.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09VTC876Z.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Stainless Steel Mini Bowls : 30ml Set of 6 Pieces at Rs. 140.",
       "price": 140,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H6PW8WQC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H6PW8WQC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". ONEPLUS Nord Buds 3R 1631 Coupon : ONEPLUS13 999",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HK4H7WRK?tag=premiumde066c-21",
-      "posted_at": "2026-12-04T19:02:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515813.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HK4H7WRK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HK4H7WRK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
