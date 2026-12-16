@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T18:46:08Z",
+  "updated_at": "2026-12-16T19:00:09Z",
   "deals": [
+    {
+      "title": ". Frooti Mango Drink 600ml X 6 142₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HB4PM1C1?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T19:00:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HB4PM1C1.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HB4PM1C1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HB4PM1C1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Women's Crocs Coupon Code: EORS10 on order above 1199 747",
       "price": 10,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FV7RD43Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FV7RD43Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "**Lowest : **Eureka Forbes 700W Vacuum Cleaner at 2699.",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08H29H34F?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T11:54:40Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B08H29H34F.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08H29H34F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08H29H34F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
