@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T05:58:01Z",
+  "updated_at": "2026-12-16T06:29:30Z",
   "deals": [
+    {
+      "title": "Pinacolada Women's Coats – Up to 90% Off, from ₹499 Grab @7999 DREO Air Purifier for Bedroom & Home",
+      "price": 7999,
+      "original_price": 79990,
+      "category": "Shopping",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HJZYJQG4?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T06:29:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517778.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HJZYJQG4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HJZYJQG4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Puma Men's Cricket Shoe at 1,377.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BXWQBFXS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BXWQBFXS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Gesto 4W Solar Wall Light 575₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GH83BYFC?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T13:47:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GH83BYFC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GH83BYFC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GH83BYFC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
