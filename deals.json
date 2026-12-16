@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T04:15:05Z",
+  "updated_at": "2026-12-16T04:15:13Z",
   "deals": [
+    {
+      "title": "NIRLON Stainless Steel Deep Kadai with Glass Lid at Rs.1089.",
+      "price": 1089,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B092CSKJYJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T04:15:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517759.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B092CSKJYJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B092CSKJYJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Havells Standard 1.0 SQMM Copper conductive Wire at Rs.2288.",
       "price": 2288,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H452DL2H.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H452DL2H.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Kamiliantby American Tourister Small Harrier Edge 1399",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GPQNB9NF?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T11:32:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GPQNB9NF.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GPQNB9NF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GPQNB9NF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
