@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T12:44:53Z",
+  "updated_at": "2026-12-16T12:45:19Z",
   "deals": [
+    {
+      "title": ". HP M190 Wireless Mouse 🔥 379₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DXNTYWHV?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T12:45:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517839.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DXNTYWHV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DXNTYWHV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lakme : Buy 1 & Get 1 Free Add Cart 2 Qty > Pay For 1",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DZHDTX1P.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DZHDTX1P.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 89% Off On Roadster Clothing. Men's : T-Shirt : Shirt : Jeans : Sweatshirt : Sweaters : Trousers : Shorts : Jackets : Women's : T-Shirt : Top & Shirt : Dresses : Jeans : Sweatshirt : Sweaters : Trousers : S",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "89% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00HRSRG9G?tag=premiumde066c-21",
-      "posted_at": "2026-12-06T07:34:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516073.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00HRSRG9G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00HRSRG9G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
