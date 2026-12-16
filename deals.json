@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T06:59:32Z",
+  "updated_at": "2026-12-16T06:59:44Z",
   "deals": [
+    {
+      "title": "Puma Slides at Rs.800",
+      "price": 800,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BN67BZYR?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T06:59:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517787.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BN67BZYR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BN67BZYR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab🔥🔥 @1299 Other colour costs more 🔥",
       "price": 1299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00IKYI6FO.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00IKYI6FO.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 416₹ ANT Zigma Smart Scale Bluetooth Body Weight Machine for Home",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DSC3FS28?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T15:18:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515957.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DSC3FS28.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DSC3FS28.01.LZZZZZZZ.jpg"
       ]
     }
   ]
