@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T11:13:15Z",
+  "updated_at": "2026-12-16T11:14:50Z",
   "deals": [
+    {
+      "title": "🔥🔥 160₹ Biotique Apple Cider Vinegar Deep Cleansing Face Wash for All Skin Types, 150ml",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08JR4RLVD?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T11:14:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517824.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08JR4RLVD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08JR4RLVD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Ferrero Rocher Premium Chocolates 24 Pieces, 300 g at 280 Delhi Available",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D9WB3C3M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D9WB3C3M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "587 Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F1MP12VP?tag=premiumde066c-21",
-      "posted_at": "2026-12-06T04:18:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516040.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F1MP12VP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F1MP12VP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
