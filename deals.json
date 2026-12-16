@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T18:00:00Z",
+  "updated_at": "2026-12-16T18:30:03Z",
   "deals": [
+    {
+      "title": "561",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H6S6D9TP?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T18:30:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517894.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H6S6D9TP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H6S6D9TP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Consistent 2.5 1 TB SSD 6,549",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BHTQH126.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BHTQH126.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". ZEBRONICS Bluetooth Speaker 474",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07YNV41FT?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T10:47:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516251.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07YNV41FT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07YNV41FT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
