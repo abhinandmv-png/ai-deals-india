@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T14:44:37Z",
+  "updated_at": "2026-12-16T14:45:10Z",
   "deals": [
+    {
+      "title": ". SANDISK USB Type-C Flash Drive 128GB, FIFA World Cup 2026 Edition 1729",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G4524DBX?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T14:45:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517862.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G4524DBX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G4524DBX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Solimo Lunch Box Set with Bag Rs. 449",
       "price": 449,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B5QL42QF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B5QL42QF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Pigeon 7Pc Non-Stick Coated Cookware Set 1099 1",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HV2CMLGZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-06T15:02:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516136.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HV2CMLGZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HV2CMLGZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
