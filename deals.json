@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T06:44:34Z",
+  "updated_at": "2026-12-16T06:44:49Z",
   "deals": [
+    {
+      "title": "@712",
+      "price": 712,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09RH8SRX2?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T06:44:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517784.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09RH8SRX2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09RH8SRX2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lifelong Wall-Mounted Bathroom Cabinet with Mirror Door at ₹756",
       "price": 756,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GHRWYGFB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GHRWYGFB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. BIG Loot : Anjeer 1KG at 379 Apply Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HPTP56HF?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T15:02:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515954.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HPTP56HF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HPTP56HF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
