@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T04:14:45Z",
+  "updated_at": "2026-12-16T04:14:53Z",
   "deals": [
+    {
+      "title": "Fargo PU Women's Handbag at Rs.424.",
+      "price": 424,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D4DMC5QG?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T04:14:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517757.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D4DMC5QG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D4DMC5QG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Beurer Beard Trimmer, at Rs.790.",
       "price": 790,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00KA7VUD4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00KA7VUD4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loottt fasttt💥💥💥 Loot : Marwar Bites Mixed Dry Fruits (1kg) – Only ₹429🤯 ✨Nutritious Assorted Nuts & Dry Fruits ✨1kg Premium Mixed Dry Fruits Pack ✨Perfect for Daily Snacking & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE C",
-      "price": 429,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HTQ9GNMG?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T08:47:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515886.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HTQ9GNMG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HTQ9GNMG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
