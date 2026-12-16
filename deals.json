@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T16:59:58Z",
+  "updated_at": "2026-12-16T18:00:00Z",
   "deals": [
+    {
+      "title": ". Consistent 2.5 1 TB SSD 6,549",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C9J1QZ3B?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T18:00:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C9J1QZ3B.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C9J1QZ3B.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C9J1QZ3B.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Nirlon Non-Stick Aluminium Cookware Set, 3-Pieces 1225",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07YNV41FT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07YNV41FT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Longway 10Ltr 5 Star Rated Automatic Storage Water Heater Geyser @3,199",
-      "price": 3199,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D97RT2WK?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T10:04:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516244.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D97RT2WK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D97RT2WK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
