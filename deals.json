@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T03:14:54Z",
+  "updated_at": "2026-12-16T03:15:07Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 80% Off On United Colors of Benetton. Clothing : Watches : Water Bottle : [ Apply 30% Coupon] SUMEET Aluminium Non Stick Plata Cookware Set at Rs.643.",
+      "price": 643,
+      "original_price": 3215,
+      "category": "Electronics",
+      "badge": "80% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B083FZHS2Q?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T03:15:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517747.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B083FZHS2Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B083FZHS2Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 80% Off On United Colors of Benetton. Clothing : Watches : Water Bottle : Hit Anti Roach Gel - Cockroach Killer (15G) Kitchen Safe at Rs.125.",
       "price": 125,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CKYRLJH6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CKYRLJH6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Wall clock at Rs.438.",
-      "price": 438,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CRVPRV5M?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T01:28:17Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515834.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CRVPRV5M.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CRVPRV5M.01.LZZZZZZZ.jpg"
       ]
     }
   ]
