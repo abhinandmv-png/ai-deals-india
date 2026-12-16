@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T07:29:35Z",
+  "updated_at": "2026-12-16T07:44:35Z",
   "deals": [
+    {
+      "title": "Grab @3549 OWNAIR Air Purifier for Bedroom, Living Room,150-220 Sq Ft | HEPA H13 Captures 99.97% Pet Hair & Dust | Ozone-Free, Safe for Babies | Apply coupon + bank offer",
+      "price": 3549,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FRSZD5WB?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T07:44:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517795.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FRSZD5WB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FRSZD5WB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 90% Off On Roadster Clothing. Men’s : Women’s : 50% Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GXYM8XL7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GXYM8XL7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "87",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07PHTMMVP?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T18:17:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07PHTMMVP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07PHTMMVP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07PHTMMVP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
