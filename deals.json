@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T02:01:37Z",
+  "updated_at": "2026-12-16T02:01:54Z",
   "deals": [
+    {
+      "title": "HP USB 2.0 64GB Pen Drive, at Rs.745.",
+      "price": 745,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01L8ZNWN2?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T02:01:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517742.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01L8ZNWN2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01L8ZNWN2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "DIALDRCARE Knee Brace Support For Knee Pain at Rs.199.",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FDKY6JDP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FDKY6JDP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "The Indian Garage Co Men's Cotton Trucker Jacket at Rs. 714.",
-      "price": 714,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BP1DLWMX?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T00:58:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515830.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BP1DLWMX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BP1DLWMX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
