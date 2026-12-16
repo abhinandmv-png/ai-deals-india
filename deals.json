@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T12:14:53Z",
+  "updated_at": "2026-12-16T12:44:53Z",
   "deals": [
+    {
+      "title": "Lakme : Buy 1 & Get 1 Free Add Cart 2 Qty > Pay For 1",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/A1FX47DUGW?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T12:44:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/A1FX47DUGW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/A1FX47DUGW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/A1FX47DUGW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Woodland Men's Sneaker 🔥 1,939₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00HRSRG9G.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00HRSRG9G.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "**Maybelline Liquid Lipstick, at Rs.322.** **",
-      "price": 322,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B9QS4YLN?tag=premiumde066c-21",
-      "posted_at": "2026-12-06T05:24:16Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0B9QS4YLN.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B9QS4YLN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B9QS4YLN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
