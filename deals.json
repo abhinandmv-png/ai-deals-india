@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T06:29:42Z",
+  "updated_at": "2026-12-16T06:43:03Z",
   "deals": [
+    {
+      "title": "Wipro Premium Extension Board at ₹409",
+      "price": 409,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B089Z79Y7L?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T06:43:02Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B089Z79Y7L.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B089Z79Y7L.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B089Z79Y7L.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pinacolada Women's Coats – Up to 90% Off, from ₹499 Activa 15L Water Heater Geyser with Temperature Meter @3599",
       "price": 3599,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HMHHC2FM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HMHHC2FM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Titan Watch 🔥 4,229 Apply Coupon : MYNEORS10 469 off with ICICI Credit Card 🔥🔥 261₹ Vaseline Deep Moisture Body Lotion |For Dry Skin | 400ml",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08M4QF7V9?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T14:17:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515945.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08M4QF7V9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08M4QF7V9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
