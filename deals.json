@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T12:59:49Z",
+  "updated_at": "2026-12-16T13:00:24Z",
   "deals": [
+    {
+      "title": ". PHILIPS Handheld Garment Steamer 2,672",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08TM71L54?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T13:00:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B08TM71L54.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08TM71L54.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08TM71L54.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Whirlpool 411L IntelliFresh Convertible Double Door Refrigerator 35,865 14,125 Off With SBI CC",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DWV3NLXY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DWV3NLXY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Glen Apex LPG Gas Stove 3 Burner 3799",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CG1HGJDT?tag=premiumde066c-21",
-      "posted_at": "2026-12-06T10:17:28Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CG1HGJDT.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CG1HGJDT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CG1HGJDT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
