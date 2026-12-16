@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T06:59:44Z",
+  "updated_at": "2026-12-16T06:59:53Z",
   "deals": [
+    {
+      "title": "Longway Exhaust Fan @ 649",
+      "price": 649,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F3CT2RMG?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T06:59:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517788.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F3CT2RMG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F3CT2RMG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Puma Slides at Rs.800",
       "price": 800,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GWQMSFY2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GWQMSFY2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 999₹ Sony MDR-ZX310AP Black Over-Ear Headphones with Built-in Mic",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00IKYI6FO?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T15:32:17Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515958.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00IKYI6FO.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00IKYI6FO.01.LZZZZZZZ.jpg"
       ]
     }
   ]
