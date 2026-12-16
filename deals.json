@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T14:29:59Z",
+  "updated_at": "2026-12-16T14:44:37Z",
   "deals": [
+    {
+      "title": "Solimo Lunch Box Set with Bag Rs. 449",
+      "price": 449,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CVL4K49K?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T14:44:36Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0CVL4K49K.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CVL4K49K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CVL4K49K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Grab 💥 269₹ Symbol Men's Festive Long Kurta",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HV2CMLGZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HV2CMLGZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". adidas Men's Throb M Running Shoe 1026",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08CVGL7WR?tag=premiumde066c-21",
-      "posted_at": "2026-12-06T13:47:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516126.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08CVGL7WR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08CVGL7WR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
