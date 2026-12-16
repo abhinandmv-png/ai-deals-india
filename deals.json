@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T05:00:47Z",
+  "updated_at": "2026-12-16T05:43:02Z",
   "deals": [
+    {
+      "title": "JACK & JONES Men’s Shirt at 560",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FMYDTMPR?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T05:43:01Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0FMYDTMPR.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FMYDTMPR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FMYDTMPR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Flipkart Loot : Upto 85% Off On Branded Shoe (Limited Stock). Master Link : Puma : Adidas : Reebok : Campus : Redtape : Ducati : Crocs : XYXX Men Boxer @199",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CGQ834KW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CGQ834KW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. Loottt fasttt💥💥💥 Loot : ZAIRA Hair Oil Applicator Comb with Refillable Reservoir – Only ₹235🤯 🎟️18% Coupon Available! ✨Refillable Liquid Reservoir for Easy Application ✨Suitable for Hair Oils, Serums & Essential Oils ",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HJZZNQHT?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T13:02:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515932.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HJZZNQHT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HJZZNQHT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
