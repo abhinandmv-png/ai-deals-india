@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T07:44:35Z",
+  "updated_at": "2026-12-16T07:44:44Z",
   "deals": [
+    {
+      "title": "CELLO Casserole 1500ml @ ₹279",
+      "price": 279,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BM444MQ1?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T07:44:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517796.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BM444MQ1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BM444MQ1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab @3549 OWNAIR Air Purifier for Bedroom, Living Room,150-220 Sq Ft | HEPA H13 Captures 99.97% Pet Hair & Dust | Ozone-Free, Safe for Babies | Apply coupon + bank offer",
       "price": 3549,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GP6S7H7R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GP6S7H7R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bosch 187 L, 3 Star, Direct-Cool Single Door Refrigerator at 13,990/- Get 3000 discount using SBI card",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GXYM8XL7?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T18:24:09Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0GXYM8XL7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GXYM8XL7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GXYM8XL7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
