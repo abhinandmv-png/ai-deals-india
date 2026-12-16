@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T14:58:12Z",
+  "updated_at": "2026-12-16T14:59:55Z",
   "deals": [
+    {
+      "title": ". TCL 139cm 4K Ultra HD LED Google TV HDR Dolby 37,990 Apply Coupon + Bank Offer",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GVK2TR19?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T14:59:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GVK2TR19.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GVK2TR19.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GVK2TR19.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bigmuscles Nutrition Whey Protein with Fibre [Rich Chocolate, 1kg] at Rs.2104",
       "price": 2104,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FQQMSRP8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FQQMSRP8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "**boAt Ultima Ember smartwatch at Rs.1588.** **",
-      "price": 1588,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DSFS2LLC?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T02:54:33Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0DSFS2LLC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DSFS2LLC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DSFS2LLC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
