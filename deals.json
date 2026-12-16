@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T16:00:01Z",
+  "updated_at": "2026-12-16T16:00:11Z",
   "deals": [
+    {
+      "title": ". Lakme Glycolic Illuminate Night Cream 50 g 314",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CP9M8192?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T16:00:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517877.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CP9M8192.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CP9M8192.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "397",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D5H8Z43K.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D5H8Z43K.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Buff Unisex UPF 50 5 Panel Go Hiking and Trekking Cap at 789",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CP47BQQK?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T07:02:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516218.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CP47BQQK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CP47BQQK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
