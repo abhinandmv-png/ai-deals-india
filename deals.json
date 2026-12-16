@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T03:15:32Z",
+  "updated_at": "2026-12-16T04:14:27Z",
   "deals": [
+    {
+      "title": "Adidas Womens Shoe upto 64% off starting From Rs.1424.",
+      "price": 1424,
+      "original_price": 3956,
+      "category": "Fashion",
+      "badge": "64% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/iZkT6YEjaV?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T04:14:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517754.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/iZkT6YEjaV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/iZkT6YEjaV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 80% Off On United Colors of Benetton. Clothing : Watches : Water Bottle : French Connection Analog Blue Dial Women's Watch at Rs.1136.",
       "price": 1136,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0743BLWWD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0743BLWWD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra Loot : Upto 90% Off On Roadster Clothing. Men's : Shirt : Jeans : Trousers : T-Shirt : Sweatshirt : Sweaters : Shorts : Jackets : Women's : Jeans : Trousers : T-Shirt : Top & Shirt : Dresses : Sweatshirt : Sweater",
-      "price": 22240,
-      "original_price": 222400,
-      "category": "Electronics",
-      "badge": "90% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GHMQSFB8?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T05:49:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515855.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GHMQSFB8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GHMQSFB8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
