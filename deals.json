@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T04:15:31Z",
+  "updated_at": "2026-12-16T05:00:39Z",
   "deals": [
+    {
+      "title": "Flipkart Loot : Upto 85% Off On Branded Shoe (Limited Stock). Master Link : Puma : Adidas : Reebok : Campus : Redtape : Ducati : Crocs : 72",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "85% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07SY9RPKS?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T05:00:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517768.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07SY9RPKS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07SY9RPKS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bagrry's Apple Cider Vinegar With The Mother 750 ml at Rs.255.",
       "price": 255,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HSYHLMXZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HSYHLMXZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 1,278₹ Aristocrat Altitude 8-Wheel Cabin Size Hard Case Trolley Bag, Brown",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H2VWLWLW?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T12:32:22Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_515926.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H2VWLWLW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H2VWLWLW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
