@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T13:00:24Z",
+  "updated_at": "2026-12-16T13:13:10Z",
   "deals": [
+    {
+      "title": "99 :",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08MK7P8LC?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T13:13:10Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B08MK7P8LC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08MK7P8LC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08MK7P8LC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". PHILIPS Handheld Garment Steamer 2,672",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GSGHRSZ9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GSGHRSZ9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 1,579₹ Coupon Casio Ladies LTP-VT03BL-7BDF Analog White Dial Women",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DWV3NLXY?tag=premiumde066c-21",
-      "posted_at": "2026-12-06T10:32:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516100.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DWV3NLXY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DWV3NLXY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
