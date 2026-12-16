@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T15:17:02Z",
+  "updated_at": "2026-12-16T15:30:00Z",
   "deals": [
+    {
+      "title": ". LOTTO Women Energex Running Shoes 1777",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FWKKX1CJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T15:29:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517869.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FWKKX1CJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FWKKX1CJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Lino Perros Monroe Vera Tote Bag 1114",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00YGMM2MM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00YGMM2MM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot 366 Pack of 6",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GK8N6XGG?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T06:17:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GK8N6XGG.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GK8N6XGG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GK8N6XGG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
