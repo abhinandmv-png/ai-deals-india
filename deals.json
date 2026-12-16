@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T04:15:13Z",
+  "updated_at": "2026-12-16T04:15:22Z",
   "deals": [
+    {
+      "title": "Intel Core i7-14700F Desktop Processor at Rs.29,599.",
+      "price": 29599,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CQ1P2TRN?tag=premiumde066c-21",
+      "posted_at": "2026-12-16T04:15:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517760.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CQ1P2TRN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CQ1P2TRN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "NIRLON Stainless Steel Deep Kadai with Glass Lid at Rs.1089.",
       "price": 1089,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GGYQ6G3P.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GGYQ6G3P.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "**Loot For Needy** | Bosch 503L, 4 Door Side-by-Side Refrigerator @75,865* Flat ₹14,125 Off With SBI CC",
-      "price": 75865,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H452DL2H?tag=premiumde066c-21",
-      "posted_at": "2026-12-05T12:24:02Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H452DL2H.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H452DL2H.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H452DL2H.01.LZZZZZZZ.jpg"
       ]
     }
   ]
