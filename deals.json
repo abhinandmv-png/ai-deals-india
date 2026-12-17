@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T02:34:39Z",
+  "updated_at": "2026-12-17T03:19:26Z",
   "deals": [
+    {
+      "title": "Loot 1",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CPFNGS13?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T03:19:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CPFNGS13.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CPFNGS13.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CPFNGS13.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Apply ₹500 Coupon🔥 Home Centre study and office chair at Rs.6,999.",
       "price": 6999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CRDRHHKR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CRDRHHKR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "One more 220",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DNJW6HD3?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T15:21:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516297.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DNJW6HD3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DNJW6HD3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
