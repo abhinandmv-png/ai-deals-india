@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T07:00:08Z",
+  "updated_at": "2026-12-17T07:00:15Z",
   "deals": [
+    {
+      "title": "Portronics Bubble Multimedia Wireless Keyboard ₹889",
+      "price": 889,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BC1JPSDR?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T07:00:14Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0BC1JPSDR.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BC1JPSDR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BC1JPSDR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Novel Baby Wet Wipes 80 Wipes x Pack of 3 (240 Wipes) ₹183/",
       "price": 183,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B098KGQC7M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B098KGQC7M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 30% Off On Nike Air Jordan. Men : Women : Grab @397 Other sizes costs more🔥",
-      "price": 397,
-      "original_price": 567,
-      "category": "Shopping",
-      "badge": "30% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H4Z84BWF?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T02:31:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516364.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H4Z84BWF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H4Z84BWF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
