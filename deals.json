@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T01:50:04Z",
+  "updated_at": "2026-12-17T01:50:13Z",
   "deals": [
+    {
+      "title": "HP Wireless Headset at Rs.1357.",
+      "price": 1357,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DHKJ5HWL?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T01:50:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517926.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DHKJ5HWL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DHKJ5HWL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "French Connection Women's Analog Watch at Rs.899.",
       "price": 899,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07PXH9VS2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07PXH9VS2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Razer Viper V3 Pro Wireless Esports Gaming Mouse 9,999",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CVRTT6L1?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T13:47:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CVRTT6L1.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CVRTT6L1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CVRTT6L1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
