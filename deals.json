@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T07:05:05Z",
+  "updated_at": "2026-12-17T07:05:13Z",
   "deals": [
+    {
+      "title": ". Crompton Rechargeable Clip Fan 100mm 799",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GZJNSM67?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T07:05:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517985.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GZJNSM67.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GZJNSM67.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 1,049₹ Inalsa Hand Blender| Hand Mixer|Beater - Easy Mix, Powerful 250 Watt Motor",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GY145CCD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GY145CCD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Sukun Mens Slippers at Rs.403.",
-      "price": 403,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FMFTPQZ5?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T03:46:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516374.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FMFTPQZ5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FMFTPQZ5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
