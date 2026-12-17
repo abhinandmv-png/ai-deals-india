@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T09:49:37Z",
+  "updated_at": "2026-12-17T10:35:12Z",
   "deals": [
+    {
+      "title": ". Grab 🔥 1,619₹ Puma Men's Flexflare Running Shoe",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F6V7WX1P?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T10:35:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518019.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F6V7WX1P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F6V7WX1P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 70% Off On Branded Watches + Extra 20% Off + Bank Offer. Adidas Originals : GUESS : Masterlink : Apply Code : TIME2SAVE + Bank Discount . adidas Men Flydoot M Running Shoe 1,824",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DZ79Q1DB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DZ79Q1DB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Decathlon Jacket 🔥 899 LOOTT Deal 💥 195₹ Air Fryer Paper Liners 100 PCS | Disposable Non- Stick Parchment Paper",
-      "price": 100,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HLW78F89?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T10:31:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516437.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HLW78F89.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HLW78F89.01.LZZZZZZZ.jpg"
       ]
     }
   ]
