@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T10:49:35Z",
+  "updated_at": "2026-12-17T11:20:08Z",
   "deals": [
+    {
+      "title": ". Women's Puffer Jacket 🔥 659₹ More : . MILTON Lunch Box for Kids 88₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FH6N8GRZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T11:20:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FH6N8GRZ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FH6N8GRZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FH6N8GRZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1550",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FN691BPR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FN691BPR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". HP Travel Plus 30L 17-inch Laptop Backpack 3,823",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DPN66ZTG?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T12:53:25Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DPN66ZTG.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DPN66ZTG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DPN66ZTG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
