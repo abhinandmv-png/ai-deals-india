@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T04:04:39Z",
+  "updated_at": "2026-12-17T04:04:47Z",
   "deals": [
+    {
+      "title": "3214 Apply 3000 cpn",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DGH1Q8FD?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T04:04:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517950.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DGH1Q8FD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DGH1Q8FD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "DROGO Ergonaut Ergonomic Office Chair at 3704/- Apply 3000 coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C6GXDFQN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C6GXDFQN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". adidas Men's Textile Quid-PRO Running Shoes 2106",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CKYNK849?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T16:01:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CKYNK849.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CKYNK849.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CKYNK849.01.LZZZZZZZ.jpg"
       ]
     }
   ]
