@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T02:20:13Z",
+  "updated_at": "2026-12-17T02:20:21Z",
   "deals": [
+    {
+      "title": "Myntra Loot : Upto 90% Off On MANGO Clothing (Premium Brand). Women : Men : Boys : Girls : Apply ₹500 Coupon🔥🔥 Mrp Error🔥 DR VAKU® Rechargeable Percussion Massager at Rs.799.",
+      "price": 799,
+      "original_price": 799,
+      "category": "Fashion",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HJVYZ4P5?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T02:20:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517931.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HJVYZ4P5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HJVYZ4P5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Upto 90% Off On MANGO Clothing (Premium Brand). Women : Men : Boys : Girls : Gesto 5 Meter Pink LED Rope Strip Light at Rs.249.",
       "price": 249,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DNJT5XYW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DNJT5XYW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Giordano Analog Chronograph Men Watch 3,051₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GKVH7F25?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T15:06:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GKVH7F25.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GKVH7F25.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GKVH7F25.01.LZZZZZZZ.jpg"
       ]
     }
   ]
