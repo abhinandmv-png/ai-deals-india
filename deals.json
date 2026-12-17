@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T08:04:36Z",
+  "updated_at": "2026-12-17T08:19:35Z",
   "deals": [
+    {
+      "title": ". Aristocrat Nova 15L Laptop Backpack 570₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D8BG7S4P?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T08:19:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517998.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D8BG7S4P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D8BG7S4P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". French Connection Steelora Quartz Watch for Men 2,730₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HPF3BY13.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HPF3BY13.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@2879 Grab 🔥🔥 CANDY Smart Choice 602 L Frost Free Side by Side Refrigerator with 100% Convertible Technology @48,365 Apply 2k off coupon",
-      "price": 2879,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FP2SLVH1?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T05:01:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516388.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FP2SLVH1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FP2SLVH1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
