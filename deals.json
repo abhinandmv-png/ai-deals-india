@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T13:34:41Z",
+  "updated_at": "2026-12-17T13:35:12Z",
   "deals": [
+    {
+      "title": "Realme Buds Wireless 5 Lite @882. Apply Coupon : REALMELITE30 + Bank Offers Myntra | Upto 86% Off - Highlander Jackets For Men #myntra GRAB : Ankle Length Cotton Socks (Pack Of 3) @106.",
+      "price": 882,
+      "original_price": 6300,
+      "category": "Fashion",
+      "badge": "86% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HLKPWYWV?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T13:35:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518059.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HLKPWYWV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HLKPWYWV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F6B5HNKZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F6B5HNKZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 919₹ JioTag Air for iOS (Gray) Worldwide Tracker, Pair with Apple Find My app for keys",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D59VZ1RS?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T15:08:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516479.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D59VZ1RS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D59VZ1RS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
