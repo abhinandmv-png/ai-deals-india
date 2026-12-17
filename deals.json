@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T03:19:26Z",
+  "updated_at": "2026-12-17T03:49:35Z",
   "deals": [
+    {
+      "title": "U.S. POLO ASSN. Womens Lenora Sneaker @1232",
+      "price": 1232,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GN35YMV6?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T03:49:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517941.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GN35YMV6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GN35YMV6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot 1",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F1TBDL13.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F1TBDL13.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 548₹ ASUS AP1601 Laptop Backpack for Up to 16-Inch Laptops, 18L Capacity",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CRDRHHKR?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T15:22:17Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516298.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CRDRHHKR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CRDRHHKR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
