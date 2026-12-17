@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T09:19:35Z",
+  "updated_at": "2026-12-17T09:19:46Z",
   "deals": [
+    {
+      "title": ". Fire-boltt Phoenix Aura Women Smart Watch 2062",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GHDZD42D?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T09:19:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GHDZD42D.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GHDZD42D.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GHDZD42D.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Maharaja Whiteline 500W Mixer Grinder 2,358",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08D5ZLRCD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08D5ZLRCD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Upto 85% Off On CAHOOT Sweatshirt. ZEBRONICS Havoc Premium Gaming Over Ear Wired Headphone @ ₹1,303",
-      "price": 1303,
-      "original_price": 8687,
-      "category": "Electronics",
-      "badge": "85% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CQRG92FL?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T10:01:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516428.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CQRG92FL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CQRG92FL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
