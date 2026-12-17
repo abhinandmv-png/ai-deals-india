@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T19:34:45Z",
+  "updated_at": "2026-12-17T22:15:37Z",
   "deals": [
+    {
+      "title": "Bathla Foldable Cloth Drying Stand At.1899",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08TCD7N9V?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T22:15:36Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B08TCD7N9V.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08TCD7N9V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08TCD7N9V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Apple Mac Mini M6 84,990 Pay with SBI/ICICI/AXIS Credit Card",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BZZB4MC3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BZZB4MC3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply 3% Coupon] tu casa Table Lamp at Rs.415.",
-      "price": 415,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CFVY8XBQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T01:29:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516548.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CFVY8XBQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CFVY8XBQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
