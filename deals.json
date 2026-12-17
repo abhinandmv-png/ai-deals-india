@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T01:35:04Z",
+  "updated_at": "2026-12-17T01:49:26Z",
   "deals": [
+    {
+      "title": "Orient Electric 12W Rechargeable Emergency LED bulb at Rs.219.",
+      "price": 219,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09X75ZYS5?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T01:49:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517921.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09X75ZYS5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09X75ZYS5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Upto 77% Off On Branded Shampoo's. Egg Boiler Electric Automatic Off 7 Egg Poacher at Rs.298.",
       "price": 298,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09VH29PR1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09VH29PR1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 💥💥 1,199₹ PUMA Men's Spectrum Sneaker",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07V4GVW3G?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T12:47:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516271.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07V4GVW3G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07V4GVW3G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
