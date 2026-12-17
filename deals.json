@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T15:05:00Z",
+  "updated_at": "2026-12-17T15:49:46Z",
   "deals": [
+    {
+      "title": "Garnier Fresh & Bright Vitamin C Gel Face Moisturizer Cream, 90ml @241",
+      "price": 241,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GP7H2G15?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T15:49:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GP7H2G15.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GP7H2G15.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GP7H2G15.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lowest : Men’s Strength & Stamina Booster (60 Capsules) @599. Apply ₹300 Off Coupon :",
       "price": 599,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B075JJ5NQC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B075JJ5NQC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Symbol Winter Jacket for Men at arms.609.",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CBKL1MX2?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T00:44:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516537.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CBKL1MX2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CBKL1MX2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
