@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T01:50:13Z",
+  "updated_at": "2026-12-17T01:50:21Z",
   "deals": [
+    {
+      "title": "Kuchipoo Girls Cotton Shorts - Pack of 5 at Rs.292. Apply 3% coupon.",
+      "price": 292,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DL45YWQC?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T01:50:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517927.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DL45YWQC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DL45YWQC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "HP Wireless Headset at Rs.1357.",
       "price": 1357,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CRVSFL3T.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CRVSFL3T.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "396",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07PXH9VS2?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T14:02:22Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07PXH9VS2.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07PXH9VS2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07PXH9VS2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
