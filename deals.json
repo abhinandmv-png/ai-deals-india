@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T16:04:49Z",
+  "updated_at": "2026-12-17T16:05:03Z",
   "deals": [
+    {
+      "title": "SignoraWare Director High Microwave Safe Office Lunch Box Set with Bag, 2x320ml for ₹486.",
+      "price": 486,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0754BT569?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T16:05:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0754BT569.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0754BT569.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0754BT569.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lowest : Premium Plush Single Blanket @549.",
       "price": 549,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0758C4G9W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0758C4G9W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Mini Travel Fridge at Rs.2250.",
-      "price": 2250,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GWPYHTSZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T00:44:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516539.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GWPYHTSZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GWPYHTSZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
