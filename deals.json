@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T06:04:33Z",
+  "updated_at": "2026-12-17T06:04:47Z",
   "deals": [
+    {
+      "title": "🔥🔥 168₹ Set Wet Styling Hair Gel for Men - Casually Cool, 250gm",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B079HWW3NM?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T06:04:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517968.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B079HWW3NM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B079HWW3NM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "3216 500 Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HMX4JGMT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HMX4JGMT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lee Cooper Men's Watch at Rs.4792.",
-      "price": 4792,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D8QBQ6LT?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T00:46:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516356.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D8QBQ6LT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D8QBQ6LT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
