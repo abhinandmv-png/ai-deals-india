@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T07:34:33Z",
+  "updated_at": "2026-12-17T07:49:37Z",
   "deals": [
+    {
+      "title": ". HAVELLS Fabio 1250W Steam Iron 1,309",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07MHJ2YNP?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T07:49:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517993.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07MHJ2YNP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07MHJ2YNP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "318",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GZG82CJ2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GZG82CJ2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Whirlpool 60cm 1500 m3/hr Filterless Autoclean Kitchen Chimney | Free Installation @10,590 Apply 1k off coupon",
-      "price": 10590,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DFHZC7FS?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T04:01:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516378.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DFHZC7FS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DFHZC7FS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
