@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T03:49:35Z",
+  "updated_at": "2026-12-17T03:49:42Z",
   "deals": [
+    {
+      "title": "Grab🔥🔥 Rossmann Stand Mixer, Professional 2000 Watts 100% Pure Copper Motor",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09KYBBQ63?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T03:49:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517942.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09KYBBQ63.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09KYBBQ63.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "U.S. POLO ASSN. Womens Lenora Sneaker @1232",
       "price": 1232,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CGX69BFY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CGX69BFY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥💥 1,999₹ . Arrow Men Business Suit Pants Set 5599",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F1TBDL13?tag=premiumde066c-21",
-      "posted_at": "2026-12-07T15:36:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F1TBDL13.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F1TBDL13.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F1TBDL13.01.LZZZZZZZ.jpg"
       ]
     }
   ]
