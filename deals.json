@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T12:00:22Z",
+  "updated_at": "2026-12-17T12:15:15Z",
   "deals": [
+    {
+      "title": "58% Off : Slimming Green Tea | 100% Natural @249.",
+      "price": 249,
+      "original_price": 593,
+      "category": "Grocery",
+      "badge": "58% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HD7JWTND?tag=premiumde066c-21",
+      "posted_at": "2026-12-17T12:15:14Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0HD7JWTND.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HD7JWTND.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HD7JWTND.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "French Connection Rose Gold Dial Color Watch @789.",
       "price": 789,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B094125LSF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B094125LSF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". DABUR Odonil Exotic Automatic Spray - (225ml) 161₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CPJKNQXM?tag=premiumde066c-21",
-      "posted_at": "2026-12-08T14:08:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CPJKNQXM.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CPJKNQXM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CPJKNQXM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
