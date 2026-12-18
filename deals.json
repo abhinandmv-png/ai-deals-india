@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T18:28:33Z",
+  "updated_at": "2026-12-18T18:46:06Z",
   "deals": [
+    {
+      "title": "Flat 77-80% Off On Being Human Clothing Sweatshirts : Jackets : Tshirts : Shirts : Jeans : Trackpants : Trousers : Shorts : JBL Tune 680 NC Wireless On-Ear Headphones @ ₹6,999",
+      "price": 6999,
+      "original_price": 34995,
+      "category": "Electronics",
+      "badge": "80% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FV3RWWWF?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T18:46:06Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0FV3RWWWF.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FV3RWWWF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FV3RWWWF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Upto 72% Off On H&M Clothing. Men’s : Cargos & Trousers : Tshirts : Shirts : Jeans : Sweatshirts & Hoodies : Sweaters : Women’s : Boy’s : Girl’s : New Balance Clothing at 70% Off Men Women Deal Price ₹999",
       "price": 999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DV3W1JJ5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DV3W1JJ5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AADHIK Stainless Steel Coffee Mug with Lid, at Rs.133.",
-      "price": 133,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HMX16DM9?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T00:43:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516736.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HMX16DM9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HMX16DM9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
