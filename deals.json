@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T14:26:54Z",
+  "updated_at": "2026-12-18T14:28:00Z",
   "deals": [
+    {
+      "title": "Grab : Origami Soft Pack Facial Tissues (Pack of 6 | 100 Pulls Each) @ Rs.201",
+      "price": 201,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FDKV3CK1?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T14:27:59Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0FDKV3CK1.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FDKV3CK1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FDKV3CK1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. GRAB : Ronzille Bubblegum Tinted Lip Balm At 95 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D2R2MXXJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D2R2MXXJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Wildcraft WIKI 1 Backpack 29.5L 675₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CY5HGD95?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T13:27:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CY5HGD95.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CY5HGD95.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CY5HGD95.01.LZZZZZZZ.jpg"
       ]
     }
   ]
