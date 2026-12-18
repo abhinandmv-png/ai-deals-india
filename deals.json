@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T04:20:36Z",
+  "updated_at": "2026-12-18T05:04:55Z",
   "deals": [
+    {
+      "title": "@299",
+      "price": 299,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09BKWP8XS?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T05:04:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518159.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09BKWP8XS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09BKWP8XS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Solimo Stainless Steel Insulated Flask 1000 ml @459.",
       "price": 459,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07YZTR95B.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07YZTR95B.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "RR Signature 25L Water Heater @5749.",
-      "price": 5749,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D8LH326T?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T04:14:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516569.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D8LH326T.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D8LH326T.01.LZZZZZZZ.jpg"
       ]
     }
   ]
