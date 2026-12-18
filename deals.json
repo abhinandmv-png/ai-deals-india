@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T11:13:00Z",
+  "updated_at": "2026-12-18T11:41:52Z",
   "deals": [
+    {
+      "title": ". U.S. POLO ASSN. Navy Blue Quilted Nylon Regular Fit Men's Jacket 2990 Apply Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HH8XKXZY?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T11:41:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518214.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HH8XKXZY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HH8XKXZY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "R3SET Japanese Marine Collagen Type-1 for Skin Glow at Rs.299",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HD7PM361.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HD7PM361.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Puma Men's Solid Slim Fit T-Shirt 427 Apply Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DQ239S9B?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T11:29:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DQ239S9B.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DQ239S9B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DQ239S9B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
