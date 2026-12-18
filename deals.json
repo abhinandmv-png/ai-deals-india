@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T01:50:10Z",
+  "updated_at": "2026-12-18T02:49:52Z",
   "deals": [
+    {
+      "title": "Grab faaaast 🔥 French Connection Analog Watch for Women at Rs.1,333. Other colour costs more 🔥",
+      "price": 1333,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CSS84CKK?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T02:49:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518138.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CSS84CKK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CSS84CKK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "EM5 Coffee Elixir Perfume at Rs.299.",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H3P8W2LZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H3P8W2LZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Aeropostale Sweatshirt upto 79% off London Fog Chronograph Watch for Men at Rs.999.",
-      "price": 999,
-      "original_price": 4757,
-      "category": "Electronics",
-      "badge": "79% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GKH2YNLN?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T02:29:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516554.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GKH2YNLN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GKH2YNLN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
