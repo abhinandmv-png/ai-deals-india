@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T22:15:37Z",
+  "updated_at": "2026-12-18T01:49:52Z",
   "deals": [
+    {
+      "title": "Boldfit Sneakers for Man at Rs.709.",
+      "price": 709,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FYQF5JVD?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T01:49:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518131.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FYQF5JVD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FYQF5JVD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bathla Foldable Cloth Drying Stand At.1899",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FCG2S917.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FCG2S917.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bewakoof Women's Oversized T-Shirt at Rs.467.",
-      "price": 467,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BZZB4MC3?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T01:30:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516549.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BZZB4MC3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BZZB4MC3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
