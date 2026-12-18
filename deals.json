@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T14:41:51Z",
+  "updated_at": "2026-12-18T14:42:00Z",
   "deals": [
+    {
+      "title": ".. GRAB : Bnezz Kitchen Vinyl Sheet (Hari Kayi) At 69 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HL3PSQWW?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T14:42:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518243.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HL3PSQWW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HL3PSQWW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Pigeon Cruise 1800 watt Induction Cooktop Crystal Glass 7 Segments LED 1,799",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GMJM98F2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GMJM98F2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1480",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07QTBXDFV?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T14:13:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516667.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07QTBXDFV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07QTBXDFV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
