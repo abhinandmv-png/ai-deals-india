@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T05:04:55Z",
+  "updated_at": "2026-12-18T06:04:57Z",
   "deals": [
+    {
+      "title": "Lifelong 750W Sandwich Maker @899",
+      "price": 899,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08LVVTGZK?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T06:04:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518166.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08LVVTGZK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08LVVTGZK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@299",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F5HRXL1D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F5HRXL1D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Olivia Burton Under The Sea Quartz Crystal Blue Floral Dial for Women's Watch at 4599",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07YZTR95B?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T04:29:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516571.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07YZTR95B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07YZTR95B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
