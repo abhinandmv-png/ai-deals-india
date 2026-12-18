@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T15:31:09Z",
+  "updated_at": "2026-12-18T16:26:56Z",
   "deals": [
+    {
+      "title": ".. GRAB : AFQ Artificial Flower Pot At 127 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BL8HGBXP?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T16:26:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518252.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BL8HGBXP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BL8HGBXP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "495",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DVGF96B4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DVGF96B4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "42",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CMCW69WH?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T15:58:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CMCW69WH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CMCW69WH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CMCW69WH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
