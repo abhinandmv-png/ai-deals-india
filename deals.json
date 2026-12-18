@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T16:26:56Z",
+  "updated_at": "2026-12-18T16:28:07Z",
   "deals": [
+    {
+      "title": "Bigmuscles Nutrition Clean Yeast Protein Isolate (1kg, Unflavoured) at Rs.1453",
+      "price": 1453,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H8S1K7XM?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T16:28:06Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0H8S1K7XM.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H8S1K7XM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H8S1K7XM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. GRAB : AFQ Artificial Flower Pot At 127 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FV7YJSV8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FV7YJSV8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 72% Off On Mufti Men’s Clothing. Sweatshirts : Sweaters : Jackets : Jeans : Tshirts : Shirts : Ajio : Upto 80% Off Vero Moda & ONLY Women’s Clothing. Dresses : T-shirts : Sweatshirts : Jeans : Trackpants : ",
-      "price": 92750,
-      "original_price": 331250,
-      "category": "Electronics",
-      "badge": "72% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DVGF96B4?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T16:28:35Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0DVGF96B4.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DVGF96B4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DVGF96B4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
