@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T12:56:59Z",
+  "updated_at": "2026-12-18T13:26:51Z",
   "deals": [
+    {
+      "title": ". Spotzero By Milton Broom Stick 95₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CC9ML8C9?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T13:26:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CC9ML8C9.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CC9ML8C9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CC9ML8C9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 279₹ MILTON plastic Oyster 1500 PU Insulated Casserole, 1275 ml",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HS82JBDR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HS82JBDR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 373₹ boAt 55W Car Charger with Dual Port USB-A and USB-C; Supports QC",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FL6ZSKFR?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T12:14:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516645.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FL6ZSKFR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FL6ZSKFR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
