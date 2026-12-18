@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T13:41:59Z",
+  "updated_at": "2026-12-18T14:26:54Z",
   "deals": [
+    {
+      "title": ".. GRAB : Ronzille Bubblegum Tinted Lip Balm At 95 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H7SP49H8?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T14:26:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518239.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H7SP49H8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H7SP49H8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". MILTON Big Candy Tiffin Lunch Box for Kids 140",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CY5HGD95.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CY5HGD95.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Giordano Luxury Automatic Watch for Men 6,999₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F9WP86TM?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T12:57:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F9WP86TM.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F9WP86TM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F9WP86TM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
