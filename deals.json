@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T15:26:52Z",
+  "updated_at": "2026-12-18T15:27:02Z",
   "deals": [
+    {
+      "title": ".. GRAB : Ronzille Matte Lip Crayon At 113 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GGJCBY3S?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T15:27:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518250.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GGJCBY3S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GGJCBY3S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Big Loot : Afghani Anjeer 1KG at 399",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B51HSCB1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B51HSCB1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". CRED x BigBasket LOOTT 💥 How to Claim: 1️⃣ Open CRED App ➡️ Go to Rewards Section 2️⃣ Scroll down & claim your Getaway Ice Cream Coupon Code 🎟️ 3️⃣ Open BigBasket ➡️ Add Getaway Ice Cream worth ₹100 🛒 4️⃣ Apply the cou",
-      "price": 2990,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0872G7DT4?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T15:28:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0872G7DT4.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0872G7DT4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0872G7DT4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
