@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T07:20:03Z",
+  "updated_at": "2026-12-18T07:34:56Z",
   "deals": [
+    {
+      "title": "963",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GY3QCJGJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T07:34:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518176.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GY3QCJGJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GY3QCJGJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Amazon Deal",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07JW58P2C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07JW58P2C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GRAB : 400 GSM Sherpa Blankets @899",
-      "price": 899,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HKDJ44PG?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T05:59:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516584.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HKDJ44PG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HKDJ44PG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
