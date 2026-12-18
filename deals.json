@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T07:34:56Z",
+  "updated_at": "2026-12-18T08:19:59Z",
   "deals": [
+    {
+      "title": "Grab FAST 🔥 333 Pack of 2",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G1YLGDN2?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T08:19:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518183.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G1YLGDN2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G1YLGDN2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "963",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FSKVDN4R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FSKVDN4R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot If Needed 🔥🔥 Bosch 13 Place Setting Dishwasher @43,865 • Apply ₹1000 Off Code at Checkout ➡️BOSCHDW1000 • ₹3625 Off With SBI CC",
-      "price": 43865,
-      "original_price": 3625,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07JW58P2C?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T06:14:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516586.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07JW58P2C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07JW58P2C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
