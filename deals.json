@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T11:41:52Z",
+  "updated_at": "2026-12-18T11:41:58Z",
   "deals": [
+    {
+      "title": ". Amazon Basics Extension Board 5 AC Socket 299₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C1YW8253?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T11:41:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C1YW8253.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C1YW8253.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C1YW8253.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". U.S. POLO ASSN. Navy Blue Quilted Nylon Regular Fit Men's Jacket 2990 Apply Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHHKQSV8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHHKQSV8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "53% Off : 100% Natural Red Tea for Healthy Heart & Glowing Skin @284.",
-      "price": 284,
-      "original_price": 604,
-      "category": "Grocery",
-      "badge": "53% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HD7PM361?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T11:39:49Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0HD7PM361.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HD7PM361.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HD7PM361.01.LZZZZZZZ.jpg"
       ]
     }
   ]
