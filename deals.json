@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T01:50:01Z",
+  "updated_at": "2026-12-18T01:50:10Z",
   "deals": [
+    {
+      "title": "EM5 Coffee Elixir Perfume at Rs.299.",
+      "price": 299,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GCF54Q6M?tag=premiumde066c-21",
+      "posted_at": "2026-12-18T01:50:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518133.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GCF54Q6M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GCF54Q6M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "French Connection Analog Women's Watch at Rs.1189.",
       "price": 1189,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GKH2YNLN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GKH2YNLN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Gear 27L Water Resistant 5 Compartment Backpack at Rs.499.",
-      "price": 499,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BTJ1RY1Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-09T02:14:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516552.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BTJ1RY1Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BTJ1RY1Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
