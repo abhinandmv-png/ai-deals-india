@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T13:39:05Z",
+  "updated_at": "2026-12-19T13:39:11Z",
   "deals": [
+    {
+      "title": ". French Connection 2 Hands Green Round Dial Stainless Steel Mesh Strap 1263",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DZ2Q486C?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T13:39:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DZ2Q486C.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DZ2Q486C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DZ2Q486C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "399",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B097G8H6MN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B097G8H6MN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[Apply 3% Coupon] Solimo Microfibre Reversible Quilt Blanket, Single, at Rs.678.",
-      "price": 678,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B076BSRK98?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T01:12:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516931.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B076BSRK98.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B076BSRK98.01.LZZZZZZZ.jpg"
       ]
     }
   ]
