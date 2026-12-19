@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T12:53:56Z",
+  "updated_at": "2026-12-19T12:58:20Z",
   "deals": [
+    {
+      "title": "Loot : Garbage Bags (Pack of 90, Medium) @ Rs.80 Apply Coupon :",
+      "price": 80,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HQ12JT15?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T12:58:19Z",
+      "source": "Premium Deals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001302730016_148609.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HQ12JT15.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HQ12JT15.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Red Label Natural Care 1Kg 407₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HLP7PJXL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HLP7PJXL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bathroom Cleaning Brush at Rs.199.",
-      "price": 199,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CZX5WN1F?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T00:35:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516926.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CZX5WN1F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CZX5WN1F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
