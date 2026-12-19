@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T15:54:21Z",
+  "updated_at": "2026-12-19T16:54:06Z",
   "deals": [
+    {
+      "title": ".. 51% Off : The Man Company Anti Dandruff Shampoo (Pack of 2 x 100ml) at ₹278 Buy Max Qty | 100 ml @198 Grab 🔥 179",
+      "price": 198,
+      "original_price": 404,
+      "category": "Beauty",
+      "badge": "51% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B098NS6PVG?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T16:54:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518440.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B098NS6PVG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B098NS6PVG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "pack e of 2 178",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CPLM2DJY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CPLM2DJY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GRAB : Cotton Single Bedsheet with Pillow Cover @249.",
-      "price": 249,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HG6RCL6Z?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T14:37:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HG6RCL6Z.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HG6RCL6Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HG6RCL6Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
