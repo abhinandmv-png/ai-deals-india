@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T12:58:20Z",
+  "updated_at": "2026-12-19T13:13:18Z",
   "deals": [
+    {
+      "title": "85% Off : Monster RC Off-Road Jeep at Rs.599",
+      "price": 599,
+      "original_price": 3993,
+      "category": "Shopping",
+      "badge": "85% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GPDCZXMP?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T13:13:18Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0GPDCZXMP.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GPDCZXMP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GPDCZXMP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot : Garbage Bags (Pack of 90, Medium) @ Rs.80 Apply Coupon :",
       "price": 80,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DVLV9CN5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DVLV9CN5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Tupperware | Stainless Steel Bowl | 1.5 L | Set of 2 at Rs.589.",
-      "price": 589,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HLP7PJXL?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T00:56:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516927.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HLP7PJXL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HLP7PJXL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
