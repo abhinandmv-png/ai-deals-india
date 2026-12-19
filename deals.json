@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T01:54:16Z",
+  "updated_at": "2026-12-19T02:08:48Z",
   "deals": [
+    {
+      "title": "boAt Wave Call 3 Plus Smartwatch at Rs. 1099.",
+      "price": 1099,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HK14QP5R?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T02:08:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518308.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HK14QP5R.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HK14QP5R.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Portronics 51W Fast Car Charger at Rs.366.",
       "price": 366,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DZP4WRB4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DZP4WRB4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Philips Showerproof Trimmer for Men at Rs.921.",
-      "price": 921,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00TO7K08C?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T04:43:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516774.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00TO7K08C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00TO7K08C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
