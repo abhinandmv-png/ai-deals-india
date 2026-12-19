@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T01:12:13Z",
+  "updated_at": "2026-12-19T01:23:47Z",
   "deals": [
+    {
+      "title": "CELLO Classic Plastic Pedal Bin, 6 litres,at Rs. 323.",
+      "price": 323,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01M2YTRX9?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T01:23:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518300.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01M2YTRX9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01M2YTRX9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Samsung Galaxy 45W Travel Adaptor (Without Cable) at Rs. 544.",
       "price": 544,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B078MPTF2F.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B078MPTF2F.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply ₹400 Coupon] Havells 1200mm Festiva Ceiling Fan at Rs.2790.",
-      "price": 2790,
-      "original_price": 2790,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BRG3DHW7?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T01:43:22Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516747.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BRG3DHW7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BRG3DHW7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
