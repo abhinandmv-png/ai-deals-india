@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T13:13:18Z",
+  "updated_at": "2026-12-19T13:23:59Z",
   "deals": [
+    {
+      "title": "🔥🔥 817₹ AGARO Primo Gun Massager, 4 Heads, 6 Speed, Rechargeable, Handheld",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FCFH8YFG?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T13:23:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518407.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FCFH8YFG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FCFH8YFG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "85% Off : Monster RC Off-Road Jeep at Rs.599",
       "price": 599,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CNTQFZX9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CNTQFZX9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply 5% Coupon] CULT Blaze Men's Running Shoes at Rs.1520.",
-      "price": 1520,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DVLV9CN5?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T00:56:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516928.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DVLV9CN5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DVLV9CN5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
