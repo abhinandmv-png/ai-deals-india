@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T08:39:39Z",
+  "updated_at": "2026-12-19T09:08:57Z",
   "deals": [
+    {
+      "title": "@3699",
+      "price": 3699,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FND2H58G?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T09:08:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518378.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FND2H58G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FND2H58G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot : Women's Bag Starts @89",
       "price": 89,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CKJ8JL1Y.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CKJ8JL1Y.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". BATA Leather Sandal 🔥 892₹ Coupon : FOOTWEAR10 and EXTRA50 . SINGER LEO RAPID 5.9L Instant Water Heater (3000W) 2556",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FYGSLVRW?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T17:26:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FYGSLVRW.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FYGSLVRW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FYGSLVRW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
