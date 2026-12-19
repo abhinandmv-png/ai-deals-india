@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T00:57:21Z",
+  "updated_at": "2026-12-19T01:12:05Z",
   "deals": [
+    {
+      "title": "Lavie Sport 55 Cms Duffle Bag at Rs.699.",
+      "price": 699,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BP2KFNCG?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T01:12:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518298.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BP2KFNCG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BP2KFNCG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "FCUK Analog Watch for Women at Rs. 760.",
       "price": 760,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FLK6VLKT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FLK6VLKT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Yardley London| Shower Gel,500 ml at Rs.212.",
-      "price": 212,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D9GQLGCC?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T01:43:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516745.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D9GQLGCC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D9GQLGCC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
