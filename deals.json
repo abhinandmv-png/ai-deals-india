@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T18:46:06Z",
+  "updated_at": "2026-12-19T00:57:03Z",
   "deals": [
+    {
+      "title": "USHA Rapidmix Mixer Grinder With 3 Jars at Rs.2499.",
+      "price": 2499,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08MXJYB2V?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T00:57:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518295.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08MXJYB2V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08MXJYB2V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Flat 77-80% Off On Being Human Clothing Sweatshirts : Jackets : Tshirts : Shirts : Jeans : Trackpants : Trousers : Shorts : JBL Tune 680 NC Wireless On-Ear Headphones @ ₹6,999",
       "price": 6999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FPQKBLYK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FPQKBLYK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra: Upto 70% Off On Rare Rabbit Clothing Jeans: T-Shirts: Jackets: Sweatshirts: Sweaters: Trousers: Shirts: Shorts: Trackpants: Shoes: Halonix 14W Rechargeable Emergency Inverter LED Bulb,pack of 10 at Rs.1864.",
-      "price": 1864,
-      "original_price": 6213,
-      "category": "Fashion",
-      "badge": "70% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DV3W1JJ5?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T00:59:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516739.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DV3W1JJ5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DV3W1JJ5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
