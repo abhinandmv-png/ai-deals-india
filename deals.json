@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T05:23:53Z",
+  "updated_at": "2026-12-19T05:40:00Z",
   "deals": [
+    {
+      "title": "Flat 77-80% Off On Being Human Clothing Sweatshirts : Jackets : Tshirts : Shirts : Jeans : Trackpants : Trousers : Shorts : @499",
+      "price": 499,
+      "original_price": 2495,
+      "category": "Fashion",
+      "badge": "80% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GM19M5R6?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T05:39:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518332.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GM19M5R6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GM19M5R6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Deal Price ₹1049",
       "price": 1049,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08KHHZJKX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08KHHZJKX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Zebronics 120 Watts Soundbar at Rs.3,699",
-      "price": 3699,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DWWY1FVV?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T07:10:34Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0DWWY1FVV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DWWY1FVV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DWWY1FVV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
