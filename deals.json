@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T14:28:23Z",
+  "updated_at": "2026-12-19T14:38:59Z",
   "deals": [
+    {
+      "title": ".. 86% off : BUYMZ Gold Ear Chain At 99 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "86% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DRV9YWGJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T14:38:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518417.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DRV9YWGJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DRV9YWGJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot : Floor & Tile Cleaner, 500ml (Pack of 2) @ Rs.99",
       "price": 99,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BN3QQ2FF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BN3QQ2FF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Foldable 5-Step Ladder at 750",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D1MMF994?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T02:56:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516939.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D1MMF994.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D1MMF994.01.LZZZZZZZ.jpg"
       ]
     }
   ]
