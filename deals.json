@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T01:23:47Z",
+  "updated_at": "2026-12-19T01:23:56Z",
   "deals": [
+    {
+      "title": "boAt New Launch Gen2 Headphones at Rs. 1199.",
+      "price": 1199,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H1MV5JWS?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T01:23:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518301.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H1MV5JWS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H1MV5JWS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "CELLO Classic Plastic Pedal Bin, 6 litres,at Rs. 323.",
       "price": 323,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DH7XTK7R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DH7XTK7R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply 5% Coupon] Krevia Binocular for Long Distance at Rs.950.",
-      "price": 950,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B078MPTF2F?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T01:43:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516749.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B078MPTF2F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B078MPTF2F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
