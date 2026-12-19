@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T14:54:04Z",
+  "updated_at": "2026-12-19T15:09:01Z",
   "deals": [
+    {
+      "title": ".. Loottt fasttt💥💥💥 Loot : Premium Afghani Anjeer (1kg) – Only ₹439🤯 ✨Premium Quality Afghani Anjeer ✨1kg Pack of Dried Figs ✨Perfect for Daily Snacking & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
+      "price": 439,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HM41BQDV?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T15:09:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518423.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HM41BQDV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HM41BQDV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Samsung Galaxy Buds Core 3,399",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F6TZBQK4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F6TZBQK4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "34",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C6FPVTGW?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T04:56:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516949.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C6FPVTGW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C6FPVTGW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
