@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T07:58:14Z",
+  "updated_at": "2026-12-19T08:08:56Z",
   "deals": [
+    {
+      "title": "@376",
+      "price": 376,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DY7LYZD2?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T08:08:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518364.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DY7LYZD2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DY7LYZD2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Samsung 108cm 43inches FHD LED TV at ₹26,990",
       "price": 26990,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B075Z1DL1Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B075Z1DL1Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Portronics Aero Breeze Portable Table Fan 999₹",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DFW7SM59?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T14:41:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DFW7SM59.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DFW7SM59.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DFW7SM59.01.LZZZZZZZ.jpg"
       ]
     }
   ]
