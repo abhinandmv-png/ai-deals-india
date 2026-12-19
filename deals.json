@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T18:09:06Z",
+  "updated_at": "2026-12-19T18:24:04Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥 Zebronics 36W Fast Charging Type-C Cable @ JUST ₹79.",
+      "price": 79,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GVT5NF8W?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T18:24:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518457.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GVT5NF8W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GVT5NF8W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Apply Coupon 14k",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GQTGDWK3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GQTGDWK3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot : Aquaguard (RO+UV+UF+MC, 2 Yr Filter Life) Water Purifier @12999₹ (With Bank offer)",
-      "price": 12999,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GTM4HHD1?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T15:22:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517008.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GTM4HHD1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GTM4HHD1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
