@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T01:46:23Z",
+  "updated_at": "2026-12-19T01:53:44Z",
   "deals": [
+    {
+      "title": "Grizzly Nutrition , True Cellurage,160 Grams (Mexican Pineapple), Powder Â at Rs. 539.",
+      "price": 539,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0986XWKPT?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T01:53:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0986XWKPT.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0986XWKPT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0986XWKPT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Ant Esports MK1720 Pro Wired Transparent Gaming Keyboard | 1... ₹699",
       "price": 699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CZNKZZ93.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CZNKZZ93.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "₹295 : Apply ₹200 Coupon at Checkout PHILIPS 18W Type-A to Type-C Fast Charging Cable at Rs.270.",
-      "price": 270,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GPF15F6L?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T02:28:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516756.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GPF15F6L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GPF15F6L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
