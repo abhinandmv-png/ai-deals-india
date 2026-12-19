@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T04:39:21Z",
+  "updated_at": "2026-12-19T04:53:51Z",
   "deals": [
+    {
+      "title": "MILTON Hector 1000 Water Bottle 1 Litre each, set of 2 at 199/",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B098KGBB7Y?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T04:53:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518325.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B098KGBB7Y.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B098KGBB7Y.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB : Vooki Eco-Friendly Hard Water Stain Remover Spray (500 ml x 2) @457. Apply 10% Off Coupon :",
       "price": 457,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B076QK6489.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B076QK6489.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "LivpureLIV-GLO-LITE-BLACK (RO+UF+CARBON FILTER) Water Purifier at 4620/",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HGR61CCS?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T05:44:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516786.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HGR61CCS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HGR61CCS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
