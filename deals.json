@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T13:39:11Z",
+  "updated_at": "2026-12-19T13:53:58Z",
   "deals": [
+    {
+      "title": ". Classic Mosquito Net, King Size 999₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00JD8EA1U?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T13:53:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B00JD8EA1U.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00JD8EA1U.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00JD8EA1U.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". French Connection 2 Hands Green Round Dial Stainless Steel Mesh Strap 1263",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FDGR7ZYQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FDGR7ZYQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 80% off on The Souled Store Clothing. Men’s : Women’s : Myntra : Upto 76% Off On Branded Blazer. Park Avenue : Raymond : Peter England : Van Heusen’s : Louis Philippe : Blackberry : Colorplus : Safari Omega",
-      "price": 999,
-      "original_price": 4995,
-      "category": "Fashion",
-      "badge": "80% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B097G8H6MN?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T01:43:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516934.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B097G8H6MN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B097G8H6MN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
