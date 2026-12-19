@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T06:53:54Z",
+  "updated_at": "2026-12-19T06:54:04Z",
   "deals": [
+    {
+      "title": "139 Reg :250+ **Kellogg's Multigrain plus Corn Flakes 450 G | Power of 5 Grains | 6 Vitamins | High Iron | High Fibre | Crunchy & Delicious | Protein | Only 2% Fat | Breakfast Cereal**",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FC2W7BG4?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T06:54:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518346.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FC2W7BG4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FC2W7BG4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Samsung 25W at 407 Reg: 899",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H32V5VZG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H32V5VZG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Panasonic 20 L Solo Microwave Oven 6,290₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08DYCWC9R?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T11:56:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08DYCWC9R.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08DYCWC9R.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08DYCWC9R.01.LZZZZZZZ.jpg"
       ]
     }
   ]
