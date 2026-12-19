@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T05:40:07Z",
+  "updated_at": "2026-12-19T06:08:54Z",
   "deals": [
+    {
+      "title": "Sony Alpha ZV-E10M2 26 MP Interchangeable Lens Mirrorless Vlog Camera for Creators | APS-C Sensor | 4K 60p with 10bit 4:2:2 Recording - (Black) 2k off coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DDTXYQ6C?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T06:08:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518340.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DDTXYQ6C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DDTXYQ6C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Coupon Loot : Apply 50% Off Coupon 499 : Check All Colours & Sizes",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B084JGJ8PF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B084JGJ8PF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 70% Off On ALDO Shoes & Accessories Men : Women : @1990",
-      "price": 1990,
-      "original_price": 6633,
-      "category": "Fashion",
-      "badge": "70% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FQVB1D74?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T09:13:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516816.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FQVB1D74.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FQVB1D74.01.LZZZZZZZ.jpg"
       ]
     }
   ]
