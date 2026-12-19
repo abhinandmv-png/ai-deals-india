@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T08:28:15Z",
+  "updated_at": "2026-12-19T08:28:22Z",
   "deals": [
+    {
+      "title": "Amazon Basics Rolling Organizer Container, 25 Ltr at 743.",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HHFH6V5G?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T08:28:21Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0HHFH6V5G.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HHFH6V5G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HHFH6V5G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Whirlpool 308 L Convertible Inverter Double Door Refrigerator at 30,365 Flat ₹7625 Off With SBI CC",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HSYB88NM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HSYB88NM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". The Indian Garage Co Men Slim Fit Full Sleeves Solid Puffer Jackets 1,019",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BNLLCQC7?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T15:11:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0BNLLCQC7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BNLLCQC7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BNLLCQC7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
