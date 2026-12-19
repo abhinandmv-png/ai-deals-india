@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T05:40:00Z",
+  "updated_at": "2026-12-19T05:40:07Z",
   "deals": [
+    {
+      "title": "Coupon Loot : Apply 50% Off Coupon 499 : Check All Colours & Sizes",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "50% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BQ6J478T?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T05:40:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0BQ6J478T.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BQ6J478T.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BQ6J478T.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Flat 77-80% Off On Being Human Clothing Sweatshirts : Jackets : Tshirts : Shirts : Jeans : Trackpants : Trousers : Shorts : @499",
       "price": 499,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FQVB1D74.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FQVB1D74.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "3-in-1 Desktop Smart Stand at ₹129",
-      "price": 129,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08KHHZJKX?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T08:28:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08KHHZJKX.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08KHHZJKX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08KHHZJKX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
