@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T09:53:57Z",
+  "updated_at": "2026-12-19T11:08:55Z",
   "deals": [
+    {
+      "title": ". GUESS Round 43mm Blue Dial Analog Men Watch 5,850",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D8YPT5JH?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T11:08:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D8YPT5JH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D8YPT5JH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D8YPT5JH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 81% Off On Mufti Clothing. Tshirts : Shirts : Jeans : Trousers : Shorts : Sweatshirts & Jackets : Grab faaaast 🔥 389 Other colour costs more 🔥",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C6MNKL3M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C6MNKL3M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "85",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FH6RY241?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T17:56:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FH6RY241.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FH6RY241.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FH6RY241.01.LZZZZZZZ.jpg"
       ]
     }
   ]
