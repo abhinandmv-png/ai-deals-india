@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T00:57:12Z",
+  "updated_at": "2026-12-19T00:57:21Z",
   "deals": [
+    {
+      "title": "FCUK Analog Watch for Women at Rs. 760.",
+      "price": 760,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CMJ2V3L4?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T00:57:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518297.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CMJ2V3L4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CMJ2V3L4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Duke Mens Sports Shoes at Rs.759.",
       "price": 759,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D9GQLGCC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D9GQLGCC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Gear Alphamount 48L travel backpack at Rs.859.",
-      "price": 859,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B097KFYPCG?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T01:28:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516744.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B097KFYPCG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B097KFYPCG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
