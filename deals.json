@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T02:08:48Z",
+  "updated_at": "2026-12-19T02:23:46Z",
   "deals": [
+    {
+      "title": "Gooyo Hi-Speed Racing Car Toy with 3D Lighting Feature at Rs.289.",
+      "price": 289,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CBPF21NH?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T02:23:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CBPF21NH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CBPF21NH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CBPF21NH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "boAt Wave Call 3 Plus Smartwatch at Rs. 1099.",
       "price": 1099,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H1MZV6FH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H1MZV6FH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Amul Comfy Men’s Vest,pack of 6 at Rs.299.",
-      "price": 299,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DZP4WRB4?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T04:58:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_516776.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DZP4WRB4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DZP4WRB4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
