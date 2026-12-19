@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T06:23:58Z",
+  "updated_at": "2026-12-19T06:46:30Z",
   "deals": [
+    {
+      "title": "ZIPOUCH 30 Multipurpose Slider Storage Bags At.385",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09XXJDW6J?tag=premiumde066c-21",
+      "posted_at": "2026-12-19T06:46:30Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B09XXJDW6J.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09XXJDW6J.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09XXJDW6J.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Vebeto 360° Drifting RC Car with RGB Lights at 949.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HG51JFK2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HG51JFK2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Kwality Corn Flakes 800g 150",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07G75YX15?tag=premiumde066c-21",
-      "posted_at": "2026-12-10T11:26:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07G75YX15.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07G75YX15.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07G75YX15.01.LZZZZZZZ.jpg"
       ]
     }
   ]
