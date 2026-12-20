@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T14:09:19Z",
+  "updated_at": "2026-12-20T14:24:55Z",
   "deals": [
+    {
+      "title": ". Milton Thermoware Water Bottle 500ml 232",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H4QFJ98D?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T14:24:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H4QFJ98D.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H4QFJ98D.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H4QFJ98D.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. GRAB : Steel Scrubber Sponge Set (Pack of 5) At 99 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HLZWLHDC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HLZWLHDC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "DROGO Alpha-X Ergonomic Gaming Chair with Footrest at ₹11,389 + Card Discount.",
-      "price": 11389,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H41M73HT?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T13:51:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H41M73HT.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H41M73HT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H41M73HT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
