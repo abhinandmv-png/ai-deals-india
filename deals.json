@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T14:54:50Z",
+  "updated_at": "2026-12-20T14:58:40Z",
   "deals": [
+    {
+      "title": "78% Off - Upside Down Driving RC Car at ₹899 Average ₹1580+",
+      "price": 899,
+      "original_price": 1580,
+      "category": "Shopping",
+      "badge": "78% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FYWQ2152?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T14:58:39Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0FYWQ2152.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FYWQ2152.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FYWQ2152.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "639 **Goodricke Khaass, Assam Long Leaf Black Tea with Sunehri Patti 1 kg, Strong Chai, Authentic Loose Leaf Blend**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07WMS7TWB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Maxoshine Fan Duster @490.",
-      "price": 490,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DHV7SSSF?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T14:36:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DHV7SSSF.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DHV7SSSF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DHV7SSSF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
