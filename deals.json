@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T07:54:21Z",
+  "updated_at": "2026-12-20T08:02:05Z",
   "deals": [
+    {
+      "title": "2699",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08WH6MQQT?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T08:02:04Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B08WH6MQQT.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08WH6MQQT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08WH6MQQT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥️ 730 Contour Plus Blood Glucose Monitor, Glucometer with 25 Free Test Strips | Accurate Diabetes Testing Kit.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08WX4ZKQ6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08WX4ZKQ6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra Loot : Upto 71% Off On H&M Clothing. Men’s : Cargos & Trousers : Tshirts : Shirts : Jeans : Sweatshirts & Hoodies : Sweaters : Women’s : Boys : Girls : @1436",
-      "price": 1436,
-      "original_price": 4952,
-      "category": "Fashion",
-      "badge": "71% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C7MLQK7F?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T09:48:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517151.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C7MLQK7F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C7MLQK7F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
