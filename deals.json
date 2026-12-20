@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T14:54:40Z",
+  "updated_at": "2026-12-20T14:54:50Z",
   "deals": [
+    {
+      "title": "639 **Goodricke Khaass, Assam Long Leaf Black Tea with Sunehri Patti 1 kg, Strong Chai, Authentic Loose Leaf Blend**",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01LWQE1EJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T14:54:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518555.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01LWQE1EJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01LWQE1EJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "692 Skillofun Wooden Cube Pattern Puzzle Box | Blocks for Kids | Kids Learning Toys | Cube Puzzle Toddler Toys | 3D Building Blocks | Engaging Toy for 1+ Year Old | Wooden Puzzles",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DHV7SSSF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DHV7SSSF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GRAB : Pack Of 6 Women’s Thermal Socks at 169.",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HVC4RWGK?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T14:22:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HVC4RWGK.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HVC4RWGK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HVC4RWGK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
