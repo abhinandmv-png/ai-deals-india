@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T05:54:20Z",
+  "updated_at": "2026-12-20T06:13:33Z",
   "deals": [
+    {
+      "title": "**GRAB** : Panasonic Automatic Electric Rice Cooker 20.2 Litres @16,512* Apply ₹250 Coupon + ₹882 Off With Kotak/Federal/Scapia CC",
+      "price": 16512,
+      "original_price": 882,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00A328JQC?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T06:13:33Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B00A328JQC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00A328JQC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00A328JQC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 649 **Happy Cove Kitchen Container Set - Durable Containers for Kitchen Storage Set, BPA-Free, Stackable, Clear Organizers for Pantry, Fridge, and More | 5.5L | Set of 3 | Microwave Safe | Dishwasher Safe**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BHQDT4MH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BHQDT4MH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Logitech MX Master 3S Bluetooth Edition Wireless Mouse @ ₹5,994 Link : Get Apply ₹2,000 off coupon",
-      "price": 5994,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FNV6GP6K?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T04:52:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517097.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FNV6GP6K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FNV6GP6K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
