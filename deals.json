@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T02:54:10Z",
+  "updated_at": "2026-12-20T03:43:29Z",
   "deals": [
+    {
+      "title": "Bosch 7 kg 5 Star Front Load Fully-Automatic Washing Machine @ Rs,22,740 Apply 2250 Coupon + Bank Offer Using SBI Card",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CFFPLZXJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T03:43:29Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0CFFPLZXJ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CFFPLZXJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CFFPLZXJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 🔥 1970 ₹500 coupon+ cashback OTTOCAST Mini Pico 2026 Wireless CarPlay Adapter for iPhone & Android – Plug and Play WiFi 6 Bluetooth 5.4 Android Auto Adapter (Black)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D44YBJZM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D44YBJZM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Big LOOOT 🔥 3134 Reg; 7499 Apply ₹2200 coupon ULTIMATE EARS MINIROLL Ultra-Portable Waterproof Bluetooth Speaker, Big Bass, IP67 Dustproof, 40 m (131 ft) Range - Revive Grey",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DJY8N5HL?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T17:38:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517027.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DJY8N5HL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DJY8N5HL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
