@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T13:09:16Z",
+  "updated_at": "2026-12-20T13:24:18Z",
   "deals": [
+    {
+      "title": "949",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GPQ7GR81?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T13:24:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518541.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GPQ7GR81.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GPQ7GR81.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "51",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HQCJZ2FL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HQCJZ2FL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AGARO Grand Egg Boiler And Poacher, 2-in1 Boils 8 Eggs, Poach 4 Eggs, Steamed Vegetables, 3 Boiling Types, Stainless Steel Body, Transparent Lid, 500W, Silver @990₹",
-      "price": 990,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B257ZYVB?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T13:36:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517213.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B257ZYVB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B257ZYVB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
