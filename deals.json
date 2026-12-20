@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T12:09:18Z",
+  "updated_at": "2026-12-20T12:54:19Z",
   "deals": [
+    {
+      "title": "🔥🔥 899₹ Portronics MPort View Two 6-in-1 USB Type-C Hub Dock",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DTTDJPPL?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T12:54:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518537.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DTTDJPPL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DTTDJPPL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Upto 87% Off On Kid’s Clothing Combo. Boy’s : Girl’s : . Pigeon Imperi Cast Iron Fry Pan 🔥 642₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D1KRG6BY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D1KRG6BY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥 VYORA Saree Covers for Storage Pack of 10 Transparent Bags with Zip Cloth Organizer for Wardrobe Nonwoven Material Closet Travel Gifting Packing Big Size Single (40 X 36 cm) @221₹(Coupon+Bank offer)",
-      "price": 221,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HBKST8B3?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T13:06:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517203.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HBKST8B3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HBKST8B3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
