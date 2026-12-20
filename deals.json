@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T13:54:18Z",
+  "updated_at": "2026-12-20T14:09:19Z",
   "deals": [
+    {
+      "title": ".. GRAB : Steel Scrubber Sponge Set (Pack of 5) At 99 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D9DHFLK8?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T14:09:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518546.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D9DHFLK8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D9DHFLK8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. 76% off : Steel Roasting Net (Papad Jali) At 99 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H41M73HT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H41M73HT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Story@home 400 GSM Sherpa Blanket for Winter @1529₹ Apply 10% Off Coupon :",
-      "price": 1529,
-      "original_price": 1699,
-      "category": "Shopping",
-      "badge": "10% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HQJH9KXS?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T13:51:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HQJH9KXS.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HQJH9KXS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HQJH9KXS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
