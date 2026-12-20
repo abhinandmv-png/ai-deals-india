@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T15:39:21Z",
+  "updated_at": "2026-12-20T15:43:42Z",
   "deals": [
+    {
+      "title": "Treeborn Face Cosrx Serum Suitable for All Skin Types 100ml at 498. *Hydrating & Soothing Formula",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F2J6B1C1?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T15:43:42Z",
+      "source": "Premium Deals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001302730016_148646.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F2J6B1C1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F2J6B1C1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 380 (Apply coupon) **Tea Culture of The World Throat Rescue Tea | Green Tea With Indian Spices | Premium First Quality Green Teabags | Tea For Throat | Green Tea Leaves | Detox Teabags, 16 Count**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HMRJ5GFH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HMRJ5GFH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "5-in-1 Dissolvable Magic Laundry Pods Detergent Capsules At 99",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HV9PTQ3M?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T14:41:47Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0HV9PTQ3M.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HV9PTQ3M.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HV9PTQ3M.01.LZZZZZZZ.jpg"
       ]
     }
   ]
