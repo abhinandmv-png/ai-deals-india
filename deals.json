@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T16:39:20Z",
+  "updated_at": "2026-12-20T17:39:22Z",
   "deals": [
+    {
+      "title": ". Rare Rabbit Shirt 998 . Crompton T Lamp 10W (Pack Of 4) 327₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DPQMPBL4?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T17:39:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DPQMPBL4.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DPQMPBL4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DPQMPBL4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "101",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C73YCKFN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C73YCKFN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 87% off on Libas Women Clothing. Kurta : Kurta Sets : Livon Keratin Shampoo for Women & Men 1L at 279 Apply 247 Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "87% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HFKCYBQV?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T16:21:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HFKCYBQV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HFKCYBQV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HFKCYBQV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
