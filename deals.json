@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T15:13:40Z",
+  "updated_at": "2026-12-20T15:24:19Z",
   "deals": [
+    {
+      "title": ". Wonderchef Oven Toaster Griller (OTG) 10L | Black | 2 Years Warranty 2,799",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FV38CM9M?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T15:24:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FV38CM9M.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FV38CM9M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FV38CM9M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bigmuscles Nutrition Impact Whey Protein (1.035kg, Rich Chocolate) at 1,249.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CQH8VJPM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CQH8VJPM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Presto! Detergent Bar | 250g | 4 Count Rs. 125",
-      "price": 125,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DTF7SRB7?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T14:41:33Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0DTF7SRB7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DTF7SRB7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DTF7SRB7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
