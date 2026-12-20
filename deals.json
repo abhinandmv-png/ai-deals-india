@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T04:39:12Z",
+  "updated_at": "2026-12-20T05:09:14Z",
   "deals": [
+    {
+      "title": "Grab 🔥 374 Reg: 599 Larah by BOROSIL 320ml x 2pc Opalware Starlight Tea/Coffee Mug Set, Microwave & Dishwasher Safe Embossed Design Crockery Ideal for Daily Use & Gifting",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DK3H3WD7?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T05:09:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518485.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DK3H3WD7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DK3H3WD7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 Adidas at 1086",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GFLVVT9F.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GFLVVT9F.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab FAST 🔥 135 Pack of 3",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01F6XA816?tag=premiumde066c-21",
-      "posted_at": "2026-12-11T18:22:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517039.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01F6XA816.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01F6XA816.01.LZZZZZZZ.jpg"
       ]
     }
   ]
