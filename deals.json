@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T12:54:19Z",
+  "updated_at": "2026-12-20T13:09:16Z",
   "deals": [
+    {
+      "title": "51",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F83NJH2P?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T13:09:15Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0F83NJH2P.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F83NJH2P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F83NJH2P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 899₹ Portronics MPort View Two 6-in-1 USB Type-C Hub Dock",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B257ZYVB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B257ZYVB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "💥💥 Garbage Bags (Pack of 3, 90Pcs) @ 90₹ Apply 50% Off Coupon",
-      "price": 90,
-      "original_price": 180,
-      "category": "Fashion",
-      "badge": "50% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D1KRG6BY?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T13:21:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0D1KRG6BY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D1KRG6BY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D1KRG6BY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
