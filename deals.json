@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T06:13:33Z",
+  "updated_at": "2026-12-20T06:54:14Z",
   "deals": [
+    {
+      "title": "Grab 🔥 1614 Reg: 2499 **Portronics Tune, 2-in-1 Wireless Car Receiver, Converts Wired Auto Android & CarPlay to Wireless, Bluetooth Connectivity, Only for Cars with OEM Installed Wired Android Auto/CarPlay, 6 Months Warr",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DL3CH93D?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T06:54:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518495.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DL3CH93D.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DL3CH93D.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "**GRAB** : Panasonic Automatic Electric Rice Cooker 20.2 Litres @16,512* Apply ₹250 Coupon + ₹882 Off With Kotak/Federal/Scapia CC",
       "price": 16512,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08XQQD59F.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08XQQD59F.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Min.70% Off - Puma Men's Sneakers Vaux Ibex 27.5T MTB Cycle for Men @ ₹6,499",
-      "price": 6499,
-      "original_price": 21663,
-      "category": "Fashion",
-      "badge": "70% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BHQDT4MH?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T05:07:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0BHQDT4MH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BHQDT4MH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BHQDT4MH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
