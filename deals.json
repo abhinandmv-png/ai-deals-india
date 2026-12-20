@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T13:24:18Z",
+  "updated_at": "2026-12-20T13:24:28Z",
   "deals": [
+    {
+      "title": "212",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HHF5DLKJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T13:24:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518542.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HHF5DLKJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HHF5DLKJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "949",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F6D57KHJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F6D57KHJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot 749₹ Apply ₹250 Off Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HQCJZ2FL?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T13:51:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517214.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HQCJZ2FL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HQCJZ2FL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
