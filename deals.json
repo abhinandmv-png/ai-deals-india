@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T11:24:16Z",
+  "updated_at": "2026-12-20T11:58:36Z",
   "deals": [
+    {
+      "title": "Grab : @ Rs.288 Apply 10% Coupon",
+      "price": 288,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09N1Q77MP?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T11:58:36Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B09N1Q77MP.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09N1Q77MP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09N1Q77MP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "999",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HJWTX6C4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HJWTX6C4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GRAB OneOdio A70 BT Over Ear Wireless Headphones @4065₹(Coupon+ Bank offer)",
-      "price": 4065,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FNJZXR26?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T13:06:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517201.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FNJZXR26.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FNJZXR26.01.LZZZZZZZ.jpg"
       ]
     }
   ]
