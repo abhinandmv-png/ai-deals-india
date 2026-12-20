@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T14:58:40Z",
+  "updated_at": "2026-12-20T15:13:40Z",
   "deals": [
+    {
+      "title": "Bigmuscles Nutrition Impact Whey Protein (1.035kg, Rich Chocolate) at 1,249.",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GYSTDF2B?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T15:13:39Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0GYSTDF2B.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GYSTDF2B.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GYSTDF2B.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "78% Off - Upside Down Driving RC Car at ₹899 Average ₹1580+",
       "price": 899,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DTF7SRB7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DTF7SRB7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pigeon Electric Kettle 1.5L @479.",
-      "price": 479,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07WMS7TWB?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T14:41:27Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07WMS7TWB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
