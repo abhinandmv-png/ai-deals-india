@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T14:54:31Z",
+  "updated_at": "2026-12-20T14:54:40Z",
   "deals": [
+    {
+      "title": "692 Skillofun Wooden Cube Pattern Puzzle Box | Blocks for Kids | Kids Learning Toys | Cube Puzzle Toddler Toys | 3D Building Blocks | Engaging Toy for 1+ Year Old | Wooden Puzzles",
+      "price": null,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B007OU63NM?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T14:54:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518554.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B007OU63NM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B007OU63NM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "MRP Error 💥️ BEST DEAL 💥️ 280 Pigeon Cotton Swabs Extra Thin Paper Stem 200 pcs | Baby Ear Buds",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HVC4RWGK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HVC4RWGK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Saffola Wild Forest Organic Honey 500g @198₹ Apply 42% Coupon :",
-      "price": 198,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09KV1R96H?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T14:22:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09KV1R96H.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09KV1R96H.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09KV1R96H.01.LZZZZZZZ.jpg"
       ]
     }
   ]
