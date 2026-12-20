@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T07:54:13Z",
+  "updated_at": "2026-12-20T07:54:21Z",
   "deals": [
+    {
+      "title": "Grab 🔥️ 730 Contour Plus Blood Glucose Monitor, Glucometer with 25 Free Test Strips | Accurate Diabetes Testing Kit.",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00JIRT9VM?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T07:54:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518505.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00JIRT9VM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00JIRT9VM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥️ 949 reg: 1499 BLUE TYGA Men's UPF 50+ UV Sun Protection Jacket – Lightweight, Breathable Polyester Summer Jacket with Extended Sleeves for Running, Trekking, Travel & Outdoor Activities",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C7MLQK7F.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C7MLQK7F.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GRAB : Salt. Oral Care Jamun Mint Stain Removal Toothpaste (100g) @189. Buy Max Qty : Regular Price 290+",
-      "price": 189,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HKNPPJ9V?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T08:02:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HKNPPJ9V.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HKNPPJ9V.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HKNPPJ9V.01.LZZZZZZZ.jpg"
       ]
     }
   ]
