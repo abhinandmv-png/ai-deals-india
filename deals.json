@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T11:58:36Z",
+  "updated_at": "2026-12-20T12:09:18Z",
   "deals": [
+    {
+      "title": "Myntra Loot : Upto 87% Off On Kid’s Clothing Combo. Boy’s : Girl’s : . Pigeon Imperi Cast Iron Fry Pan 🔥 642₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "87% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CZTPS5G2?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T12:09:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518534.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CZTPS5G2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CZTPS5G2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab : @ Rs.288 Apply 10% Coupon",
       "price": 288,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HBKST8B3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HBKST8B3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥 VYORA Storage Box and Organiser Saree Covers with Zip Transparent | Storage Bags for Clothes Large,22L @465₹",
-      "price": 465,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HJWTX6C4?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T13:06:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517202.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HJWTX6C4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HJWTX6C4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
