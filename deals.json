@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T05:09:20Z",
+  "updated_at": "2026-12-20T05:09:30Z",
   "deals": [
+    {
+      "title": "Grab FAST 🔥 488 Longway LWIR01 2000W Immersion Water Heater Rod | Water Proof | Shock Proof Body | Heavy Element with Nickel Coated | Instant Fast Heating | ISI Certified | 2 Years Replacement Warranty (Blue)",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FPLZJZXV?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T05:09:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518487.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FPLZJZXV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FPLZJZXV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Tide Plus Detergent Powder 10kg ₹899",
       "price": 899,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HDNWB3QK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HDNWB3QK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "FRENCH ESSENCE Luxury Triumph Perfume for men,30 ml at Rs.124.",
-      "price": 124,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G3PZGQBW?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T01:07:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517079.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G3PZGQBW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G3PZGQBW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
