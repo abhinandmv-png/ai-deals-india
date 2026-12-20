@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T09:24:16Z",
+  "updated_at": "2026-12-20T09:24:25Z",
   "deals": [
+    {
+      "title": "RC Monster Truck With Real Smoke Effect at ₹740 Regular ₹1150+",
+      "price": 740,
+      "original_price": 1150,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FC5W18B9?tag=premiumde066c-21",
+      "posted_at": "2026-12-20T09:24:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518514.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FC5W18B9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FC5W18B9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 292 **Kleenex® 2 ply Facial Tissue Flat Box, 100 Pulls, Pack of 3 (Total 300 Sheets)**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GTWD3HTB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GTWD3HTB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "vdlooks Men Regular Fit Striped Spread Collar Casual Shirt @298₹ Check all colours Upto 79% Off On Timex Watch Men’s : Women’s : Levi's Women's mid Rise Skinny fit Jeans | Size 28 @757₹",
-      "price": 298,
-      "original_price": 1419,
-      "category": "Electronics",
-      "badge": "79% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GSKV83HW?tag=premiumde066c-21",
-      "posted_at": "2026-12-12T11:16:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GSKV83HW.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GSKV83HW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GSKV83HW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
