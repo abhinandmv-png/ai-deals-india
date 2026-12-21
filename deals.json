@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T01:24:46Z",
+  "updated_at": "2026-12-21T01:39:36Z",
   "deals": [
+    {
+      "title": "Havells Beard & Hair 7 in 1 Trimmer at Rs.699.",
+      "price": 699,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GNRN5619?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T01:39:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518608.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GNRN5619.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GNRN5619.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ZEBRONICS Groot Wireless Mouse, at Rs.270.",
       "price": 270,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B06Y5P9VLF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B06Y5P9VLF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "28 Inch Selfie Stick Tripod Stand at Rs.260.",
-      "price": 260,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GVLCHCFJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T01:40:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517299.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GVLCHCFJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GVLCHCFJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
