@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T16:39:42Z",
+  "updated_at": "2026-12-21T16:54:42Z",
   "deals": [
+    {
+      "title": "LGrab FAST 🔥 899 **InstaCuppa Milk Frother for Coffee - Handheld Battery-Operated Electric Milk and Coffee Frother, Stainless Steel Whisk and Stand, Portable Foam Maker for Coffee, Cappuccino, Lattes, and Egg Beaters**",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0763K5HLQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T16:54:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518763.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0763K5HLQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0763K5HLQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 195 **3M Scotch Double Sided Gel Tape, Heavy Duty, Multi-Purpose, Transparent, Strong Grip Nano Tape, Holds Upto 4.4KG per mtr, Water Resistant, Removable, Multi-Surface, Re-usable, 1 Roll (3cmx1.5m)**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HQN3WDSN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HQN3WDSN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "595",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08PZ1YS3F?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T10:34:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517505.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08PZ1YS3F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08PZ1YS3F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
