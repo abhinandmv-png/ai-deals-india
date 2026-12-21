@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T10:54:36Z",
+  "updated_at": "2026-12-21T11:09:35Z",
   "deals": [
+    {
+      "title": "🔥🔥 186₹ Baby Dove Shampoo 400 ml, Mild No Tears Rich Moisture Baby Shampoo",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B071GWV52P?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T11:09:35Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518716.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B071GWV52P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B071GWV52P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Myntra : 70-80% off on People Clothing. Women : Men : . Giordano Analog Watch for Men Dual-Tone Stainless Steel Strap 2,999₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0758GHCVH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0758GHCVH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bombay Shaving Company Beard Trimmer for Man at Rs.599.",
-      "price": 599,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D2HFN2N1?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T02:18:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517430.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D2HFN2N1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D2HFN2N1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
