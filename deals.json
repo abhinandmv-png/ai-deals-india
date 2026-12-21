@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T04:24:49Z",
+  "updated_at": "2026-12-21T04:39:31Z",
   "deals": [
+    {
+      "title": "DJI ROMO S Robot Vacuum Cleaner and Mop @ ₹33,490 Link : Flat ₹6,500 off with INDIAN BANK Cc",
+      "price": 33490,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FPRJLLNB?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T04:39:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518631.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FPRJLLNB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FPRJLLNB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Amazon Deal",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FT1G5DQL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FT1G5DQL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥🔥 Lenovo IdeaPad Slim 3 Smartchoice (2026) Intel Core 3 304 AI PC @52990 Apply coupon",
-      "price": 52990,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HKJK4M3G?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T06:09:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517325.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HKJK4M3G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HKJK4M3G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
