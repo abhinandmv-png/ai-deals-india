@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T02:39:38Z",
+  "updated_at": "2026-12-21T02:39:45Z",
   "deals": [
+    {
+      "title": "Lava A1 Josh 2027 Type-C with Dual Sim Keypad Mobile Phone at Rs.931.",
+      "price": 931,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HSNY9C9W?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T02:39:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518612.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HSNY9C9W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HSNY9C9W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab faaaast 🔥 Other colour costs more 🔥",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C9TT3K1K.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C9TT3K1K.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Red Tape Athleisure Sports Shoes for Men at Rs.1336.",
-      "price": 1336,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HPJVTCHW?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T02:09:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517303.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HPJVTCHW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HPJVTCHW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
