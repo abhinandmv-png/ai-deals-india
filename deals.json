@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T17:54:44Z",
+  "updated_at": "2026-12-21T17:54:54Z",
   "deals": [
+    {
+      "title": "MRP Error 🔥 145 **Yardley London English Rose Perfumed Beauty Talc | For Fragrant Glow|100g**",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00G4UBY9Q?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T17:54:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518778.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00G4UBY9Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00G4UBY9Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 🔥 But 1 Get 1 Free 🔥 2Kgs 425 (Apply Coupon) **Himalaya Honey, Pack of 2 (1kgx2) Value Pack | Pure and Natural Honey | No Added Sugar | No Adulteration | Rich Taste | Premium Sweetener**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FPD153TS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FPD153TS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Bajaj Frore Neo Table Fan 400 MM 2369",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C85NT5L3?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T14:28:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517542.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C85NT5L3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C85NT5L3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
