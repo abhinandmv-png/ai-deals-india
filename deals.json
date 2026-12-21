@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T16:25:03Z",
+  "updated_at": "2026-12-21T16:25:11Z",
   "deals": [
+    {
+      "title": "Grab 🔥 163 Reg: 225 **Society Tea Society OMT Masala Instant Tea Premix 500G Jar**",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B06Y575GXS?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T16:25:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518761.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B06Y575GXS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B06Y575GXS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "991 **Ariel Power Gel Liquid Detergent for Front Load – 6kg | Removes 100 Dried Stains in 1 Wash | Faster Dissolving | Long-Lasting Fragrance | Color Protection | At the price of Powders**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08Z3H97M2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08Z3H97M2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "CARESMITH Align Back Pain Relief Belt at 499/",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DY82543D?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T09:19:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517496.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DY82543D.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DY82543D.01.LZZZZZZZ.jpg"
       ]
     }
   ]
