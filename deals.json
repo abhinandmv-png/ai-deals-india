@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T04:09:39Z",
+  "updated_at": "2026-12-21T04:09:47Z",
   "deals": [
+    {
+      "title": "Philips 9-Watt LED Bulb (Pack of 4, White) at Rs. 275.",
+      "price": 275,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01303OKV8?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T04:09:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518626.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01303OKV8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01303OKV8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Deal Price ₹672",
       "price": 672,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B8HJGLRH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B8HJGLRH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "850",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D3DK779N?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T05:26:42Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0D3DK779N.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D3DK779N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D3DK779N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
