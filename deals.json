@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T01:24:38Z",
+  "updated_at": "2026-12-21T01:24:46Z",
   "deals": [
+    {
+      "title": "ZEBRONICS Groot Wireless Mouse, at Rs.270.",
+      "price": 270,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DR2PBF8J?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T01:24:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518606.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DR2PBF8J.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DR2PBF8J.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "hummel Classic Pinnacle Casual Sneaker for Women at Rs.534.",
       "price": 534,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GVLCHCFJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GVLCHCFJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Presto! Bamboo Kitchen Towel at Rs.112.",
-      "price": 112,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HGGHYNQB?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T01:39:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517298.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HGGHYNQB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HGGHYNQB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
