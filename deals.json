@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T15:54:38Z",
+  "updated_at": "2026-12-21T16:09:50Z",
   "deals": [
+    {
+      "title": "Grab FAST 🔥 159 Reg: 499 **UB Unity Brand Multipurpose Double Sided Tape Heavy Duty - Adhesive Silicone Tape, Heat Resistant, Multi-Functional, Removable, Washable, Reusable Anti-Slip Gel Nano Grip Tape- 3 Meter VIVNITS*",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FJLQL4TW?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T16:09:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518757.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FJLQL4TW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FJLQL4TW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Giordano Premium Analog Watch for Men 3,299",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09X77K36G.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09X77K36G.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Happer Premium Clothes Stand 3 Layer 24 Hanger Rods At.1698",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08243CLRL?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T08:43:31Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B08243CLRL.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08243CLRL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08243CLRL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
