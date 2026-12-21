@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T01:24:28Z",
+  "updated_at": "2026-12-21T01:24:38Z",
   "deals": [
+    {
+      "title": "hummel Classic Pinnacle Casual Sneaker for Women at Rs.534.",
+      "price": 534,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FDGHVYWM?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T01:24:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518605.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FDGHVYWM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FDGHVYWM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Highlander Men Jeans at Rs. 483.",
       "price": 483,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HGGHYNQB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HGGHYNQB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "EcoLink Pocket Pal Handheld Fan at Rs.1144.",
-      "price": 1144,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GD8Q28V5?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T01:39:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517297.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GD8Q28V5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GD8Q28V5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
