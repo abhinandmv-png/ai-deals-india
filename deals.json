@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T08:24:43Z",
+  "updated_at": "2026-12-21T08:24:55Z",
   "deals": [
+    {
+      "title": "Grab 🔥 1300 (Apply 5% coupon) **COFFEEZA Classico Aluminium Coffee Capsules, Intensity 6, Arabica Coffee, Nespresso Compatible, 3 Boxes of 10 Capsules (30 Total)**",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07KN6CL2T?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T08:24:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518679.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07KN6CL2T.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07KN6CL2T.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 475 **Palm Era Palm Jaggery Powder (Karupatti) 500g | Unrefined Sweetener | Chemical-Free, AGMARK Certified | Traditional South Indian Sugar Alternative**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B097JJ2CK6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B097JJ2CK6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "LOOT 🔥 955",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B073316W2J?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T16:42:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517401.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B073316W2J.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B073316W2J.01.LZZZZZZZ.jpg"
       ]
     }
   ]
