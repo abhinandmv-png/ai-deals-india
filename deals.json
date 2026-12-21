@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T17:09:44Z",
+  "updated_at": "2026-12-21T17:09:54Z",
   "deals": [
+    {
+      "title": ".. 81% Off : Jagannath Wooden Key Holder At 94 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "81% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HSYHY5G3?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T17:09:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518768.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HSYHY5G3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HSYHY5G3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. GRAB : ALWAFLI Acne Pimple Patches At 77 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00Q355BQO.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00Q355BQO.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Crompton Quartz Heater | 800 Watt Room Heater with 2 Heat Settings 1,610",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HQ6TL4WQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T11:48:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HQ6TL4WQ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HQ6TL4WQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HQ6TL4WQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
