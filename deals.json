@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T15:33:39Z",
+  "updated_at": "2026-12-21T15:33:47Z",
   "deals": [
+    {
+      "title": "Revital H Multivitamin For Men (60 Capsules) At.441",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B006QQQTHU?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T15:33:46Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B006QQQTHU.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B006QQQTHU.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B006QQQTHU.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pushp Brand Pasta masala (pack of 40) At.185",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B078K77GKF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B078K77GKF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Fastrack Men’s Watch at ₹1,467",
-      "price": 1467,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00DR8KFMK?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T08:19:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517488.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00DR8KFMK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00DR8KFMK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
