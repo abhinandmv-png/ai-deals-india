@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T05:09:29Z",
+  "updated_at": "2026-12-21T05:25:10Z",
   "deals": [
+    {
+      "title": "Havells EPIC SIGNIA BLDC Ceiling Fan with Agentic AI Voice @3474.",
+      "price": 3474,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HMHTXZV8?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T05:25:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518639.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HMHTXZV8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HMHTXZV8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Magic Eraser (Pack of 4) at Rs.201",
       "price": 201,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CKTHFWLX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CKTHFWLX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Fast 566 : Apply 10% Off Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "10% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GV7LBGBF?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T06:39:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517336.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GV7LBGBF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GV7LBGBF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
