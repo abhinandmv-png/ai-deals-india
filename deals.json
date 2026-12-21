@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T10:39:36Z",
+  "updated_at": "2026-12-21T10:39:42Z",
   "deals": [
+    {
+      "title": ". Ant Esports GW190 Racing Steering Wheel with Pedals 6,499₹",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CRDLKCMR?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T10:39:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CRDLKCMR.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CRDLKCMR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CRDLKCMR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "172 Reg: 299 **ADF Soul Date & Tamarind Chutney Blends Soft Dates with Sour Tamarind and Spices to Create a Delicious Companion for samosas, pakoras, chaats, and More | 325 g.**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09G9MVJ64.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09G9MVJ64.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Skybags Trooper Large Size Abs Hardshell Luggage (75 Cm) at Rs.2756.",
-      "price": 2756,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C8ZFSFKZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T02:03:28Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0C8ZFSFKZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C8ZFSFKZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C8ZFSFKZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
