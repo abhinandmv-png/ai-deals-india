@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T04:09:47Z",
+  "updated_at": "2026-12-21T04:24:31Z",
   "deals": [
+    {
+      "title": "Treo By Milton Opalware Dinner Set Of 35 @1457",
+      "price": 1457,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H37215H7?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T04:24:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518628.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H37215H7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H37215H7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Philips 9-Watt LED Bulb (Pack of 4, White) at Rs. 275.",
       "price": 275,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HQC2P8CD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HQC2P8CD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "MamyPoko Pants Baby Diapers (M), 87 Count @723.",
-      "price": 723,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B8HJGLRH?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T05:39:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0B8HJGLRH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B8HJGLRH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B8HJGLRH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
