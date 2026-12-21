@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T07:55:06Z",
+  "updated_at": "2026-12-21T08:24:34Z",
   "deals": [
+    {
+      "title": "Grab 🔥 295 **Skillmatics Guess in 10 Countries of The World –Trivia Card Game**",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08GKP3L51?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T08:24:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518677.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08GKP3L51.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08GKP3L51.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@37,990🔥🔥 Samsung 11 kg, AI Control, Super Speed, Wi-Fi, Hygiene Steam with Inbuilt Heater, Digital Inverter, Fully-Automatic Front Load Washing Machine (WW11CG604DLBTL, BLACK CAVIAR)",
       "price": 37990,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BSXKZDXV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BSXKZDXV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Hicare Rechargeable Anti-Mosquito Racquet at 449.",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DNZMVCF1?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T15:12:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517397.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DNZMVCF1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DNZMVCF1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
