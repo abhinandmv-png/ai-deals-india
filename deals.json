@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T08:58:53Z",
+  "updated_at": "2026-12-21T09:02:43Z",
   "deals": [
+    {
+      "title": "326",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GV51TCSC?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T09:02:43Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0GV51TCSC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GV51TCSC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GV51TCSC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Havells 25L Storage Water Heater (Geyser) @7114* **Apply 20% Off Coupon** :",
       "price": 7114,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CVS669W1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CVS669W1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Maniac Mens Solid Full Sleeve T-Shirt at Rs.768. Apply 3% coupon.",
-      "price": 768,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FQNX65G7?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T01:03:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517422.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FQNX65G7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FQNX65G7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
