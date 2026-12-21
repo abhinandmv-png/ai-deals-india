@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T04:39:31Z",
+  "updated_at": "2026-12-21T04:54:31Z",
   "deals": [
+    {
+      "title": "Loot 🔥🔥 @455 Impakto Phoenix 2.0 Lightweight Cushioned Insocks Running Shoes for Men Other sizes costs more🔥",
+      "price": 455,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FSLCLKXC?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T04:54:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518632.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FSLCLKXC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FSLCLKXC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "DJI ROMO S Robot Vacuum Cleaner and Mop @ ₹33,490 Link : Flat ₹6,500 off with INDIAN BANK Cc",
       "price": 33490,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09PBXKTS4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09PBXKTS4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GRAB : SUNCASA Impact Pro 304 Stainless Steel Saucepan 1L @₹813",
-      "price": 813,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FT1G5DQL?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T06:09:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517328.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FT1G5DQL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FT1G5DQL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
