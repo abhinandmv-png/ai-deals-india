@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T08:41:07Z",
+  "updated_at": "2026-12-21T08:54:34Z",
   "deals": [
+    {
+      "title": "Pigeon by Stovekraft Inox Stainless Steel pressure cooker (5 Litre) at ₹1359",
+      "price": 1359,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07L5GZ8LH?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T08:54:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518688.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07L5GZ8LH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07L5GZ8LH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "638",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CC21W3JM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CC21W3JM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Deal Price ₹7749",
-      "price": 7749,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HDPLHJ35?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T18:13:23Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517416.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HDPLHJ35.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HDPLHJ35.01.LZZZZZZZ.jpg"
       ]
     }
   ]
