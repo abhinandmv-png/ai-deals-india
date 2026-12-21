@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T03:54:31Z",
+  "updated_at": "2026-12-21T04:09:30Z",
   "deals": [
+    {
+      "title": "Grab faaaast 🔥 HRX Zanzibar 2Pc Set at ₹2,499 Other colours costs more 🔥",
+      "price": 2499,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HLZYFXJB?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T04:09:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518624.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HLZYFXJB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HLZYFXJB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Livon Keratin Shampoo 1L @299",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DVC6MP1D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DVC6MP1D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GRAB : Halonix 800W Room Heater @1075.",
-      "price": 1075,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HCLTRYMC?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T04:24:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517315.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HCLTRYMC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HCLTRYMC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
