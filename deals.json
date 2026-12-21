@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T16:24:51Z",
+  "updated_at": "2026-12-21T16:25:03Z",
   "deals": [
+    {
+      "title": "991 **Ariel Power Gel Liquid Detergent for Front Load – 6kg | Removes 100 Dried Stains in 1 Wash | Faster Dissolving | Long-Lasting Fragrance | Color Protection | At the price of Powders**",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D6MS9DG9?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T16:25:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518760.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D6MS9DG9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D6MS9DG9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 999 **Lagom Omani Seedless Dates 1 kg | Premium Pitted Khajoor from Oman | Soft, Naturally Sweet & Convenient | No Added Sugar, No Preservatives | Vegan, Gluten Free, Non-GMO**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DY82543D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DY82543D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab faaaast 🔥 @1499 Other colour costs more 🔥",
-      "price": 1499,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D44LQZCH?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T09:03:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517494.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D44LQZCH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D44LQZCH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
