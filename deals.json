@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T06:25:38Z",
+  "updated_at": "2026-12-21T06:32:49Z",
   "deals": [
+    {
+      "title": "Bajaj 10L Storage Water Heater @6555",
+      "price": 6555,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CP7YG4JC?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T06:32:48Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0CP7YG4JC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CP7YG4JC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CP7YG4JC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Flat 70-77% Off On ONLY Women Clothing. Dresses : Shirts : Trousers : Jeans : Tshirts : Tops : Apply coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H1CXLM52.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H1CXLM52.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "446",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B097LC1DJ6?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T09:27:11Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B097LC1DJ6.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B097LC1DJ6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B097LC1DJ6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
