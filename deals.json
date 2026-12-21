@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T14:54:39Z",
+  "updated_at": "2026-12-21T15:09:38Z",
   "deals": [
+    {
+      "title": "108",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FZKCBWSZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T15:09:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FZKCBWSZ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FZKCBWSZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FZKCBWSZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Loottt fasttt💥💥💥 Loot : Marwar Bites Anjeer Dried Figs (1kg) – Only ₹420🤯 ✨Naturally Sweet, Soft & Juicy Dried Figs ✨No Added Sugar ✨Rich in Fiber & Low in Fat Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
       "price": 420,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GL7M6KT4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GL7M6KT4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@599",
-      "price": 599,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HRFRHCHX?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T06:03:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517465.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HRFRHCHX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HRFRHCHX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
