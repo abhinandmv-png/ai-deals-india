@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T17:24:42Z",
+  "updated_at": "2026-12-21T17:24:52Z",
   "deals": [
+    {
+      "title": "5L at 579 **Amazon Brand - Presto! Dishwash Gel | Lemon | 5 L Refill Value Pack | Dishwash Liquid | Cuts Through Grease | Safe On Hands**",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FDX1Z8CB?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T17:24:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518770.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FDX1Z8CB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FDX1Z8CB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 274 Reg; 450+ **Baidyanath Trusoul Pure & Natural Tulsi Honey 500g | Wild Forest Sourced | Natural Immunity Booster | Raw & Unprocessed Honey | No Adultration | Glass Jar | Lab Certified**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08X1RQFX1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08X1RQFX1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "344",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F758VPXF?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T12:04:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F758VPXF.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F758VPXF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F758VPXF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
