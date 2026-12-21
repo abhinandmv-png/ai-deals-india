@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T16:24:41Z",
+  "updated_at": "2026-12-21T16:24:51Z",
   "deals": [
+    {
+      "title": "Grab 🔥 999 **Lagom Omani Seedless Dates 1 kg | Premium Pitted Khajoor from Oman | Soft, Naturally Sweet & Convenient | No Added Sugar, No Preservatives | Vegan, Gluten Free, Non-GMO**",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B099WFJZR1?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T16:24:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518759.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B099WFJZR1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B099WFJZR1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 745 + Coupon 🔥 **Large Stainless Steel Chopping Board |Antiskid Silicon Corner|Knife|36x25CM**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D44LQZCH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D44LQZCH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@545",
-      "price": 545,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DTF6JY8R?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T09:03:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517493.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DTF6JY8R.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DTF6JY8R.01.LZZZZZZZ.jpg"
       ]
     }
   ]
