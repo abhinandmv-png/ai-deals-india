@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T01:39:36Z",
+  "updated_at": "2026-12-21T02:39:29Z",
   "deals": [
+    {
+      "title": "Halonix 20W Led Tubelight,pack of 6,at Rs.720.",
+      "price": 720,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07WJ65YLL?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T02:39:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518610.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07WJ65YLL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07WJ65YLL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Havells Beard & Hair 7 in 1 Trimmer at Rs.699.",
       "price": 699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FGPMXG9P.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FGPMXG9P.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply 3% Coupon] Solimo Microfibre Reversible Comforter, Double at Rs. 1163.",
-      "price": 1163,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B06Y5P9VLF?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T01:40:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517300.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B06Y5P9VLF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B06Y5P9VLF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
