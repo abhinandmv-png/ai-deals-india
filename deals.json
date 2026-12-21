@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T10:24:35Z",
+  "updated_at": "2026-12-21T10:25:07Z",
   "deals": [
+    {
+      "title": "130",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FKYD4P3X?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T10:25:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518708.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FKYD4P3X.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FKYD4P3X.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "5",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D7S9RF9N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D7S9RF9N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Havells Plastic Era 1000-Watt Dry Iron at Rs.939.",
-      "price": 939,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00NLF14CO?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T01:18:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517425.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00NLF14CO.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00NLF14CO.01.LZZZZZZZ.jpg"
       ]
     }
   ]
