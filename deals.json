@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T06:10:11Z",
+  "updated_at": "2026-12-21T06:25:38Z",
   "deals": [
+    {
+      "title": "Myntra : Flat 70-77% Off On ONLY Women Clothing. Dresses : Shirts : Trousers : Jeans : Tshirts : Tops : Apply coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "77% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HPKFC6PH?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T06:25:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518652.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HPKFC6PH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HPKFC6PH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab🔥 635 Other colour costs more 🔥",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B097LC1DJ6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B097LC1DJ6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apple 2026 MacBook Neo 13″ Laptop @62,990.",
-      "price": 62990,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GR64G4H6?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T09:27:04Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0GR64G4H6.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GR64G4H6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GR64G4H6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
