@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T01:09:47Z",
+  "updated_at": "2026-12-21T01:24:28Z",
   "deals": [
+    {
+      "title": "Highlander Men Jeans at Rs. 483.",
+      "price": 483,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F494K7MM?tag=premiumde066c-21",
+      "posted_at": "2026-12-21T01:24:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518602.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F494K7MM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F494K7MM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ Apply 50% Coupon] United Colors of Benetton Puffer Jacket For Men at Rs.999.",
       "price": 999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GD8Q28V5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GD8Q28V5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Crompton Param 13W Round LED Cool Day Light,pack of 6 at Rs. 337.",
-      "price": 337,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HF562L14?tag=premiumde066c-21",
-      "posted_at": "2026-12-13T01:39:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517295.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HF562L14.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HF562L14.01.LZZZZZZZ.jpg"
       ]
     }
   ]
