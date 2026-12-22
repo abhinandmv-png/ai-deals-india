@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T09:56:48Z",
+  "updated_at": "2026-12-22T09:57:01Z",
   "deals": [
+    {
+      "title": "173 Nat Habit Kacchi Neem Wooden Comb, Soaked In 17 Herbs Neem & Sesame Oil For Multi-Actions - Detangling, Frizz Control & Shine,Suited For All Hair Types (Dual Tooth)",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09GKXLVBZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T09:57:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518924.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09GKXLVBZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09GKXLVBZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "159 Canesten Dusting Antifungal Powder Relief from Skin Irritation Prickly Heat Redness Itching Fungal Infection, 100g (Pack Of 2)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01N4D3BHE.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01N4D3BHE.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1098",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B079HR6H53?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T17:59:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517712.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B079HR6H53.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B079HR6H53.01.LZZZZZZZ.jpg"
       ]
     }
   ]
