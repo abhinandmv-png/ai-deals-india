@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T16:49:09Z",
+  "updated_at": "2026-12-22T17:04:02Z",
   "deals": [
+    {
+      "title": "Grab 🔥 275 (Coupon) Reg: 499 **Kitchen Knife Set 3 Pieces High Carbon Stainless Steel Chef, Cleaver & Utility Knives with Non-Slip Handles and Blade Covers for Vegetable, Fruit, Meat Cutting**",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HJRDY8LV?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T17:04:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519011.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HJRDY8LV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HJRDY8LV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "LOOOT Deal 🔥 96 Reg: 190 **Sunfeast Dark Fantasy Yumfills Whoopie Pie, Chocolate Chip,242 g**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07G9GDQJD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07G9GDQJD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1799",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G2GYPYX3?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T10:30:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0G2GYPYX3.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G2GYPYX3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G2GYPYX3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
