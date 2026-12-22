@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T04:09:50Z",
+  "updated_at": "2026-12-22T04:59:09Z",
   "deals": [
+    {
+      "title": "Orient 5.9L Instant Geyser at 3099",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C82PJH3S?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T04:59:09Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0C82PJH3S.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C82PJH3S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C82PJH3S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Sumeet Pre Seasoned Heavy Weight Cast Iron Kadai, 3150 ml @1098* Apply 30% Off Coupon :",
       "price": 1098,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08KSPYJX2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08KSPYJX2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "10",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00LXTGSOO?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T10:58:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B00LXTGSOO.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00LXTGSOO.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00LXTGSOO.01.LZZZZZZZ.jpg"
       ]
     }
   ]
