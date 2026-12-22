@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T12:03:57Z",
+  "updated_at": "2026-12-22T12:04:07Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 85% Off On Branded Clothing & Shoes. FCUK : Shoes : Aeropostale : Shoes : 439 reg: 649 Amazon Brand - Presto! Active Wash Liquid Detergent Refill Pack 5L | Refreshing Fragrance | Powerful Stain Removal for ",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "85% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GX756Q6V?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T12:04:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518951.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GX756Q6V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GX756Q6V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 85% Off On Branded Clothing & Shoes. FCUK : Shoes : Aeropostale : Shoes : 699 Nova NHT 1073 USB Rechargeable and Cordless: 60 Minutes Runtime Professional Hair Clipper for Men, Blue",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/9362636735.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/9362636735.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 80% Off On United Colors of Benetton. Clothing : Watches : Water Bottle : Lino Perros Maddie Mini Twisted Shoulder Bag at Rs. 910.",
-      "price": 910,
-      "original_price": 4550,
-      "category": "Electronics",
-      "badge": "80% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F8JC6GV5?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T03:15:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517748.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F8JC6GV5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F8JC6GV5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
