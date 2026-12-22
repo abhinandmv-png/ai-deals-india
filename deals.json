@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T00:40:24Z",
+  "updated_at": "2026-12-22T00:54:46Z",
   "deals": [
+    {
+      "title": "Giordano Analog Watch and Wallet for Men & Boys at Rs.1,999.",
+      "price": 1999,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CY2VQ7PQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T00:54:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518813.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CY2VQ7PQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CY2VQ7PQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "TOSAA TRIPLY Wok 18 CM (1250 ML) at Rs.569.",
       "price": 569,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GQV8QS26.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GQV8QS26.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Sanas Tin Container 6Pc Gift boxes Unicorn Box Storage At.399",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B6JMCH2V?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T02:28:52Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0B6JMCH2V.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B6JMCH2V.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B6JMCH2V.01.LZZZZZZZ.jpg"
       ]
     }
   ]
