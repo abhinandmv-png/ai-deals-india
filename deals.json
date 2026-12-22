@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T12:33:58Z",
+  "updated_at": "2026-12-22T12:34:10Z",
   "deals": [
+    {
+      "title": "71",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DVGVLDQH?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T12:34:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DVGVLDQH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DVGVLDQH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DVGVLDQH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "986",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CQ1P2TRN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CQ1P2TRN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "NIRLON Stainless Steel Deep Kadai with Glass Lid at Rs.1089.",
-      "price": 1089,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B092CSKJYJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T04:15:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517759.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B092CSKJYJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B092CSKJYJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
