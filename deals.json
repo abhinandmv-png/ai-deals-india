@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T19:01:51Z",
+  "updated_at": "2026-12-22T19:16:52Z",
   "deals": [
+    {
+      "title": "99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B074VHN2F3?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T19:16:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B074VHN2F3.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B074VHN2F3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B074VHN2F3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "164",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B097GCHTM4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B097GCHTM4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". TCL 139cm 4K Ultra HD LED Google TV HDR Dolby 37,990 Apply Coupon + Bank Offer",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GVK2TR19?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T14:59:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GVK2TR19.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GVK2TR19.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GVK2TR19.01.LZZZZZZZ.jpg"
       ]
     }
   ]
