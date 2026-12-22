@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T12:04:07Z",
+  "updated_at": "2026-12-22T12:04:23Z",
   "deals": [
+    {
+      "title": "🔥🔥 161₹ MILTON Shine 800 Stainless Steel Water Bottle, 680 ml water bottles",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07JQWP48X?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T12:04:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518952.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07JQWP48X.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07JQWP48X.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 85% Off On Branded Clothing & Shoes. FCUK : Shoes : Aeropostale : Shoes : 439 reg: 649 Amazon Brand - Presto! Active Wash Liquid Detergent Refill Pack 5L | Refreshing Fragrance | Powerful Stain Removal for ",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B2K1BLM7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B2K1BLM7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 80% Off On United Colors of Benetton. Clothing : Watches : Water Bottle : World’s Greatest Guides to Wealth & Success: 4 Must Read Books Boxset at Rs.414.",
-      "price": 414,
-      "original_price": 2070,
-      "category": "Electronics",
-      "badge": "80% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/9362636735?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T03:15:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517749.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/9362636735.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/9362636735.01.LZZZZZZZ.jpg"
       ]
     }
   ]
