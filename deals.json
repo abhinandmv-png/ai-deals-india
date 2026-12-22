@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T15:34:02Z",
+  "updated_at": "2026-12-22T15:49:04Z",
   "deals": [
+    {
+      "title": ". Bajaj Instant Water Heater 5L 3999",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C86D8D9V?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T15:49:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C86D8D9V.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C86D8D9V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C86D8D9V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Loottt fasttt💥💥💥 Loot : Premium Afghani Anjeer (1kg) – Only ₹399🤯 ✨Premium Quality Afghani Anjeer ✨1kg Pack of Dried Figs ✨Perfect for Daily Snacking & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
       "price": 399,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B078G1JLQB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B078G1JLQB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "CELLO Casserole 1500ml @ ₹279",
-      "price": 279,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BM444MQ1?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T07:44:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517796.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BM444MQ1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BM444MQ1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
