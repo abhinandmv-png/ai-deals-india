@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T09:39:56Z",
+  "updated_at": "2026-12-22T09:40:08Z",
   "deals": [
+    {
+      "title": "boAt Stone 510 Portable Bluetooth Speaker with 25W RMS at ₹1,999",
+      "price": 1999,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HGGH42R2?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T09:40:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518915.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HGGH42R2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HGGH42R2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "TIMEX Round 43mm Dial Analog Men Watch for ₹3,077",
       "price": 3077,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CB88QM21.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CB88QM21.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Ant Esports GS170 Gaming Speaker for PC 399₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C4B6DT63?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T14:59:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517691.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C4B6DT63.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C4B6DT63.01.LZZZZZZZ.jpg"
       ]
     }
   ]
