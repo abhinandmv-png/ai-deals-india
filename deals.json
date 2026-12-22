@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T05:54:49Z",
+  "updated_at": "2026-12-22T06:24:55Z",
   "deals": [
+    {
+      "title": "CELLO H2O Stainless Steel Water Bottle for Office & Daily Use Set of 5 Pcs for ₹975",
+      "price": 975,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07F5R4GVW?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T06:24:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518862.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07F5R4GVW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07F5R4GVW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "USB Hub at Rs.149",
       "price": 149,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CFHDCNQV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CFHDCNQV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 239₹ ZEBRONICS Wireless Mouse, 2.4GHz, 3200 DPI, 3 Buttons, Comfortable & Ergonomic",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FF4ZN4SH?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T12:59:22Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517668.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FF4ZN4SH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FF4ZN4SH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
