@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T06:54:58Z",
+  "updated_at": "2026-12-22T07:10:22Z",
   "deals": [
+    {
+      "title": "Garbage Bags, Medium 15 Bags @ 61 Link:",
+      "price": 61,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GQHC62DG?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T07:10:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GQHC62DG.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQHC62DG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GQHC62DG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Colors Queen Flawless Makeup Cover Foundation @89",
       "price": 89,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HJ5YHPM2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HJ5YHPM2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "NutriGlow Wine Facial Kit , 250gm+10ml Free Face Massager Rs. 441",
-      "price": 441,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07DXVJSQ5?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T14:14:06Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B07DXVJSQ5.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07DXVJSQ5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07DXVJSQ5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
