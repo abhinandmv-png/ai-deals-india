@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T17:17:07Z",
+  "updated_at": "2026-12-22T17:46:50Z",
   "deals": [
+    {
+      "title": "LOOOT Deal 🔥 388 Reg: 699 **Longway Eggo 350 Watt Egg Boiler/Cooker for Steaming, Cooking & Boiling, 3 Boiling Modes, Boil Upto 1 Years Warranty 7 Eggs (Blue)**",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BMFXCJC2?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T17:46:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519018.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BMFXCJC2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BMFXCJC2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 🔥 310 Reg: 699 **Portronics My Buddy K Lite Foldable Laptop Stand with Adjustable Heights, Anti-Slip Silicone Pads, Collapsible Design, 5 kg Max Weight, ABS Build, Portable & Lightweight Holder Riser (White)**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/A1FX47DUGW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/A1FX47DUGW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Woodland Men's Sneaker 🔥 1,939₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DSLBKTZT?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T12:14:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517837.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DSLBKTZT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DSLBKTZT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
