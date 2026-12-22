@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T15:49:04Z",
+  "updated_at": "2026-12-22T16:34:01Z",
   "deals": [
+    {
+      "title": "LOOT Deal 💥️ 350 reg: 699 Cutting EDGE 750ml Borosilicate Glass Water Bottle (Red Sleeve, Set of 2)",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F8QDZVB8?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T16:34:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519005.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F8QDZVB8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F8QDZVB8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Bajaj Instant Water Heater 5L 3999",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D3QYP2V1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D3QYP2V1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 Vega Jet W/Visor Black Helmet-M @847.",
-      "price": 847,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B078G1JLQB?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T07:59:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517797.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B078G1JLQB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B078G1JLQB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
