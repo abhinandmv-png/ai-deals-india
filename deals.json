@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T05:18:15Z",
+  "updated_at": "2026-12-22T05:24:50Z",
   "deals": [
+    {
+      "title": "ishin Pratidin Solid Trouser @190.",
+      "price": 190,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GLPTPT14?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T05:24:49Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GLPTPT14.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GLPTPT14.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GLPTPT14.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Story@Home Artic-Cool Cooling Blankets @ 399 , 90% off",
       "price": 39990,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CYY1M8CF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CYY1M8CF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". TCL 189 cm (75 inches) 4K Ultra HD Smart QLED Google TV 61990 Apply Coupon + Bank Offer",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G44MZWQV?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T12:13:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0G44MZWQV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G44MZWQV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G44MZWQV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
