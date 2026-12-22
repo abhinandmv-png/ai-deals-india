@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T12:19:41Z",
+  "updated_at": "2026-12-22T12:33:58Z",
   "deals": [
+    {
+      "title": "986",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DQD8BZLB?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T12:33:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518962.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DQD8BZLB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DQD8BZLB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pack of 70 at 792 💥️",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B092CSKJYJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B092CSKJYJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Havells Standard 1.0 SQMM Copper conductive Wire at Rs.2288.",
-      "price": 2288,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FHWLJ69D?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T04:15:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517758.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FHWLJ69D.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FHWLJ69D.01.LZZZZZZZ.jpg"
       ]
     }
   ]
