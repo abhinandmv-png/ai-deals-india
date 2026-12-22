@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T05:09:51Z",
+  "updated_at": "2026-12-22T05:18:15Z",
   "deals": [
+    {
+      "title": "Story@Home Artic-Cool Cooling Blankets @ 399 , 90% off",
+      "price": 39990,
+      "original_price": 399900,
+      "category": "Shopping",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F3271NSR?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T05:18:15Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0F3271NSR.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F3271NSR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F3271NSR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loottt fasttt💥💥💥 Loot : Shoe Cleaning Wipes (80 PCS) – Only ₹88🤯 ✨Quick Cleaning for Shoes & Sneakers ✨Suitable for White, Sports & Leather Footwear ✨Portable Wet Wipes for Travel & Daily Use Buy Now👇🏻 🛒 BUY FAST BEFORE ",
       "price": 88,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G44MZWQV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G44MZWQV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". GUESS Round 44mm Black Dial Analog Men Watch 9,421",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CCDR34MH?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T11:58:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CCDR34MH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CCDR34MH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CCDR34MH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
