@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T12:19:16Z",
+  "updated_at": "2026-12-22T12:19:28Z",
   "deals": [
+    {
+      "title": "2L at 197",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0755FBFMJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T12:19:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518958.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0755FBFMJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0755FBFMJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Daniel Hechter Paris Belleville Collection Modern Multi Functional Watch for Men 2,210",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D4DMC5QG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D4DMC5QG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Beurer Beard Trimmer, at Rs.790.",
-      "price": 790,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CP2KL6T3?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T04:14:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517756.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CP2KL6T3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CP2KL6T3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
