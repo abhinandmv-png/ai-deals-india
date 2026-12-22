@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T10:40:12Z",
+  "updated_at": "2026-12-22T10:40:23Z",
   "deals": [
+    {
+      "title": "99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GSZJFGJT?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T10:40:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518935.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GSZJFGJT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GSZJFGJT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "697 + 5% Coupon Smartivity DIY Telescope STEM Toy for Kids 8-14 Years",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BGXZFL1V.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BGXZFL1V.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Odomos Universal Liquid Vaporiser 45ml X Pack Of 6 at Rs.259.",
-      "price": 259,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0982DRKF9?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T01:59:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517737.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0982DRKF9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0982DRKF9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
