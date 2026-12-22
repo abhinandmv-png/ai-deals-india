@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T18:47:58Z",
+  "updated_at": "2026-12-22T18:59:22Z",
   "deals": [
+    {
+      "title": "Lifelong RC Sports Car with 120-Min Playtime & Type-C Charging at ₹769 Regular Price ₹1520+",
+      "price": 769,
+      "original_price": 1520,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FC28S79K?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T18:59:21Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0FC28S79K.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FC28S79K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FC28S79K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Flat 70-78% Off On Cantabil Clothing. Men | Shirts : Jeans : Trousers : Tshirts : Shorts : Trackpants : More : Women : Boys : Girls : . BoroPlus Moisturising Cream, 300ml 128",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H8LPNBFQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H8LPNBFQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". SANDISK USB Type-C Flash Drive 128GB, FIFA World Cup 2026 Edition 1729",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G4524DBX?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T14:45:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517862.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G4524DBX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G4524DBX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
