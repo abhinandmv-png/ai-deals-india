@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T09:56:37Z",
+  "updated_at": "2026-12-22T09:56:48Z",
   "deals": [
+    {
+      "title": "159 Canesten Dusting Antifungal Powder Relief from Skin Irritation Prickly Heat Redness Itching Fungal Infection, 100g (Pack Of 2)",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09ZHLMY3N?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T09:56:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518923.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09ZHLMY3N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09ZHLMY3N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@3323",
       "price": 3323,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B079HR6H53.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B079HR6H53.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". FCUK Black Dial Analog Watch 1203",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CMJ44CWY?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T15:59:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CMJ44CWY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CMJ44CWY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CMJ44CWY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
