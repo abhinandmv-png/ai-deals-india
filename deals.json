@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T10:59:17Z",
+  "updated_at": "2026-12-22T11:11:00Z",
   "deals": [
+    {
+      "title": "Upto 90% Off On Highlander Men Clothing. Shirts Tshirts Trousers Jeans Shorts : Winterwear : Co-Ords : . Dell KM3322W Wireless USB Keyboard and Mouse Combo 1,429₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09T3H12GV?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T11:11:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518942.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09T3H12GV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09T3H12GV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "54-Piece Wooden Jenga at ₹387 Other Selling ₹999+",
       "price": 387,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01L8ZNWN2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01L8ZNWN2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "DIALDRCARE Knee Brace Support For Knee Pain at Rs.199.",
-      "price": 199,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DRXZPH6Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T02:01:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517741.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DRXZPH6Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DRXZPH6Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
