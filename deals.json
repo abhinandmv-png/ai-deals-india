@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T01:24:57Z",
+  "updated_at": "2026-12-22T01:39:47Z",
   "deals": [
+    {
+      "title": "ATTRO Prime Motivational Water Bottle-Set of 3,1L at Rs.366.",
+      "price": 366,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H7B4JSLD?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T01:39:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518816.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H7B4JSLD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H7B4JSLD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Wipro 6W Alpha Downlight for Junction Box,pack of 4 at Rs.462.",
       "price": 462,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CQGH5DFF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CQGH5DFF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "boAt BassHeads wired headphones at Rs.999.",
-      "price": 999,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GMQNR5DS?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T03:43:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517600.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GMQNR5DS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GMQNR5DS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
