@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T09:57:01Z",
+  "updated_at": "2026-12-22T09:57:16Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 759 GOLWYN Air Tight Containers For Kitchen Storage Set, Bpa Container For Kitchen Storage Set, Kitchen Organizer And Kitchen Accessories Items Storage for Home (1100 Ml Set Of 8)(Plastic)",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B2SBK18B?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T09:57:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518925.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B2SBK18B.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B2SBK18B.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "173 Nat Habit Kacchi Neem Wooden Comb, Soaked In 17 Herbs Neem & Sesame Oil For Multi-Actions - Detangling, Frizz Control & Shine,Suited For All Hair Types (Dual Tooth)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FMSV5PZL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FMSV5PZL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "127",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01N4D3BHE?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T18:14:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B01N4D3BHE.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01N4D3BHE.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01N4D3BHE.01.LZZZZZZZ.jpg"
       ]
     }
   ]
