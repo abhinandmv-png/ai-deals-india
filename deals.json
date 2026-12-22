@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T17:47:02Z",
+  "updated_at": "2026-12-22T17:47:11Z",
   "deals": [
+    {
+      "title": "Grab 🔥 498 Reg: 699 **WARMEO MICROMATE Microwave-Safe Stainless Steel Lunch Box, Bpa Free, Perfect for Office, School, Travelling, Combo(800ml+150 ml),Green**",
+      "price": null,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FPXKMT65?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T17:47:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519020.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FPXKMT65.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FPXKMT65.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 329 **Digital Weighing Scale for Kitchen | Electronic Weighing Scale With Back light LCD Display and high precision sensors | Range of 1g-10 kg (Black)**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GMG7B9G8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GMG7B9G8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". HP M190 Wireless Mouse 🔥 379₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DXNTYWHV?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T12:45:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517839.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DXNTYWHV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DXNTYWHV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
