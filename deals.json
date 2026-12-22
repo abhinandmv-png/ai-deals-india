@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T01:40:13Z",
+  "updated_at": "2026-12-22T01:40:23Z",
   "deals": [
+    {
+      "title": "Shatras Dishwashing Liquid Orange & Lime Scent - 5 Liters,pack of 2 at Rs.499.",
+      "price": 499,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H551KQTC?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T01:40:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518820.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H551KQTC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H551KQTC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "PulGos Advanced Anti-Mosquito Racquet at Rs.325.",
       "price": 325,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HGYB1FZT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HGYB1FZT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Upto 80% Off - Snitch Men Clothing LOOOT 🔥 All sizes 🔥",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "80% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D131WJHG?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T06:43:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517624.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D131WJHG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D131WJHG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
