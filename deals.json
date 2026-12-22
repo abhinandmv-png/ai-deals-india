@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T10:55:27Z",
+  "updated_at": "2026-12-22T10:59:17Z",
   "deals": [
+    {
+      "title": "54-Piece Wooden Jenga at ₹387 Other Selling ₹999+",
+      "price": 387,
+      "original_price": 999,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H7MFWLV1?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T10:59:16Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0H7MFWLV1.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H7MFWLV1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H7MFWLV1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "29",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DRXZPH6Y.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DRXZPH6Y.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "FUR JADEN Anti Theft Number Lock Backpack at Rs.499.",
-      "price": 499,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09VTC876Z?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T02:01:25Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517740.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09VTC876Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09VTC876Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
