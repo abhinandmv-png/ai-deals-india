@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T12:18:59Z",
+  "updated_at": "2026-12-22T12:19:16Z",
   "deals": [
+    {
+      "title": ". Daniel Hechter Paris Belleville Collection Modern Multi Functional Watch for Men 2,210",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DZTMV8P3?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T12:19:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DZTMV8P3.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DZTMV8P3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DZTMV8P3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "289 Olay Natural Aura Night Cream | Nourishes Skin for Healthy Glow | Fights 7 Signs of Ageing | with Niacinamide and Vitamin E | Normal, Oily, Dry, Combination | 50g",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CP2KL6T3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CP2KL6T3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Amazon Basics USB Type-C to VGA Adapter, at Rs.379.",
-      "price": 379,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CFLPFYV4?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T04:14:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517755.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CFLPFYV4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CFLPFYV4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
