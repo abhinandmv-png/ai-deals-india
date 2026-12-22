@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T01:24:48Z",
+  "updated_at": "2026-12-22T01:24:57Z",
   "deals": [
+    {
+      "title": "Wipro 6W Alpha Downlight for Junction Box,pack of 4 at Rs.462.",
+      "price": 462,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CVTSK4S8?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T01:24:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518815.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CVTSK4S8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CVTSK4S8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ SBI CC] Kenstar Emeta 25L Vertical Storage Water Heater at Rs.5,500.",
       "price": 5500,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GMQNR5DS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GMQNR5DS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Fastrack Puff Sling with Detachable Pouch at 599",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DS94RD76?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T03:28:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517598.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DS94RD76.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DS94RD76.01.LZZZZZZZ.jpg"
       ]
     }
   ]
