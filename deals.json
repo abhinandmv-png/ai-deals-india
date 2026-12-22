@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T12:19:28Z",
+  "updated_at": "2026-12-22T12:19:41Z",
   "deals": [
+    {
+      "title": "Pack of 70 at 792 💥️",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B082LDLPR9?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T12:19:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518959.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B082LDLPR9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B082LDLPR9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "2L at 197",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FHWLJ69D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FHWLJ69D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Fargo PU Women's Handbag at Rs.424.",
-      "price": 424,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D4DMC5QG?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T04:14:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517757.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D4DMC5QG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D4DMC5QG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
