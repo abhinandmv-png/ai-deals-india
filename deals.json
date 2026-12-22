@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T18:32:20Z",
+  "updated_at": "2026-12-22T18:47:58Z",
   "deals": [
+    {
+      "title": "Myntra : Flat 70-78% Off On Cantabil Clothing. Men | Shirts : Jeans : Trousers : Tshirts : Shorts : Trackpants : More : Women : Boys : Girls : . BoroPlus Moisturising Cream, 300ml 128",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "78% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B8QC4TXG?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T18:47:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0B8QC4TXG.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B8QC4TXG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B8QC4TXG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 274 Pack of 4 **Wild Stone CODE Travel Pack with Iridium, Titanium, Steel and Copper Perfume Body Spray for Men, Pack of 4 (40ml each)|Gift Set for Men**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G4524DBX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G4524DBX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Solimo Lunch Box Set with Bag Rs. 449",
-      "price": 449,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CVL4K49K?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T14:44:36Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0CVL4K49K.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CVL4K49K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CVL4K49K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
