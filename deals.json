@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T16:34:11Z",
+  "updated_at": "2026-12-22T16:34:20Z",
   "deals": [
+    {
+      "title": "276 Polyfix Rapid HV Glue for adhesion of MDF, Furniture, PVC/WPC board, Mica, Charcoal, Rubber, Ceramics, Metals, Plastics, Stone, Marble etc. - 125g",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CB4CVB29?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T16:34:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519007.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CB4CVB29.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CB4CVB29.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 499 + 2% Coupon pulka Grill for Gas Stove, phulka Grill, Jali for Kitchen Cooking, papad Roaster, roti Grill, brinjal Roaster, baigan bharta Grill, roti Jali Steel mesh Griller",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D8J36KT2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D8J36KT2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "52% Off Premium Masala winter Rajwadi Chai @285.",
-      "price": 285,
-      "original_price": 594,
-      "category": "Shopping",
-      "badge": "52% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HD7LNGKZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T08:59:23Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0HD7LNGKZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HD7LNGKZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HD7LNGKZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
