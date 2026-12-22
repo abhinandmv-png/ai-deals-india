@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T10:14:17Z",
+  "updated_at": "2026-12-22T10:39:59Z",
   "deals": [
+    {
+      "title": "🔥🔥 209₹ Sounce Cat6 Ethernet Cable 10 Meter/ 550 MHz Outdoor & Indoor",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BPMB2ND2?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T10:39:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518933.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BPMB2ND2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BPMB2ND2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab : Complete Santa Costume with Cap, Beard & Goggles at Rs.270 + Coupon. Regular Price - ₹500+",
       "price": 270,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B010ZHWI1Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B010ZHWI1Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Borosilicate Glass Teapot with Stainless Steel Infuser, 650ml at Rs.298.",
-      "price": 298,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H7593X5K?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T01:29:28Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517735.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H7593X5K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H7593X5K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
