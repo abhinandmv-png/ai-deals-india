@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T18:59:02Z",
+  "updated_at": "2026-12-22T00:39:47Z",
   "deals": [
+    {
+      "title": "STEELLOCK Stainless Steel Airtight Container with Lid,set of 2 at Rs.301.",
+      "price": 301,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CLJW9PC4?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T00:39:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518808.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CLJW9PC4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CLJW9PC4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Milton Pro Kitchen Jewel Set at 1555.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09VGRNCJ7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09VGRNCJ7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Timex Automatic Watch 🔥 5057",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07B99HLLJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T18:28:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07B99HLLJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07B99HLLJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07B99HLLJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
