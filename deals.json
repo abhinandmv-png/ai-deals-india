@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T00:54:46Z",
+  "updated_at": "2026-12-22T01:24:48Z",
   "deals": [
+    {
+      "title": "[ SBI CC] Kenstar Emeta 25L Vertical Storage Water Heater at Rs.5,500.",
+      "price": 5500,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DLW33WJW?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T01:24:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518814.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DLW33WJW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DLW33WJW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Giordano Analog Watch and Wallet for Men & Boys at Rs.1,999.",
       "price": 1999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DS94RD76.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DS94RD76.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Portronics Toad 9 Wireless Bluetooth Mouse at Rs.541.",
-      "price": 541,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GQV8QS26?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T03:13:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517594.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GQV8QS26.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GQV8QS26.01.LZZZZZZZ.jpg"
       ]
     }
   ]
