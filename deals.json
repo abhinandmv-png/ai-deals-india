@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T00:39:47Z",
+  "updated_at": "2026-12-22T00:39:57Z",
   "deals": [
+    {
+      "title": "Panasonic 9 Watt Motion Sensor Led Bulb,pack of 4 at Rs.730.",
+      "price": 730,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B089TKH144?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T00:39:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518809.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B089TKH144.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B089TKH144.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "STEELLOCK Stainless Steel Airtight Container with Lid,set of 2 at Rs.301.",
       "price": 301,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09ZBDX3PG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09ZBDX3PG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Tata Grand Coffee - 200g 317",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09VGRNCJ7?tag=premiumde066c-21",
-      "posted_at": "2026-12-14T18:28:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09VGRNCJ7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09VGRNCJ7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09VGRNCJ7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
