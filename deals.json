@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T13:48:56Z",
+  "updated_at": "2026-12-22T13:49:03Z",
   "deals": [
+    {
+      "title": ". Havells Instanio 3L Instant Water Heater(Geyser) (3 Litre) 3549",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B078JDNZJ8?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T13:49:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B078JDNZJ8.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B078JDNZJ8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B078JDNZJ8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Loot : Upto 90% Off On House Of Pataudi Clothing. Women : Men : Footwears : Women : Men : . Ant GM46 Wired Optical Gaming Mouse 199₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B089Z79Y7L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B089Z79Y7L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pinacolada Women's Coats – Up to 90% Off, from ₹499 Activa 15L Water Heater Geyser with Temperature Meter @3599",
-      "price": 3599,
-      "original_price": 35990,
-      "category": "Home",
-      "badge": "90% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B086374DS9?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T06:29:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517780.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B086374DS9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B086374DS9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
