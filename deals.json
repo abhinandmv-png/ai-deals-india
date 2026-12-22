@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T11:48:47Z",
+  "updated_at": "2026-12-22T11:49:21Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 85% Off On Branded Clothing & Shoes. FCUK : Shoes : Aeropostale : Shoes : 599 + 3% Coupon 💥️ TEACURRY Belly Fat Tea(1 Month Pack, 30 Herbal Tea Bags)- Helps With Belly Fat, Water Weight, Bloating, 60 Gms",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "85% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09V144TBV?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T11:49:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518949.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09V144TBV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09V144TBV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Pigeon Pulse Portable Cordless Blender 500ml 2,699₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B083FZHS2Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B083FZHS2Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 80% Off On United Colors of Benetton. Clothing : Watches : Water Bottle : Hit Anti Roach Gel - Cockroach Killer (15G) Kitchen Safe at Rs.125.",
-      "price": 125,
-      "original_price": 625,
-      "category": "Electronics",
-      "badge": "80% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FPCZ8M6M?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T03:14:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517746.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FPCZ8M6M.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FPCZ8M6M.01.LZZZZZZZ.jpg"
       ]
     }
   ]
