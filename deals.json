@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T07:55:03Z",
+  "updated_at": "2026-12-22T08:18:20Z",
   "deals": [
+    {
+      "title": "Symbol Women Paper Bag Trousers @219.",
+      "price": 219,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08HZT5HVB?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T08:18:20Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B08HZT5HVB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08HZT5HVB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08HZT5HVB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Havells Ceiling Fan at Rs.2399 Apply 20% Coupon",
       "price": 2399,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00UHF3XDO.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00UHF3XDO.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Puma X Harry Potter Jersey 2212 . Grab 🔥 1,499₹ PUMA Men's Scorch Runner V2 Running Shoes",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BVMFR421?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T14:44:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517686.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BVMFR421.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BVMFR421.01.LZZZZZZZ.jpg"
       ]
     }
   ]
