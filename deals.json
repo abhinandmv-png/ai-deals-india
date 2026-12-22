@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T17:46:50Z",
+  "updated_at": "2026-12-22T17:47:02Z",
   "deals": [
+    {
+      "title": "Grab 🔥 329 **Digital Weighing Scale for Kitchen | Electronic Weighing Scale With Back light LCD Display and high precision sensors | Range of 1g-10 kg (Black)**",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CQ8JVK2D?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T17:47:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519019.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CQ8JVK2D.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CQ8JVK2D.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "LOOOT Deal 🔥 388 Reg: 699 **Longway Eggo 350 Watt Egg Boiler/Cooker for Steaming, Cooking & Boiling, 3 Boiling Modes, Boil Upto 1 Years Warranty 7 Eggs (Blue)**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DXNTYWHV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DXNTYWHV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lakme : Buy 1 & Get 1 Free Add Cart 2 Qty > Pay For 1",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/A1FX47DUGW?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T12:44:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/A1FX47DUGW.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/A1FX47DUGW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/A1FX47DUGW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
