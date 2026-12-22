@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T03:54:52Z",
+  "updated_at": "2026-12-22T04:09:50Z",
   "deals": [
+    {
+      "title": "Sumeet Pre Seasoned Heavy Weight Cast Iron Kadai, 3150 ml @1098* Apply 30% Off Coupon :",
+      "price": 1098,
+      "original_price": 1569,
+      "category": "Shopping",
+      "badge": "30% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BC3P3WXC?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T04:09:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518837.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BC3P3WXC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BC3P3WXC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "99",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00LXTGSOO.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00LXTGSOO.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Kobo Slip-in Shinguard @66.",
-      "price": 66,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0794XV8V4?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T09:59:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517641.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0794XV8V4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0794XV8V4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
