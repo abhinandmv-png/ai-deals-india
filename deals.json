@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T11:11:00Z",
+  "updated_at": "2026-12-22T11:24:56Z",
   "deals": [
+    {
+      "title": "Grab FAST 🔥 84749 (Card + Coupon) Reg: 120000+ Samsung 65 inch (163cm) Neo QLED 4K Vision AI 2026 Smart TV",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GXYXDZF1?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T11:24:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518943.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GXYXDZF1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GXYXDZF1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 90% Off On Highlander Men Clothing. Shirts Tshirts Trousers Jeans Shorts : Winterwear : Co-Ords : . Dell KM3322W Wireless USB Keyboard and Mouse Combo 1,429₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HJ5P8TM5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HJ5P8TM5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "HP USB 2.0 64GB Pen Drive, at Rs.745.",
-      "price": 745,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01L8ZNWN2?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T02:01:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517742.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01L8ZNWN2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01L8ZNWN2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
