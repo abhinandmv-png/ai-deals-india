@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T15:19:05Z",
+  "updated_at": "2026-12-22T15:34:02Z",
   "deals": [
+    {
+      "title": ".. Loottt fasttt💥💥💥 Loot : Premium Afghani Anjeer (1kg) – Only ₹399🤯 ✨Premium Quality Afghani Anjeer ✨1kg Pack of Dried Figs ✨Perfect for Daily Snacking & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
+      "price": 399,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HL9G6TPY?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T15:34:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518999.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HL9G6TPY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HL9G6TPY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "35",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BM444MQ1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BM444MQ1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab @3549 OWNAIR Air Purifier for Bedroom, Living Room,150-220 Sq Ft | HEPA H13 Captures 99.97% Pet Hair & Dust | Ozone-Free, Safe for Babies | Apply coupon + bank offer",
-      "price": 3549,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FRSZD5WB?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T07:44:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517795.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FRSZD5WB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FRSZD5WB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
