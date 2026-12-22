@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T03:09:47Z",
+  "updated_at": "2026-12-22T03:54:52Z",
   "deals": [
+    {
+      "title": "99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GNNBSB9H?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T03:54:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518836.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GNNBSB9H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GNNBSB9H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "MMTC PAMP 24K (999.9+) Purest Lotus Gold Bar, 2g Gold Coin at 23,400 Get 5000 Discount Using Indian Bank CC Effective 1g Price at 11,700 Link :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0794XV8V4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0794XV8V4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GRAB : Quilt Cover Double Bed @689.",
-      "price": 689,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HVYBR2FY?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T09:58:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517640.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HVYBR2FY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HVYBR2FY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
