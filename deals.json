@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T05:24:50Z",
+  "updated_at": "2026-12-22T05:33:15Z",
   "deals": [
+    {
+      "title": "352",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D7H3Q9LZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T05:33:15Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0D7H3Q9LZ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D7H3Q9LZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D7H3Q9LZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ishin Pratidin Solid Trouser @190.",
       "price": 190,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HJZVN6ZP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HJZVN6ZP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Lee Cooper Men Dial & Straps Analogue Watch 4152 784",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CYY1M8CF?tag=premiumde066c-21",
-      "posted_at": "2026-12-15T12:28:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517661.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CYY1M8CF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CYY1M8CF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
