@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T12:04:36Z",
+  "updated_at": "2026-12-22T12:18:59Z",
   "deals": [
+    {
+      "title": "289 Olay Natural Aura Night Cream | Nourishes Skin for Healthy Glow | Fights 7 Signs of Ageing | with Niacinamide and Vitamin E | Normal, Oily, Dry, Combination | 50g",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00ENZTBJ4?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T12:18:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518956.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00ENZTBJ4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00ENZTBJ4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 256 Reg: 399 AmazonBrand - Solimo 100% Cotton Padded Oven Gloves Paisley, (Pack of 2, Blue)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CFLPFYV4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CFLPFYV4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Adidas Womens Shoe upto 64% off starting From Rs.1424.",
-      "price": 1424,
-      "original_price": 3956,
-      "category": "Fashion",
-      "badge": "64% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/iZkT6YEjaV?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T04:14:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517754.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/iZkT6YEjaV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/iZkT6YEjaV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
