@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T17:04:02Z",
+  "updated_at": "2026-12-22T17:16:46Z",
   "deals": [
+    {
+      "title": ". Cookwell Commercial Mixer Grinder 1500 Watt 4549",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D33H9FFH?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T17:16:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D33H9FFH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D33H9FFH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D33H9FFH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 275 (Coupon) Reg: 499 **Kitchen Knife Set 3 Pieces High Carbon Stainless Steel Chef, Cleaver & Utility Knives with Non-Slip Handles and Blade Covers for Vegetable, Fruit, Meat Cutting**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08JR4RLVD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08JR4RLVD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Ferrero Rocher Premium Chocolates 24 Pieces, 300 g at 280 Delhi Available",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07G9GDQJD?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T11:13:14Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B07G9GDQJD.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07G9GDQJD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07G9GDQJD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
