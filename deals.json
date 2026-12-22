@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T16:48:34Z",
+  "updated_at": "2026-12-22T16:48:59Z",
   "deals": [
+    {
+      "title": ". adidas Men's Shoes Air-Glowrun 1880",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F639W7B8?tag=premiumde066c-21",
+      "posted_at": "2026-12-22T16:48:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0F639W7B8.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F639W7B8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F639W7B8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "75% off : Dollar Mens Cotton Rich Boxer (Pack of 3) @329",
       "price": 329,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FM8F4XQS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FM8F4XQS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Kwality Peppy Tomato Masala Oats 400g Rs. 137",
-      "price": 137,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CLVBW7S3?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T08:59:45Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0CLVBW7S3.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CLVBW7S3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CLVBW7S3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
