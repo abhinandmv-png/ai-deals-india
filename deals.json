@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T03:16:59Z",
+  "updated_at": "2026-12-23T03:17:12Z",
   "deals": [
+    {
+      "title": "uppercase Geo (Small) 56Cms, Hardsided Cabin Trolley Bag at 2280",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F3XP1712?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T03:17:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519076.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F3XP1712.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F3XP1712.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Adidas Mens Sports Shoes @1474",
       "price": 1474,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DHKJ5HWL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DHKJ5HWL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "French Connection Women's Analog Watch at Rs.899.",
-      "price": 899,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B2JZMKZZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T01:50:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517925.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B2JZMKZZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B2JZMKZZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
