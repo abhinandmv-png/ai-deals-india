@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T10:02:01Z",
+  "updated_at": "2026-12-23T10:47:03Z",
   "deals": [
+    {
+      "title": ". PUMA Unisex-Adult Smash V2 Buck Shoes 1,349",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BVMFSRR3?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T10:47:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0BVMFSRR3.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BVMFSRR3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BVMFSRR3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bicycle Original Playing Cards (2 Pack) at 499.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GYHWGFG6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GYHWGFG6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Aristocrat Nova 15L Laptop Backpack 570₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D8BG7S4P?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T08:19:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517998.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D8BG7S4P.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D8BG7S4P.01.LZZZZZZZ.jpg"
       ]
     }
   ]
