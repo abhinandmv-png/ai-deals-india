@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T12:32:04Z",
+  "updated_at": "2026-12-23T13:29:36Z",
   "deals": [
+    {
+      "title": "Bajaj 25L Geyser @5302. Apply Coupon :",
+      "price": 5302,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D3V65BLK?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T13:29:36Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0D3V65BLK.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D3V65BLK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D3V65BLK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Reebok Men's Running Shoes Sports Men Gym Shoe Jogging Walking Flylite 1,449",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C81WKZQD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C81WKZQD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 🔥 1,619₹ Puma Men's Flexflare Running Shoe",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F6V7WX1P?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T10:35:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518019.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F6V7WX1P.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F6V7WX1P.01.LZZZZZZZ.jpg"
       ]
     }
   ]
