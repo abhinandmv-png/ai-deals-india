@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T01:17:30Z",
+  "updated_at": "2026-12-23T01:17:42Z",
   "deals": [
+    {
+      "title": "Dabur Almond Hair Oil - 650 ml at Rs.223.",
+      "price": 223,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D66P1Y13?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T01:17:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519052.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D66P1Y13.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D66P1Y13.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "BoroPlus Soft Ayurvedic Antiseptic Cream 50gm (Free Kesh King Shampoo 30ml) (Pack of 2) at Rs. 69.",
       "price": 69,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FQQTJ4MZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FQQTJ4MZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Lakme Glycolic Illuminate Night Cream 50 g 314",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CP9M8192?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T16:00:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517877.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CP9M8192.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CP9M8192.01.LZZZZZZZ.jpg"
       ]
     }
   ]
