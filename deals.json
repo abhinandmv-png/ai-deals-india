@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T14:32:07Z",
+  "updated_at": "2026-12-23T14:47:03Z",
   "deals": [
+    {
+      "title": ". Larah By Borosil Opalware Dinner Set Of 44 1478 623 Off Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C7MJF5CH?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T14:47:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C7MJF5CH.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C7MJF5CH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C7MJF5CH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Orient Electric Stark Quartz Room Heater 1199",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H8D9H135.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H8D9H135.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". ASICS Women's Jolt 4 Running Shoes 2460",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FB9HFS54?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T11:20:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518031.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FB9HFS54.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FB9HFS54.01.LZZZZZZZ.jpg"
       ]
     }
   ]
