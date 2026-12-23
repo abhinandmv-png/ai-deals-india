@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T07:45:17Z",
+  "updated_at": "2026-12-23T08:31:59Z",
   "deals": [
+    {
+      "title": "Lint Remover at Rs.315",
+      "price": 315,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G49GV4HC?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T08:31:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0G49GV4HC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G49GV4HC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G49GV4HC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Logitech PRO X2 SUPERSTRIKE Lightspeed Wireless Gaming Mouse Deal Price ₹15596 Coupon ₹3,889",
       "price": 15596,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GZJNSM67.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GZJNSM67.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 1,049₹ Inalsa Hand Blender| Hand Mixer|Beater - Easy Mix, Powerful 250 Watt Motor",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B075K76YW1?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T07:05:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517984.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B075K76YW1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B075K76YW1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
