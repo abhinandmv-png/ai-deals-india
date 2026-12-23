@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T09:02:00Z",
+  "updated_at": "2026-12-23T09:02:07Z",
   "deals": [
+    {
+      "title": "Mamaearth Lemon Anti-Dandruff Shampoo at 299",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DV9ZXGX2?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T09:02:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DV9ZXGX2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DV9ZXGX2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DV9ZXGX2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "84",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GVS8X4XY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GVS8X4XY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". HAVELLS Fabio 1250W Steam Iron 1,309",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07MHJ2YNP?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T07:49:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517993.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07MHJ2YNP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07MHJ2YNP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
