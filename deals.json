@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T18:05:29Z",
+  "updated_at": "2026-12-23T18:50:27Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 84% Off On The Indian Garage Co. Clothing. 86",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "84% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07CYV3D7W?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T18:50:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07CYV3D7W.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07CYV3D7W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07CYV3D7W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 209 Reg: 250 **Nippo Thor Leakproof Alkaline AAA Batteries 1.5V | Longer Lasting Batteries | Guaranteed 15 Months in Remote | Eco Friendly | Suited for All Types of Modern Devices|Pack of 10**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GP7H2G15.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GP7H2G15.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lowest : Men’s Strength & Stamina Booster (60 Capsules) @599. Apply ₹300 Off Coupon :",
-      "price": 599,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GDQV9S3F?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T15:05:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GDQV9S3F.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GDQV9S3F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GDQV9S3F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
