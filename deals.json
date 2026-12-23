@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T02:32:04Z",
+  "updated_at": "2026-12-23T02:32:13Z",
   "deals": [
+    {
+      "title": "[Any Bank CC] Haier Smart Choice 9 Kg Fully Automatic Top Load Washing Machine, at Rs.19,140.",
+      "price": 19140,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GQSVKJWK?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T02:32:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519069.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQSVKJWK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GQSVKJWK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Fridge Storage Containers Set,6 pieces at Rs.817.",
       "price": 817,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09X75ZYS5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09X75ZYS5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra Loot : Upto 77% Off On Branded Shampoo's. Egg Boiler Electric Automatic Off 7 Egg Poacher at Rs.298.",
-      "price": 298,
-      "original_price": 1296,
-      "category": "Beauty",
-      "badge": "77% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07GMFY9QM?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T01:35:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517920.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07GMFY9QM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07GMFY9QM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
