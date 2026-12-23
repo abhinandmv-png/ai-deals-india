@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T15:04:08Z",
+  "updated_at": "2026-12-23T15:17:08Z",
   "deals": [
+    {
+      "title": ".. 89% Off : Dining Table Cover (4 Seater) At 99 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "89% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HW7YHCZQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T15:17:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519179.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HW7YHCZQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HW7YHCZQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pigeon Electric Kettle 1.5L @479.",
       "price": 479,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FJMNX8M5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FJMNX8M5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "58% Off : Slimming Green Tea | 100% Natural @249.",
-      "price": 249,
-      "original_price": 593,
-      "category": "Grocery",
-      "badge": "58% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HD7JWTND?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T12:15:14Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0HD7JWTND.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HD7JWTND.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HD7JWTND.01.LZZZZZZZ.jpg"
       ]
     }
   ]
