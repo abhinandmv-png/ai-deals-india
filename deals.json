@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T01:17:59Z",
+  "updated_at": "2026-12-23T01:18:08Z",
   "deals": [
+    {
+      "title": "[ SBI CC] Kenneth Cole Men's Watch at Rs.2468.",
+      "price": 2468,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DR2B9DV9?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T01:18:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519055.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DR2B9DV9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DR2B9DV9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "CELLO My Tag PET Water Bottle,set of 3,1000 ml at Rs.192.",
       "price": 192,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C9J1QZ3B.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C9J1QZ3B.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Nirlon Non-Stick Aluminium Cookware Set, 3-Pieces 1225",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B06XYLPF5M?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T16:59:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B06XYLPF5M.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B06XYLPF5M.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B06XYLPF5M.01.LZZZZZZZ.jpg"
       ]
     }
   ]
