@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T15:02:09Z",
+  "updated_at": "2026-12-23T15:04:08Z",
   "deals": [
+    {
+      "title": "Pigeon Electric Kettle 1.5L @479.",
+      "price": 479,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07WMS7TWB?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T15:04:08Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07WMS7TWB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. GRAB : Baby Elephant Wooden Key Holder At 94 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HD7JWTND.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HD7JWTND.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "French Connection Rose Gold Dial Color Watch @789.",
-      "price": 789,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DRK617PK?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T12:00:21Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0DRK617PK.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DRK617PK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DRK617PK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
