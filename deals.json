@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T15:32:14Z",
+  "updated_at": "2026-12-23T15:47:05Z",
   "deals": [
+    {
+      "title": ". Wonderchef Water Tumbler 275 Ml (Set Of 6) 299",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BRB8W5CJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T15:47:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0BRB8W5CJ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BRB8W5CJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BRB8W5CJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Red Chief Mens Rc4051lr 003 Boat Shoe 1859",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F1DCRW3F.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F1DCRW3F.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Realme Buds Wireless 5 Lite @882. Apply Coupon : REALMELITE30 + Bank Offers Myntra | Upto 86% Off - Highlander Jackets For Men #myntra GRAB : Ankle Length Cotton Socks (Pack Of 3) @106.",
-      "price": 882,
-      "original_price": 6300,
-      "category": "Fashion",
-      "badge": "86% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HLKPWYWV?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T13:35:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518059.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HLKPWYWV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HLKPWYWV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
