@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T07:32:00Z",
+  "updated_at": "2026-12-23T07:45:17Z",
   "deals": [
+    {
+      "title": "Logitech PRO X2 SUPERSTRIKE Lightspeed Wireless Gaming Mouse Deal Price ₹15596 Coupon ₹3,889",
+      "price": 15596,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GBRGLPMP?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T07:45:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519120.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GBRGLPMP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GBRGLPMP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "249 Reg: 399 CELLO H2O Stainless Steel Water Bottle For Office & Daily Use 1000 ml, Silver | Single Wall Freezer & Fridge Safe, Lightweight & Stylish Leakproof Rustproof Steel Water Bottle For School, Gym & Travel",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B075K76YW1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B075K76YW1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Portronics Bubble Multimedia Wireless Keyboard ₹889",
-      "price": 889,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BC1JPSDR?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T07:00:14Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0BC1JPSDR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BC1JPSDR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BC1JPSDR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
