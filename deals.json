@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T07:03:32Z",
+  "updated_at": "2026-12-23T07:03:42Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 1325 + 2% coupon reg: 2999 Ubrighty Hand Casting Kit for Couple, Husband, Parents, Spacial Anniversary, Birthday Gift, 3D Moulding Powder for Hand, Foot, Molding Clay, Hand Mould Kit for Couple",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09691GYRQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T07:03:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519114.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09691GYRQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09691GYRQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB : Bella Vita Luxury Men's Perfume Gift Set (20 ml x 4) at Rs.449 💥 Link:",
       "price": 449,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H75W8H91.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H75W8H91.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Wipro 6W Downlight Pack Of 10 560₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CVTPGTNJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T05:38:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CVTPGTNJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CVTPGTNJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CVTPGTNJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
