@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T15:32:07Z",
+  "updated_at": "2026-12-23T15:32:14Z",
   "deals": [
+    {
+      "title": ". Red Chief Mens Rc4051lr 003 Boat Shoe 1859",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FN86F91W?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T15:32:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FN86F91W.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FN86F91W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FN86F91W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 270₹ TEKCAM Adjustable Chest Harness Mount with J Hook Mount",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HLKPWYWV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HLKPWYWV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C4HDNDGN?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T13:34:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518055.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C4HDNDGN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C4HDNDGN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
