@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T01:46:55Z",
+  "updated_at": "2026-12-23T02:31:55Z",
   "deals": [
+    {
+      "title": "Ninja Blast Portable Cordless Blender – 530ml at Rs.3,999.",
+      "price": 3999,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FWY6LS2W?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T02:31:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519067.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FWY6LS2W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FWY6LS2W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Giordano Analog Watch for Men at Rs.1499.",
       "price": 1499,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HDT7KDNR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HDT7KDNR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Lacoste Watches 🔥 3,480₹ : 3,960₹ : 1980",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GHFPSZ7K?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T19:30:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517910.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GHFPSZ7K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GHFPSZ7K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
