@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T14:59:36Z",
+  "updated_at": "2026-12-23T15:02:09Z",
   "deals": [
+    {
+      "title": ".. GRAB : Baby Elephant Wooden Key Holder At 94 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HLPHXQDK?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T15:02:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519175.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HLPHXQDK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HLPHXQDK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bigmuscles Nutrition Nitra Isolate 1kg @ Rs.1999 Apply Rs.99 Off Coupon",
       "price": 1999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DRK617PK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DRK617PK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "**Signora** Ware 200ml x 2 + 300ml Airtight & Leakproof Lunch Box Set with Bag for **₹267**.",
-      "price": 267,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00JJHB7RA?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T11:58:28Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B00JJHB7RA.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00JJHB7RA.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00JJHB7RA.01.LZZZZZZZ.jpg"
       ]
     }
   ]
