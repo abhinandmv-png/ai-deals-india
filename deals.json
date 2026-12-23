@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T03:31:56Z",
+  "updated_at": "2026-12-23T04:03:32Z",
   "deals": [
+    {
+      "title": "Myntra : Flat 70-78% Off On Cantabil Clothing. Men | Shirts : Jeans : Trousers : Tshirts : Shorts : Trackpants : More : Women : Boys : Girls : Loot @89",
+      "price": 89,
+      "original_price": 405,
+      "category": "Fashion",
+      "badge": "78% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FBJDFKFC?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T04:03:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519083.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FBJDFKFC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FBJDFKFC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Crompton 1200mm BLDC Ceiling Fan @3116",
       "price": 3116,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FLCWLP37.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FLCWLP37.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Kuchipoo Girls Cotton Shorts - Pack of 5 at Rs.292. Apply 3% coupon.",
-      "price": 292,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DL45YWQC?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T01:50:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517927.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DL45YWQC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DL45YWQC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
