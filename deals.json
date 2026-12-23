@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T01:31:57Z",
+  "updated_at": "2026-12-23T01:32:16Z",
   "deals": [
+    {
+      "title": "Puma Men Lex Training Shoe at Rs. 1530.",
+      "price": 1530,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CT8C7HJH?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T01:32:15Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519060.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CT8C7HJH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CT8C7HJH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Little's Premium Baby Diapers XL Size (Extra Large) Pants Style at Rs.253.",
       "price": 253,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DLBHKZJ6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DLBHKZJ6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Nike SB Zoom Blazer Low Sneaker 3819 Coupon : NEW10OFF and PREPAIDNIKEOFF10 White : Black : . Puma Men's Quickblaze Running Shoe 1,979",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F9L4CVSC?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T18:45:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F9L4CVSC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F9L4CVSC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F9L4CVSC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
