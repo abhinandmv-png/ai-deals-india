@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T07:02:01Z",
+  "updated_at": "2026-12-23T07:03:32Z",
   "deals": [
+    {
+      "title": "GRAB : Bella Vita Luxury Men's Perfume Gift Set (20 ml x 4) at Rs.449 💥 Link:",
+      "price": 449,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09231NL5H?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T07:03:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09231NL5H.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09231NL5H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09231NL5H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "475 Chicco Baby Liquid Laundry Detergent, 5X Stain & Germ Fighter, Kills 99% Of Germs, Dermatologically Tested For Effective & Gentle Cleaning, Fresh Spring (1 L)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CVTPGTNJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CVTPGTNJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot For Needy Whirlpool 235 L Inverter Double Door Refrigerator @21,240 Flat ₹4250 Off With SBI CC",
-      "price": 21240,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GHMQSFB8?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T04:50:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517955.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GHMQSFB8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GHMQSFB8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
