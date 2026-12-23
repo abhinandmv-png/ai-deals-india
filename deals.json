@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T01:32:25Z",
+  "updated_at": "2026-12-23T01:32:34Z",
   "deals": [
+    {
+      "title": "Stainless Steel Casserole with Lid, 1200 ml at Rs.342.",
+      "price": 342,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08KY4H6YT?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T01:32:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519062.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08KY4H6YT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08KY4H6YT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Apply coupon 🔥 @891",
       "price": 891,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09NJ4SR19.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09NJ4SR19.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Frooti Mango Drink 600ml X 6 142₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HB4PM1C1?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T19:00:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HB4PM1C1.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HB4PM1C1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HB4PM1C1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
