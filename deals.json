@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T02:31:55Z",
+  "updated_at": "2026-12-23T02:32:04Z",
   "deals": [
+    {
+      "title": "Fridge Storage Containers Set,6 pieces at Rs.817.",
+      "price": 817,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09JP2MW42?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T02:32:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519068.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09JP2MW42.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09JP2MW42.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Ninja Blast Portable Cordless Blender – 530ml at Rs.3,999.",
       "price": 3999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07GMFY9QM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07GMFY9QM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". TIMEX MARLIN GMT WATCH 8,979 Coupon: TIME2SAVE Timex Moonphase Men Watch 2,397",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HDT7KDNR?tag=premiumde066c-21",
-      "posted_at": "2026-12-16T19:30:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HDT7KDNR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HDT7KDNR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HDT7KDNR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
