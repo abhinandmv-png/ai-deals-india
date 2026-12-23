@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T15:47:05Z",
+  "updated_at": "2026-12-23T15:47:16Z",
   "deals": [
+    {
+      "title": ". PUMA Men's Echopeak Sneaker 1605",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FK2VCRPJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T15:47:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519184.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FK2VCRPJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FK2VCRPJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Wonderchef Water Tumbler 275 Ml (Set Of 6) 299",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HT9Z76RJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HT9Z76RJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Realme Buds Wireless 5 Lite for ₹1,002 (Effectively) 📌Apply Coupon : REALMELITE30 Loottt fasttt💥💥💥 Loot : Marwar Bites Premium Dried Blueberries (1kg) – Only ₹469🤯 ✨Naturally Sweet & Delicious Dried Blueberries ✨Rich in ",
-      "price": 1002,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F1DCRW3F?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T13:49:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518063.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F1DCRW3F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F1DCRW3F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
