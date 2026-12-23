@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T04:46:56Z",
+  "updated_at": "2026-12-23T05:01:56Z",
   "deals": [
+    {
+      "title": "Toyzone Avengers Magic Car @632. Regular Price 1200+",
+      "price": 632,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FCCBLXQV?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T05:01:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FCCBLXQV.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FCCBLXQV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FCCBLXQV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "281",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FXM8YWPR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FXM8YWPR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apply ₹2000 Coupon🔥 Home Centre Recliner Sofa at Rs.19,999.",
-      "price": 19999,
-      "original_price": 19999,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CNW1LQVH?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T02:34:28Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517933.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CNW1LQVH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CNW1LQVH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
