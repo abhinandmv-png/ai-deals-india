@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T13:32:07Z",
+  "updated_at": "2026-12-23T14:02:06Z",
   "deals": [
+    {
+      "title": ". ASUS C2221HF Monitor, 21.45\" (54.4 cm), FHD 6,275",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GX69M3KZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T14:02:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GX69M3KZ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GX69M3KZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GX69M3KZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1555 Coupon + Bank Offer",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FH6N8GRZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FH6N8GRZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1550",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H373V4FV?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T10:49:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H373V4FV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H373V4FV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H373V4FV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
