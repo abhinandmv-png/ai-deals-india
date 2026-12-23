@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T03:01:56Z",
+  "updated_at": "2026-12-23T03:16:59Z",
   "deals": [
+    {
+      "title": "Adidas Mens Sports Shoes @1474",
+      "price": 1474,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F2FCR889?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T03:16:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519075.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F2FCR889.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F2FCR889.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "RR Signature 100 MM Exhaust Fan @549",
       "price": 549,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B2JZMKZZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B2JZMKZZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "WildHorn Brown Leather Men's Wallet at Rs. 457.",
-      "price": 457,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08P5MJSFB?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T01:49:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517924.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08P5MJSFB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08P5MJSFB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
