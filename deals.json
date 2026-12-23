@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T06:01:59Z",
+  "updated_at": "2026-12-23T07:02:01Z",
   "deals": [
+    {
+      "title": "475 Chicco Baby Liquid Laundry Detergent, 5X Stain & Germ Fighter, Kills 99% Of Germs, Dermatologically Tested For Effective & Gentle Cleaning, Fresh Spring (1 L)",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0829SZ6JC?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T07:02:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519111.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0829SZ6JC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0829SZ6JC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "179 Grab",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GHMQSFB8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GHMQSFB8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Vishudh Ethnic Wear Under 399 Tokyo Talkies Under 199 Tokyo Talkies Under 299 Highlander Min 75% Off Highlander Min 80% Off #myntra Grab Fast 🔥 Woodland Sandals 1199 Reg: 1999",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "75% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CNCWVVJ4?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T04:50:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517954.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CNCWVVJ4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CNCWVVJ4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
