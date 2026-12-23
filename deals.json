@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T03:17:12Z",
+  "updated_at": "2026-12-23T03:31:56Z",
   "deals": [
+    {
+      "title": "Crompton 1200mm BLDC Ceiling Fan @3116",
+      "price": 3116,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09Z6QP8ZH?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T03:31:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519078.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09Z6QP8ZH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09Z6QP8ZH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "uppercase Geo (Small) 56Cms, Hardsided Cabin Trolley Bag at 2280",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DL45YWQC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DL45YWQC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "HP Wireless Headset at Rs.1357.",
-      "price": 1357,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DHKJ5HWL?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T01:50:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_517926.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DHKJ5HWL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DHKJ5HWL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
