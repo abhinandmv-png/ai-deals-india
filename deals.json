@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T17:04:54Z",
+  "updated_at": "2026-12-23T17:34:52Z",
   "deals": [
+    {
+      "title": ". Gas Stove 4 Burner Glass 2,872 1,627 Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FSKT84PN?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T17:34:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FSKT84PN.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FSKT84PN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FSKT84PN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "699",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0784SZJGB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0784SZJGB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Boldfit Premium Laptop Backpack, 30L at ₹549",
-      "price": 549,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FY2F1FXH?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T14:19:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518070.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FY2F1FXH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FY2F1FXH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
