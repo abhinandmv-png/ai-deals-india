@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T18:50:27Z",
+  "updated_at": "2026-12-23T19:04:58Z",
   "deals": [
+    {
+      "title": "74",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HKZS1DHG?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T19:04:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HKZS1DHG.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HKZS1DHG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HKZS1DHG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 84% Off On The Indian Garage Co. Clothing. 86",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BS451P43.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BS451P43.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Garnier Fresh & Bright Vitamin C Gel Face Moisturizer Cream, 90ml @241",
-      "price": 241,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GP7H2G15?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T15:49:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GP7H2G15.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GP7H2G15.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GP7H2G15.01.LZZZZZZZ.jpg"
       ]
     }
   ]
