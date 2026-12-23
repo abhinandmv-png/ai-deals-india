@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T05:02:03Z",
+  "updated_at": "2026-12-23T05:02:12Z",
   "deals": [
+    {
+      "title": "Intex Kiddie Floats @283. • Regular Price 472₹",
+      "price": 283,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01N4WTXKU?tag=premiumde066c-21",
+      "posted_at": "2026-12-23T05:02:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B01N4WTXKU.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01N4WTXKU.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01N4WTXKU.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1638",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GN35YMV6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GN35YMV6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot 1",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CPFNGS13?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T03:19:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CPFNGS13.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CPFNGS13.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CPFNGS13.01.LZZZZZZZ.jpg"
       ]
     }
   ]
