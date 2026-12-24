@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T05:04:58Z",
+  "updated_at": "2026-12-24T05:20:04Z",
   "deals": [
+    {
+      "title": "586 APPLY COUPON SET OF 6🔥🔥 PEXPO STEEO BOTTLES",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0968HTNSX?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T05:20:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519264.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0968HTNSX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0968HTNSX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ACTIVA 1 LTR. Instant 3 KVA Anti Rust Coated Tank Geyser At.1699",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07R5SP7VF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07R5SP7VF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Women's Wrist Bag Starts @139",
-      "price": 139,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/2234598870?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T09:04:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/2234598870.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/2234598870.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/2234598870.01.LZZZZZZZ.jpg"
       ]
     }
   ]
