@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T19:19:08Z",
+  "updated_at": "2026-12-24T19:19:18Z",
   "deals": [
+    {
+      "title": "3147",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B099Q1C7F2?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T19:19:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B099Q1C7F2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B099Q1C7F2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B099Q1C7F2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Puma Palermo OG Black and White 4199 519",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HQ12JT15.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HQ12JT15.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Red Label Natural Care 1Kg 407₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08RK7DDQR?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T12:53:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08RK7DDQR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08RK7DDQR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08RK7DDQR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
