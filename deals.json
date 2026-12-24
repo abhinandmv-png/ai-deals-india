@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T16:50:47Z",
+  "updated_at": "2026-12-24T16:50:57Z",
   "deals": [
+    {
+      "title": "899",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HFK8QNPR?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T16:50:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519393.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HFK8QNPR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HFK8QNPR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Myntra : 90% Off On Pluss Women's Clothing Tops : Dresses : Sweatshirt : Shirt : Jackets : Trousers : Co-Ords : Jeans : 867",
       "price": 5,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BSNCT18X.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BSNCT18X.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apply ₹1000 Off coupon 1999 :",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HSCBH2SB?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T05:08:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518326.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HSCBH2SB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HSCBH2SB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
