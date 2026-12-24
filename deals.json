@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T12:19:34Z",
+  "updated_at": "2026-12-24T12:19:42Z",
   "deals": [
+    {
+      "title": "1999 500 Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HKD9X9FC?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T12:19:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519346.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HKD9X9FC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HKD9X9FC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Bajaj Almond Body Lotion 400ml 170₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GYZ4NXDX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GYZ4NXDX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Samsung 195cm 77inches 4K Ultra HD OLED TV QA77S90DAELXL Graphite at ₹469,900 + bank offer",
-      "price": 469900,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CXPXSZ42?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T18:12:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CXPXSZ42.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CXPXSZ42.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CXPXSZ42.01.LZZZZZZZ.jpg"
       ]
     }
   ]
