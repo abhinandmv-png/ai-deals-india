@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T18:21:19Z",
+  "updated_at": "2026-12-24T18:21:29Z",
   "deals": [
+    {
+      "title": "Grab 🔥 190 NILOUFER Cafe Platinum Tea Powder 250gms | Strong Assam & Aromatic Blend | Premium Loose Leaf Chai for Rich Taste & Flavour",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08NF96877?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T18:21:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519426.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08NF96877.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08NF96877.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "AJIO Loot : Upto 70% Off On Lee Cooper Mens Clothing. Master 👉 : T-Shirt : Shirts : Jeans : Shorts : Sweatshirts & Hoodies : Womens Clothing. Master 👉 : T-Shirt : Top & Shirt : Jeans : Shorts : Sweatshirt & Hoodies : MRP",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BZWLM3ML.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BZWLM3ML.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@3699",
-      "price": 3699,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FND2H58G?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T09:08:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518378.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FND2H58G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FND2H58G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
