@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T06:20:29Z",
+  "updated_at": "2026-12-24T06:50:06Z",
   "deals": [
+    {
+      "title": "Apply ₹645 Off Coupon | Havells BLDC Ceiling Fan 1200mm @2645.",
+      "price": 2645,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GWCZ7S2X?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T06:50:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519290.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GWCZ7S2X.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GWCZ7S2X.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 184 reg: 370 Sunfeast Dark Fantasy Choco Fills, 460g Original Filled Cookies with Choco Crème | Perfect Snack",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DFQCC71X.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DFQCC71X.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "LG 24 inch (60.4 cm) IPS FHD (1920 x 1080 Pixels), HDR 10, Height Adjust, Display Port, HDMI, AMD FreeSync, 75 Hz Refresh, Black Color - 24MP450 Deal Price ₹1998",
-      "price": 1998,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BNQDLGMR?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T09:41:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518192.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BNQDLGMR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BNQDLGMR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
