@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T13:04:52Z",
+  "updated_at": "2026-12-24T13:05:06Z",
   "deals": [
+    {
+      "title": "543",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D7MGVHSP?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T13:05:06Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0D7MGVHSP.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D7MGVHSP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D7MGVHSP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". MILTON Artis Mixer Grinder 1000W with 4 Stainless Steel Jar 3213 Apply 940 Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CMJ2V3L4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CMJ2V3L4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Duke Mens Sports Shoes at Rs.759.",
-      "price": 759,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D7HWSQCL?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T00:57:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518296.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D7HWSQCL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D7HWSQCL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
