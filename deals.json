@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T12:34:39Z",
+  "updated_at": "2026-12-24T12:34:45Z",
   "deals": [
+    {
+      "title": ". HAVELLS ADNIS 1800 Watt Room Heater 1,599₹",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FMXCD9WG?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T12:34:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FMXCD9WG.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FMXCD9WG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FMXCD9WG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "799",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G48JVF6G.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G48JVF6G.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bosch 335L Triple Door Maxflex Refrigerator @ 30,590 Flat ₹12,900 Off With HDFC CC",
-      "price": 30590,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GMPXF2SY?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T18:12:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GMPXF2SY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GMPXF2SY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GMPXF2SY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
