@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T17:49:54Z",
+  "updated_at": "2026-12-24T17:50:17Z",
   "deals": [
+    {
+      "title": "Grab 🔥 780 EMBARK Pack Of 3 Fresh Perfumed Deodorant Spray For Men (My Life, My Time & My Story) - 150Ml Each | Gift Set Pack(Pack Of 1",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B088TQJPSP?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T17:50:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B088TQJPSP.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B088TQJPSP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B088TQJPSP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 347 Gillette Mach 3 Turbo Shaving Razor For Men | Most Comfortable Shave | With 3D Flexi Head That Adjusts To Your Face",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BYZ26QGB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BYZ26QGB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "53",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B06VSMHVKL?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T07:23:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B06VSMHVKL.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B06VSMHVKL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B06VSMHVKL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
