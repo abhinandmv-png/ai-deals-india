@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T15:04:45Z",
+  "updated_at": "2026-12-24T15:34:40Z",
   "deals": [
+    {
+      "title": ". Lenovo LOQ Tower AMD Ryzen 7 8745HX (16GB RAM/512GB SSD/NVIDIA RTX 5060 8GB) 1,49,940 10,050 off with SBI Credit Card",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HGB6V5TJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T15:34:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HGB6V5TJ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HGB6V5TJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HGB6V5TJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "FAAASSTT 💥 1743",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H36T1ZHJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H36T1ZHJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Gooyo Hi-Speed Racing Car Toy with 3D Lighting Feature at Rs.289.",
-      "price": 289,
-      "original_price": null,
-      "category": "Toys",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CBPF21NH?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T02:23:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CBPF21NH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CBPF21NH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CBPF21NH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
