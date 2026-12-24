@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T13:05:06Z",
+  "updated_at": "2026-12-24T13:19:42Z",
   "deals": [
+    {
+      "title": ". Puma Men's Jaro Knit Running Shoes 1999",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B084N5HC2M?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T13:19:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519354.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B084N5HC2M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B084N5HC2M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "543",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BP2KFNCG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BP2KFNCG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "FCUK Analog Watch for Women at Rs. 760.",
-      "price": 760,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CMJ2V3L4?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T00:57:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518297.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CMJ2V3L4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CMJ2V3L4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
