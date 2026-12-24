@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T11:20:02Z",
+  "updated_at": "2026-12-24T11:20:11Z",
   "deals": [
+    {
+      "title": ". ASUS (2026), AMD Ryzen 3 iGPU, 8GB RAM, 512GB SSD, All in One PC 54,490 6,500 off with Indian Bank Credit Card",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HBVVKZFD?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T11:20:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HBVVKZFD.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HBVVKZFD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HBVVKZFD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". INALSA Air Fryer 5.5L 1400W 3,647",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C73Q76TF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C73Q76TF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bigmuscles Nutrition Clean Yeast Protein Isolate (1kg, Unflavoured) at Rs.1453",
-      "price": 1453,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H8S1K7XM?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T16:28:06Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H8S1K7XM.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H8S1K7XM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H8S1K7XM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
