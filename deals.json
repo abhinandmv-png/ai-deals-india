@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T13:50:18Z",
+  "updated_at": "2026-12-24T14:04:41Z",
   "deals": [
+    {
+      "title": "461",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HG1RNWX7?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T14:04:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HG1RNWX7.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HG1RNWX7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HG1RNWX7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bigmuscles Nutrition Clean Plant Protein (1kg, Chocolate Noir) at Rs.1398",
       "price": 1398,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H1MV5JWS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H1MV5JWS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "CELLO Classic Plastic Pedal Bin, 6 litres,at Rs. 323.",
-      "price": 323,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01M2YTRX9?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T01:23:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518300.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01M2YTRX9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01M2YTRX9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
