@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T03:20:33Z",
+  "updated_at": "2026-12-24T03:35:00Z",
   "deals": [
+    {
+      "title": "Lexton LED Table Lamp @306.",
+      "price": 306,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CYT8FRBS?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T03:34:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CYT8FRBS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CYT8FRBS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CYT8FRBS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Solimo Ceramic 16 Piece Solid Dinner Set @1462 Apply 452₹ Off Coupon :",
       "price": 1462,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HQJJ2V3N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HQJJ2V3N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "190",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H79Y42T7?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T07:19:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H79Y42T7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H79Y42T7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H79Y42T7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
