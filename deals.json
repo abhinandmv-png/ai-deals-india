@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T18:04:51Z",
+  "updated_at": "2026-12-24T18:05:01Z",
   "deals": [
+    {
+      "title": "Grab 🔥 562 Nyle Naturals Damage Repair Shampoo|Papaya & Shikakai|1000ml",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BBK5VGH5?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T18:05:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519420.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BBK5VGH5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BBK5VGH5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "205",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHFH6V5G.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHFH6V5G.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Whirlpool 308 L Convertible Inverter Double Door Refrigerator at 30,365 Flat ₹7625 Off With SBI CC",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GHM1BBF3?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T08:28:15Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0GHM1BBF3.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GHM1BBF3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GHM1BBF3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
