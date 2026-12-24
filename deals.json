@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T16:50:57Z",
+  "updated_at": "2026-12-24T16:51:05Z",
   "deals": [
+    {
+      "title": ". Grab 💥 456₹ HP KM190 Wired Mouse and Keyboard Combo",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DXPQ8PSX?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T16:51:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519394.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DXPQ8PSX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DXPQ8PSX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "899",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DMT832TZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DMT832TZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@499",
-      "price": 499,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BSNCT18X?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T05:09:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518328.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BSNCT18X.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BSNCT18X.01.LZZZZZZZ.jpg"
       ]
     }
   ]
