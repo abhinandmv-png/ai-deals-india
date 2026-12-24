@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T16:05:03Z",
+  "updated_at": "2026-12-24T16:50:47Z",
   "deals": [
+    {
+      "title": ". Myntra : 90% Off On Pluss Women's Clothing Tops : Dresses : Sweatshirt : Shirt : Jackets : Trousers : Co-Ords : Jeans : 867",
+      "price": 5,
+      "original_price": 50,
+      "category": "Fashion",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BMVVH1X9?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T16:50:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0BMVVH1X9.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BMVVH1X9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BMVVH1X9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 1Kg at ₹660 Society Masala Chai — Five-Spice Indian Masala Tea, Real Cardamom Ginger Clove Black Pepper Lemongrass Blended Into Assam CTC, Hasmukhrai & Co. Since 1924 | 1 kg Pouch | No Flavouring",
       "price": 660,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HSCBH2SB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HSCBH2SB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "MILTON Hector 1000 Water Bottle 1 Litre each, set of 2 at 199/",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B098KGBB7Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T04:53:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518325.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B098KGBB7Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B098KGBB7Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
