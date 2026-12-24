@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T14:20:15Z",
+  "updated_at": "2026-12-24T14:34:41Z",
   "deals": [
+    {
+      "title": ".. 83% Off : BUYMZ Kitchen Scissors At 99 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "83% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DRV5WP97?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T14:34:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519370.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DRV5WP97.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DRV5WP97.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. 92% Off : Khushansh Wooden Key Holder At 63 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FMYHTG5Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FMYHTG5Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grizzly Nutrition , True Cellurage,160 Grams (Mexican Pineapple), Powder Â at Rs. 539.",
-      "price": 539,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0986XWKPT?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T01:53:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0986XWKPT.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0986XWKPT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0986XWKPT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
