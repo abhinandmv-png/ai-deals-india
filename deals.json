@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T18:05:20Z",
+  "updated_at": "2026-12-24T18:19:43Z",
   "deals": [
+    {
+      "title": ". French Connection Silicone Analog Grey Dial Men's Watch 1,695₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BHLDDKJN?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T18:19:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519423.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BHLDDKJN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BHLDDKJN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 268 UrbanGabru Clay Hair Wax For Men: Zero to Infinity (100 gm) | Strong Hold Matte Finish | Natural Hair Styling Wax | All Hair Types | No Greasy Residue | Multiple Hairstyles",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/2234598750.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/2234598750.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Foldable Height Adjustable Kick Scooter @1039. All Colours :",
-      "price": 1039,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DZ2T1Y83?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T08:39:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518372.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DZ2T1Y83.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DZ2T1Y83.01.LZZZZZZZ.jpg"
       ]
     }
   ]
