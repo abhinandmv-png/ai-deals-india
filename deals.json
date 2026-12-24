@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T06:20:05Z",
+  "updated_at": "2026-12-24T06:20:29Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 184 reg: 370 Sunfeast Dark Fantasy Choco Fills, 460g Original Filled Cookies with Choco Crème | Perfect Snack",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B083LJGP9M?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T06:20:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519275.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B083LJGP9M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B083LJGP9M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "BeyBee Premium Stroller Pram for Baby| at 4011/",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BNQDLGMR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BNQDLGMR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Looot deal 🔥 137 Reg:370 Good Day Britannia Cashew Cookies, 827 g",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00QOXEKXA?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T09:35:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518190.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00QOXEKXA.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00QOXEKXA.01.LZZZZZZZ.jpg"
       ]
     }
   ]
