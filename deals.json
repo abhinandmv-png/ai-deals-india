@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T02:20:19Z",
+  "updated_at": "2026-12-24T02:20:27Z",
   "deals": [
+    {
+      "title": "Lakme Buy 1 Get 1 Free Offer Add Any 2 Qty & Check Final Page",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/A1FX47DUGW?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T02:20:26Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/A1FX47DUGW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/A1FX47DUGW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/A1FX47DUGW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "PHILIPS Space Glow 1ft LED Linear Cabinet Light,pack of 4 at Rs.1089.",
       "price": 1089,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08FXNP7CH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08FXNP7CH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra Loot : Upto 67% Off On PUMA Clothing + Extra 20% Off. Men : Women : Apply Both Codes : EPIC10 | PREMIUM10 Upto 62% Off On Wild Stone Beauty Products. Low To High : Grab faaaast 🔥",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "67% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FS1HP6FS?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T04:05:25Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518149.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FS1HP6FS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FS1HP6FS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
