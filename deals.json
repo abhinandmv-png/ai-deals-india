@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T07:05:00Z",
+  "updated_at": "2026-12-24T07:35:13Z",
   "deals": [
+    {
+      "title": "Grab 🔥 209 + 5% coupon 🔥 Prima Donna Soft Round Cotton Pads for Makeup Removal, 100 Pcs Pack of 2",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B075FPYJHX?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T07:35:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519294.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B075FPYJHX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B075FPYJHX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "442",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HH8XKXZY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HH8XKXZY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "R3SET Japanese Marine Collagen Type-1 for Skin Glow at Rs.299",
-      "price": 299,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H1CNPL86?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T11:12:59Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H1CNPL86.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H1CNPL86.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H1CNPL86.01.LZZZZZZZ.jpg"
       ]
     }
   ]
