@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T14:34:56Z",
+  "updated_at": "2026-12-24T14:50:07Z",
   "deals": [
+    {
+      "title": "Mee Mee Wet Wipes| 72 Wipes x Pack of 3 At.205",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00DUATX1Y?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T14:50:06Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B00DUATX1Y.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00DUATX1Y.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00DUATX1Y.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. GRAB : Steel Ear Cleaning Kit (6 Pcs) At 59 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GKXY17NK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GKXY17NK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "VEBETO Dancing Cactus Toy for Kids at Rs.474.",
-      "price": 474,
-      "original_price": null,
-      "category": "Toys",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09QCYZT4S?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T01:54:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518305.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09QCYZT4S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09QCYZT4S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
