@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T13:19:42Z",
+  "updated_at": "2026-12-24T13:35:20Z",
   "deals": [
+    {
+      "title": "Havells Prolife Brio Air Fryer 4.2L, 1350W at 3229 Apply 15% Coupon Link :",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FH1WPYMX?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T13:35:19Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0FH1WPYMX.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FH1WPYMX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FH1WPYMX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Puma Men's Jaro Knit Running Shoes 1999",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DSFTRX77.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DSFTRX77.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lavie Sport 55 Cms Duffle Bag at Rs.699.",
-      "price": 699,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BP2KFNCG?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T01:12:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518298.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BP2KFNCG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BP2KFNCG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
