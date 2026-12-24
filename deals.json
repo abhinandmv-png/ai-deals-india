@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T02:50:06Z",
+  "updated_at": "2026-12-24T03:20:07Z",
   "deals": [
+    {
+      "title": "Myntra Loot : Upto 84% Off + Extra 30% Off. Men : Women : Apply Code ➡️ NORETURNXOFF (Non-Returnable) Solimo Steel Jacketed Glass Jar | 1700 ml Set Of 2 @244.",
+      "price": 244,
+      "original_price": 1525,
+      "category": "Fashion",
+      "badge": "84% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BSXFXT1G?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T03:20:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519250.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BSXFXT1G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BSXFXT1G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Cello Stainless Steel Water Bottle Set of 2, 1000ml @396",
       "price": 396,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08LVVTGZK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08LVVTGZK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@299",
-      "price": 299,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09BKWP8XS?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T05:04:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518159.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09BKWP8XS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09BKWP8XS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
