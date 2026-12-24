@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T16:51:14Z",
+  "updated_at": "2026-12-24T17:04:43Z",
   "deals": [
+    {
+      "title": "Grab 🔥 280 Honey Twigs Ginger Infused Honey - infused with ginger powder and extract | Honey, 240gms (8g x 30 Sachets) | For a Healthy Lifestyle",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BFX998FX?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T17:04:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519396.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BFX998FX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BFX998FX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 853 Reg. 1499 Bio Essence Bio-Age'Luxe Skin Expert Cream With Retinoid A | Retinol ++ | Firming, Fights Wrinkles & Fine Lines | Neck Firming | Anti Ageing Cream | 45G",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BQ6J478T.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BQ6J478T.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Flat 77-80% Off On Being Human Clothing Sweatshirts : Jackets : Tshirts : Shirts : Jeans : Trackpants : Trousers : Shorts : @499",
-      "price": 499,
-      "original_price": 2495,
-      "category": "Fashion",
-      "badge": "80% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GM19M5R6?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T05:39:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518332.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GM19M5R6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GM19M5R6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
