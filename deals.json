@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T02:20:00Z",
+  "updated_at": "2026-12-24T02:20:10Z",
   "deals": [
+    {
+      "title": "RR Signature 5 Star BLDC Ceiling Fan @2379",
+      "price": 2379,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CTTSBWJC?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T02:20:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519244.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CTTSBWJC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CTTSBWJC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "SignoraWare Director High Microwave Safe Office Lunch Box Set with Bag at Rs.438.",
       "price": 438,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H5JMTX9X.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H5JMTX9X.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab faaaast 🔥 French Connection Analog Watch for Women at Rs.1,333. Other colour costs more 🔥",
-      "price": 1333,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CSS84CKK?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T02:49:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518138.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CSS84CKK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CSS84CKK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
