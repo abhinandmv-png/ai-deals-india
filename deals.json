@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T02:20:27Z",
+  "updated_at": "2026-12-24T02:50:06Z",
   "deals": [
+    {
+      "title": "Cello Stainless Steel Water Bottle Set of 2, 1000ml @396",
+      "price": 396,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H3KT1PZ7?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T02:50:05Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0H3KT1PZ7.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H3KT1PZ7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H3KT1PZ7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lakme Buy 1 Get 1 Free Offer Add Any 2 Qty & Check Final Page",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09BKWP8XS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09BKWP8XS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Solimo Stainless Steel Insulated Flask 1000 ml @459.",
-      "price": 459,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08FXNP7CH?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T04:20:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518154.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08FXNP7CH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08FXNP7CH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
