@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T17:34:43Z",
+  "updated_at": "2026-12-24T17:34:55Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 84% Off On Dollar Clothing. LOOOT Deal 🔥🔥 799 Reg; 1499 DailyObjects Reversible Desk Matte Sand Premium Vegan Leather Desk Mat|Anti-Skid|Anti-Slip|85 * 45cm|Spread Turf Desk/Laptop Mat for Work from Home/Ga",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "84% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08WPT56PG?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T17:34:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519407.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08WPT56PG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08WPT56PG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 150 Palm Era Ginger Palm Jaggery Bites, Sugar, 150 g",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHP8CB1S.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHP8CB1S.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "139 Reg :250+ **Kellogg's Multigrain plus Corn Flakes 450 G | Power of 5 Grains | 6 Vitamins | High Iron | High Fibre | Crunchy & Delicious | Protein | Only 2% Fat | Breakfast Cereal**",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FC2W7BG4?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T06:54:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518346.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FC2W7BG4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FC2W7BG4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
