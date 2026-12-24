@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T14:50:19Z",
+  "updated_at": "2026-12-24T15:04:38Z",
   "deals": [
+    {
+      "title": "400",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09C6Q73F3?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T15:04:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09C6Q73F3.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09C6Q73F3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09C6Q73F3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Larah by Borosil 13 Pcs Opalware Dinner Set @642. Apply ₹258 Off Coupon :",
       "price": 642,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HK14QP5R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HK14QP5R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Portronics 51W Fast Car Charger at Rs.366.",
-      "price": 366,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C5QZZHP7?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T01:54:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0C5QZZHP7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C5QZZHP7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C5QZZHP7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
