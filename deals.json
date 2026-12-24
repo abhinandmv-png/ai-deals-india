@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T18:34:19Z",
+  "updated_at": "2026-12-24T18:34:43Z",
   "deals": [
+    {
+      "title": "63",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GDPKX5K5?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T18:34:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GDPKX5K5.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GDPKX5K5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GDPKX5K5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 🔥 378 Kleenex® 2 ply Facial Tissue Cube Box, 80 Pulls, Pack of 4 (Total 320 Sheets) (60042)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D8ZW2KV8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D8ZW2KV8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lakme Blush & Glow Kiwi Sheet Mask at ₹50",
-      "price": 50,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B084S2HBQM?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T11:43:18Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B084S2HBQM.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B084S2HBQM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B084S2HBQM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
