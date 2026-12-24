@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T17:04:43Z",
+  "updated_at": "2026-12-24T17:04:52Z",
   "deals": [
+    {
+      "title": "Grab Fast 🔥 240 (Coupon) Reg : 400+ Mother Sparsh Milky Baby Lotion-400ML | Extra Gentle Moisturizer Hypoallergenic & pH balanced | With Milk Protein, Coconut Oil & Shea Butter | No Parabens, No Mineral Oil | Safe for Ne",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C595BHR5?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T17:04:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519398.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C595BHR5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C595BHR5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 280 Honey Twigs Ginger Infused Honey - infused with ginger powder and extract | Honey, 240gms (8g x 30 Sachets) | For a Healthy Lifestyle",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DDTXYQ6C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DDTXYQ6C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Coupon Loot : Apply 50% Off Coupon 499 : Check All Colours & Sizes",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "50% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BQ6J478T?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T05:40:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0BQ6J478T.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BQ6J478T.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BQ6J478T.01.LZZZZZZZ.jpg"
       ]
     }
   ]
