@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T13:35:20Z",
+  "updated_at": "2026-12-24T13:50:18Z",
   "deals": [
+    {
+      "title": "Bigmuscles Nutrition Clean Plant Protein (1kg, Chocolate Noir) at Rs.1398",
+      "price": 1398,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H8SDMDV7?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T13:50:18Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0H8SDMDV7.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H8SDMDV7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H8SDMDV7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Havells Prolife Brio Air Fryer 4.2L, 1350W at 3229 Apply 15% Coupon Link :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01M2YTRX9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01M2YTRX9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Samsung Galaxy 45W Travel Adaptor (Without Cable) at Rs. 544.",
-      "price": 544,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DSFTRX77?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T01:12:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518299.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DSFTRX77.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DSFTRX77.01.LZZZZZZZ.jpg"
       ]
     }
   ]
