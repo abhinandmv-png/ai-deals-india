@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T01:57:14Z",
+  "updated_at": "2026-12-24T01:57:23Z",
   "deals": [
+    {
+      "title": "Beardo Deep Clean De-Tan Body Set: Bodywash (200ml) & AHA BHA Roll On (50ml) at Rs.300.",
+      "price": 300,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HFP8S8H7?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T01:57:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519242.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HFP8S8H7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HFP8S8H7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Digital Kitchen Scale, 10 kg Capacity, at Rs.371.",
       "price": 371,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GCF54Q6M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GCF54Q6M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "French Connection Analog Women's Watch at Rs.1189.",
-      "price": 1189,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B2K17W4N?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T01:50:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518132.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B2K17W4N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B2K17W4N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
