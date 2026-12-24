@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T01:57:23Z",
+  "updated_at": "2026-12-24T02:20:00Z",
   "deals": [
+    {
+      "title": "SignoraWare Director High Microwave Safe Office Lunch Box Set with Bag at Rs.438.",
+      "price": 438,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0754BT569?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T02:20:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519243.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0754BT569.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0754BT569.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Beardo Deep Clean De-Tan Body Set: Bodywash (200ml) & AHA BHA Roll On (50ml) at Rs.300.",
       "price": 300,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CSS84CKK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CSS84CKK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "EM5 Coffee Elixir Perfume at Rs.299.",
-      "price": 299,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GCF54Q6M?tag=premiumde066c-21",
-      "posted_at": "2026-12-18T01:50:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518133.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GCF54Q6M.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GCF54Q6M.01.LZZZZZZZ.jpg"
       ]
     }
   ]
