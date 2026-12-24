@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T17:19:45Z",
+  "updated_at": "2026-12-24T17:19:56Z",
   "deals": [
+    {
+      "title": "Grab 🔥 670 (Apply Coupon) CaliBar 20g Protein Bar - Almond Choco Crispy Bar No added Sugar, Gluten-Free, 5g Fiber, No Preservatives, No Palm oil, Delicious Taste & 100% Veg Whey & Plant Based Protein (6 Bars)",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09KGJ4HX3?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T17:19:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519402.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09KGJ4HX3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09KGJ4HX3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 362 Reg: 600+ Mother Sparsh Plant Powered Baby Laundry Liquid Detergent With Bio - Enzymes and Eucalyptus Oil | Without Dyes & Optical Brighteners -1 Litre",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G1Z4RYT2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G1Z4RYT2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Redmi Watch Strap Mint Green @93.",
-      "price": 93,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DG5XH3RW?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T06:23:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DG5XH3RW.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DG5XH3RW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DG5XH3RW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
