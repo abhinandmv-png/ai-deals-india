@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T01:20:17Z",
+  "updated_at": "2026-12-24T01:35:00Z",
   "deals": [
+    {
+      "title": "Amazon Basics OTG Card Reader and Hub at Rs.335.",
+      "price": 335,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DH7XTK7R?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T01:34:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519238.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DH7XTK7R.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DH7XTK7R.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Desire Baking Soda 1 kg at Rs.206.",
       "price": 206,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HGGMT747.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HGGMT747.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Solimo Premium Faux Leather Bean Bag 739 540 Off Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08GRV2ZXL?tag=premiumde066c-21",
-      "posted_at": "2026-12-17T17:49:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08GRV2ZXL.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08GRV2ZXL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08GRV2ZXL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
