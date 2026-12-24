@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T18:04:43Z",
+  "updated_at": "2026-12-24T18:04:51Z",
   "deals": [
+    {
+      "title": "205",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CZXSM5XW?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T18:04:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CZXSM5XW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CZXSM5XW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CZXSM5XW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 232 Kaumudi Handmade & 100% Natural 3in1 Lip Balm (Lip Tint | Cheek Tint | Eye Shadow) made with Rose & Saffron Essential oil | Best for Dry, Damaged & Chapped Lips | Hydrates & Moisturizes (Cherry Lip)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GHM1BBF3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GHM1BBF3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@376",
-      "price": 376,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DY7LYZD2?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T08:08:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518364.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DY7LYZD2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DY7LYZD2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
