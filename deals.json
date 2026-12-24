@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T17:19:56Z",
+  "updated_at": "2026-12-24T17:20:14Z",
   "deals": [
+    {
+      "title": "941",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F3CR7W8T?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T17:20:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519403.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F3CR7W8T.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F3CR7W8T.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 670 (Apply Coupon) CaliBar 20g Protein Bar - Almond Choco Crispy Bar No added Sugar, Gluten-Free, 5g Fiber, No Preservatives, No Palm oil, Delicious Taste & 100% Veg Whey & Plant Based Protein (6 Bars)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09XXJDW6J.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09XXJDW6J.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Vebeto 360° Drifting RC Car with RGB Lights at 949.",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G1Z4RYT2?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T06:23:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0G1Z4RYT2.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G1Z4RYT2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G1Z4RYT2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
