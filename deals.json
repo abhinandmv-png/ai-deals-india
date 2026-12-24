@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-24T17:50:44Z",
+  "updated_at": "2026-12-24T17:50:53Z",
   "deals": [
+    {
+      "title": "Grab 🔥 370 Protein Chef - Keto Almond Cookies (200g), High Protein, No added sugar, 1g net carbs per cookie, Lower in Carbs, Higher in protein",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09TSW28LK?tag=premiumde066c-21",
+      "posted_at": "2026-12-24T17:50:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519415.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09TSW28LK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09TSW28LK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Giordano Stylish World Map Design Analog Watch 2,768",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GQBX1NZB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GQBX1NZB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@599",
-      "price": 599,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CV512GXW?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T07:38:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518359.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CV512GXW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CV512GXW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
