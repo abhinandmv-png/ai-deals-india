@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T07:49:41Z",
+  "updated_at": "2026-12-25T08:19:22Z",
   "deals": [
+    {
+      "title": "125",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08ZNJ88GK?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T08:19:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519513.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08ZNJ88GK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08ZNJ88GK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@11989₹",
       "price": 11989,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FPLZJZXV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FPLZJZXV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Tide Plus Detergent Powder 10kg ₹899",
-      "price": 899,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07ZQDFG9R?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T05:09:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07ZQDFG9R.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07ZQDFG9R.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07ZQDFG9R.01.LZZZZZZZ.jpg"
       ]
     }
   ]
