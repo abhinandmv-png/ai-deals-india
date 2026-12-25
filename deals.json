@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T15:44:46Z",
+  "updated_at": "2026-12-25T15:44:52Z",
   "deals": [
+    {
+      "title": ". Reebok Men's FLYLITE LSS Voyager M Running Shoe 1449",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D6N6166W?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T15:44:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D6N6166W.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D6N6166W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D6N6166W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 381 Z Magnetism Classic Talcum Powder for Men 200g | Woody & Musky Fragrance | Fights Body Odor | Long Lasting Freshness | Silky Smooth Deodorizing Talc | Suitable for All Skin Types | Pack of 2",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F2J6B1C1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F2J6B1C1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 380 (Apply coupon) **Tea Culture of The World Throat Rescue Tea | Green Tea With Indian Spices | Premium First Quality Green Teabags | Tea For Throat | Green Tea Leaves | Detox Teabags, 16 Count**",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0887DK8QV?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T15:39:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518562.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0887DK8QV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0887DK8QV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
