@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T01:04:31Z",
+  "updated_at": "2026-12-25T01:19:12Z",
   "deals": [
+    {
+      "title": "Nike Honey and Rose Deodorant Combo for Women 2x200ml at Rs.190.",
+      "price": 190,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HPTLM9LV?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T01:19:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519454.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HPTLM9LV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HPTLM9LV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ ICICI CC] ZEBRONICS Prima, Portable Bluetooth Speaker, at Rs.4264.",
       "price": 4264,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F9PQMJFN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F9PQMJFN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Nirlon Non Stick Kitchenware Cooking Utencil Combo 725₹",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08HM4NKNY?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T14:23:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08HM4NKNY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08HM4NKNY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08HM4NKNY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
