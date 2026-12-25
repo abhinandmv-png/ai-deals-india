@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T16:00:00Z",
+  "updated_at": "2026-12-25T16:00:07Z",
   "deals": [
+    {
+      "title": ". Puma Men's Mesh Running Shoes 1821",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D8ZWKHDD?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T16:00:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D8ZWKHDD.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D8ZWKHDD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D8ZWKHDD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 318 Wayona Type C to Type C Fast Charging Cable 65W Braided USB C to C for iPhone 17/17 Air/17 Pro/17 Pro Max,iPhone 16, iPhone15 Series,Samsung Galaxy S25,S24,Flip, Fold,Macbook,OnePlus",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CVS2VMDH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CVS2VMDH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "282",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FBJCZR6L?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T18:09:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FBJCZR6L.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FBJCZR6L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FBJCZR6L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
