@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T11:19:49Z",
+  "updated_at": "2026-12-25T11:34:26Z",
   "deals": [
+    {
+      "title": "AGARO Blaze USB 3.0 to Type C OTG Adapter, Compatible with Thunderbolt to USB Adapter, Laptops Including MacBook Pro, Air and All Type-C Devices, Portable and High-Speed Data Transfer @99₹",
+      "price": 99,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07PFJ5W31?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T11:34:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519559.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07PFJ5W31.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07PFJ5W31.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Tide Plus Detergent Washing Powder 10kg 899",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CBX9HPZC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CBX9HPZC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "RC Monster Truck With Real Smoke Effect at ₹740 Regular ₹1150+",
-      "price": 740,
-      "original_price": 1150,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FC5W18B9?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T09:24:25Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518514.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FC5W18B9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FC5W18B9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
