@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T10:49:24Z",
+  "updated_at": "2026-12-25T10:49:35Z",
   "deals": [
+    {
+      "title": ". Portronics Bubble 3.0 Wireless Keyboard 999₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G2SHQ5XV?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T10:49:35Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519543.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G2SHQ5XV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G2SHQ5XV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Grab 💥 670₹ BATA Women's Wedge Heel Sandal",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HW6R72MX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HW6R72MX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pack of 25 Bags at 299 APSARA Detoxifying Kahwa Green Tea - 36 Tea Bags, Spiced Kashmiri Desi Kahwa Green Tea, Immunity Booster, Blended with Rock Salt, Tulsi, Cardamom, Cinnamon, Black Pepper, Ashwagandha Tea",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07XJC99WM?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T08:09:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518506.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07XJC99WM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07XJC99WM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
