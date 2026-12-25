@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T06:19:23Z",
+  "updated_at": "2026-12-25T06:49:27Z",
   "deals": [
+    {
+      "title": "Loot : Aquaguard (RO+UV+UF, 2 Yr Filter Life) Water Purifier at 8,697 (Effectively). *₹2,132 Off With HDFC/SBI/AXIS Credit Cards + Cashback.",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F5PXXWM9?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T06:49:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0F5PXXWM9.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F5PXXWM9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F5PXXWM9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@1815",
       "price": 1815,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F2NBVT74.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F2NBVT74.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab FAST 💥 Zebronics 36W Fast Charging Type-C Cable @ JUST ₹79.",
-      "price": 79,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GVT5NF8W?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T18:24:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518457.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GVT5NF8W.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GVT5NF8W.01.LZZZZZZZ.jpg"
       ]
     }
   ]
