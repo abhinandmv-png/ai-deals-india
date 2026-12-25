@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T13:35:42Z",
+  "updated_at": "2026-12-25T13:44:41Z",
   "deals": [
+    {
+      "title": ". 89% Off : Cread Craft Kitchen Apron At 57 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "89% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DR67GW52?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T13:44:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519587.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DR67GW52.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DR67GW52.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 85% Off On Branded Clothing. Aeropostale : FCUK : Amazon Fire TV Stick 4K Select at Rs.4,499",
       "price": 4499,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H4QFJ98D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H4QFJ98D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. GRAB : Steel Scrubber Sponge Set (Pack of 5) At 99 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D9DHFLK8?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T14:09:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518546.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D9DHFLK8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D9DHFLK8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
