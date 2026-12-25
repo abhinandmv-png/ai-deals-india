@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T01:19:12Z",
+  "updated_at": "2026-12-25T01:19:20Z",
   "deals": [
+    {
+      "title": "Red Tape Sneakers for Men at Rs.1331.",
+      "price": 1331,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HRPZBCTK?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T01:19:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519455.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HRPZBCTK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HRPZBCTK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Nike Honey and Rose Deodorant Combo for Women 2x200ml at Rs.190.",
       "price": 190,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DRV9YWGJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DRV9YWGJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot : Floor & Tile Cleaner, 500ml (Pack of 2) @ Rs.99",
-      "price": 99,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F9PQMJFN?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T14:28:22Z",
-      "source": "Premium Deals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001302730016_148614.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F9PQMJFN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F9PQMJFN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
