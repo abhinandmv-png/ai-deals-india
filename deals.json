@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T02:49:46Z",
+  "updated_at": "2026-12-25T02:49:54Z",
   "deals": [
+    {
+      "title": "Crompton Ozone Air Cooler 65L @6261",
+      "price": 6261,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GFCTTR58?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T02:49:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519461.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GFCTTR58.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GFCTTR58.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Set Wet 100ml x 2 Perfumes at 268.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HM41BQDV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HM41BQDV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Samsung Galaxy Buds Core 3,399",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FDGVNSLH?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T14:54:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FDGVNSLH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FDGVNSLH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FDGVNSLH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
