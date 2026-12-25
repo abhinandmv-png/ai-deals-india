@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T12:05:49Z",
+  "updated_at": "2026-12-25T12:14:39Z",
   "deals": [
+    {
+      "title": ". Puma Men's Propel EL MU Running Shoe 1,639",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07V2BT78K?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T12:14:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07V2BT78K.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07V2BT78K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07V2BT78K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab : R3SET Japanese Marine Collagen Type-1 for Skin Glow at ₹274 + Coupon.",
       "price": 274,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F9YP86RW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F9YP86RW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Puma Men's Softride Victoride Running Shoe 1,799₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CKYSJM7K?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T10:54:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518520.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CKYSJM7K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CKYSJM7K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
