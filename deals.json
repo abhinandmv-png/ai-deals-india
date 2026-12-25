@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T16:00:18Z",
+  "updated_at": "2026-12-25T16:00:29Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 164 Reg: 210 Quaker Oats - 1 kg",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00QPS8BAW?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T16:00:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519618.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00QPS8BAW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00QPS8BAW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1632 Beurer PO 30 German Engineering Pulse Oximeter for Adults I Fingertip Oximeter for Blood Oxygen Saturation (SpO2) & Pulse Rate Monitoring | 4 Rotation Views | Painless Use | 3 Year Warranty",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BQN2RMJF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BQN2RMJF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1128",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CXPDQNBP?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T19:09:25Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518589.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CXPDQNBP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CXPDQNBP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
