@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T16:20:41Z",
+  "updated_at": "2026-12-25T16:59:44Z",
   "deals": [
+    {
+      "title": "Puma at 65% Off + 10%/20% Off Coupon : EPIC10 and PREMIUM10 99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "65% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HXQTCYJ4?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T16:59:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HXQTCYJ4.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HXQTCYJ4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HXQTCYJ4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bigmuscles Nutrition Clean Yeast Protein Isolate (1kg, Unflavoured) at Rs.1469",
       "price": 1469,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BNLJW3LG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BNLJW3LG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply 50% Coupon] AWG ALL WEATHER GEAR Hoodies for Men at Rs.499.",
-      "price": 499,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GD6ZGTT2?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T00:39:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518598.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GD6ZGTT2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GD6ZGTT2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
