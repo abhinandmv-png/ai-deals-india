@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T02:49:54Z",
+  "updated_at": "2026-12-25T03:19:19Z",
   "deals": [
+    {
+      "title": "Larah by Borosil Opalware Dinner Set, 35 Pcs @1524",
+      "price": 1524,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07THDMPSP?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T03:19:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519466.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07THDMPSP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07THDMPSP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Crompton Ozone Air Cooler 65L @6261",
       "price": 6261,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HKK6VKN3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HKK6VKN3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. Loottt fasttt💥💥💥 Loot : Premium Afghani Anjeer (1kg) – Only ₹439🤯 ✨Premium Quality Afghani Anjeer ✨1kg Pack of Dried Figs ✨Perfect for Daily Snacking & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
-      "price": 439,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HM41BQDV?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T15:09:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518423.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HM41BQDV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HM41BQDV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
