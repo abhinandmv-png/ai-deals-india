@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T09:34:26Z",
+  "updated_at": "2026-12-25T09:49:59Z",
   "deals": [
+    {
+      "title": "Myntra : Flat 70-77% Off On ONLY Women Clothing. Dresses : Shirts : Trousers : Jeans : Tshirts : Tops : @1499 Other colour costs more 🔥",
+      "price": 1499,
+      "original_price": 6517,
+      "category": "Fashion",
+      "badge": "77% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F48DQ4N9?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T09:49:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519526.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F48DQ4N9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F48DQ4N9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Larah by Borosil Moon Milky Way Dinner Set (21 Pcs) for ₹1,199 (Effectively) Apply ₹450 off Coupon + ₹50 off with HDFC, Axis & SBI Credit Card",
       "price": 1199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09F6SWGFT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09F6SWGFT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 699 Reg: 999 **Nobero Cap** (2 Colors available)",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GWQYGV8C?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T06:54:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518497.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GWQYGV8C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GWQYGV8C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
