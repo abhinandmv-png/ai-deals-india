@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T11:04:59Z",
+  "updated_at": "2026-12-25T11:19:31Z",
   "deals": [
+    {
+      "title": ". Bajaj Dry Iron DX 15 1000 Watts 625₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FP2YQWJL?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T11:19:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519555.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FP2YQWJL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FP2YQWJL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Flat 70-77% Off On ONLY Women Clothing. Dresses : Shirts : Trousers : Jeans : Tshirts : Tops : 299",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DSVQVF98.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DSVQVF98.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab FAST 🔥 263 + 3% Coupon 🔥 **Pintola 26g High Protein Dark Chocolate Oats 400g, No Refined Sugar, with Almonds, Raisins, Pumpkin & Chia Seeds, 9.6g Fibre, Rolled Oats for Weight management, Breakfast Cereals**",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CWH6TCDJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T09:09:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518511.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CWH6TCDJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CWH6TCDJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
