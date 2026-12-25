@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T08:34:35Z",
+  "updated_at": "2026-12-25T09:04:21Z",
   "deals": [
+    {
+      "title": "Tosaa Livmax Tri-ply Kadhai with Glass Lid 20 cm at 489/- Apply 335 coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B7XF6CDS?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T09:04:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0B7XF6CDS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B7XF6CDS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B7XF6CDS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "KAMILIANT by American Tourister Selva Trolley Bag Set of 3 at ₹5699",
       "price": 5699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00A328JQC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00A328JQC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 649 **Happy Cove Kitchen Container Set - Durable Containers for Kitchen Storage Set, BPA-Free, Stackable, Clear Organizers for Pantry, Fridge, and More | 5.5L | Set of 3 | Microwave Safe | Dishwasher Safe**",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F5P2KQ57?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T05:54:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518491.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F5P2KQ57.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F5P2KQ57.01.LZZZZZZZ.jpg"
       ]
     }
   ]
