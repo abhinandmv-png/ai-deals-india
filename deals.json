@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T09:19:20Z",
+  "updated_at": "2026-12-25T09:34:26Z",
   "deals": [
+    {
+      "title": "Larah by Borosil Moon Milky Way Dinner Set (21 Pcs) for ₹1,199 (Effectively) Apply ₹450 off Coupon + ₹50 off with HDFC, Axis & SBI Credit Card",
+      "price": 1199,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C73YCKFN?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T09:34:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519524.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C73YCKFN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C73YCKFN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Tata Grand Coffee 200g @284.",
       "price": 284,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GWQYGV8C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GWQYGV8C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 399 **HIT Anti Mosquito Racquet Rechargeable Insect Killer Bat with LED Light**",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07S5FBY3J?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T06:54:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518496.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07S5FBY3J.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07S5FBY3J.01.LZZZZZZZ.jpg"
       ]
     }
   ]
