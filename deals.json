@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T10:19:45Z",
+  "updated_at": "2026-12-25T10:19:56Z",
   "deals": [
+    {
+      "title": ". Red Tape Cotton Spandex Solid Chinos Men Comfortable Breathable 944",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BXLC57B1?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T10:19:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519537.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BXLC57B1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BXLC57B1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "281",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00JIRT9VM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00JIRT9VM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥️ 949 reg: 1499 BLUE TYGA Men's UPF 50+ UV Sun Protection Jacket – Lightweight, Breathable Polyester Summer Jacket with Extended Sleeves for Running, Trekking, Travel & Outdoor Activities",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C7MSSFS7?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T07:54:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518504.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C7MSSFS7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C7MSSFS7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
