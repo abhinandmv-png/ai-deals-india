@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T00:49:22Z",
+  "updated_at": "2026-12-25T01:04:14Z",
   "deals": [
+    {
+      "title": "VISKO Tools Kit With Carpenter's Apron, Tool Belt With 5 Pockets, Welding Hand Gloves at Rs. 1181.",
+      "price": 1181,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09R2JMNJ2?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T01:04:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519451.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09R2JMNJ2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09R2JMNJ2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Mini Jug for Philips Coffee maker at Rs.690.",
       "price": 690,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00JD8EA1U.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00JD8EA1U.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". French Connection 2 Hands Green Round Dial Stainless Steel Mesh Strap 1263",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DZ2Q486C?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T13:39:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DZ2Q486C.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DZ2Q486C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DZ2Q486C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
