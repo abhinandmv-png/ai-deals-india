@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T15:59:43Z",
+  "updated_at": "2026-12-25T16:00:00Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 318 Wayona Type C to Type C Fast Charging Cable 65W Braided USB C to C for iPhone 17/17 Air/17 Pro/17 Pro Max,iPhone 16, iPhone15 Series,Samsung Galaxy S25,S24,Flip, Fold,Macbook,OnePlus",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08WKFSN84?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T15:59:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B08WKFSN84.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08WKFSN84.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08WKFSN84.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Solimo Stainless Steel Insulated Flask 1000 ml 459₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FBJCZR6L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FBJCZR6L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Rare Rabbit Shirt 998 . Crompton T Lamp 10W (Pack Of 4) 327₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DPQMPBL4?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T17:39:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DPQMPBL4.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DPQMPBL4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DPQMPBL4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
