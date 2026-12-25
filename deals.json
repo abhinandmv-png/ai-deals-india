@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T05:34:19Z",
+  "updated_at": "2026-12-25T05:34:28Z",
   "deals": [
+    {
+      "title": "1496",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HN1XWCQ7?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T05:34:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519481.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HN1XWCQ7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HN1XWCQ7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Milton Water Jug 1900 ml @119.",
       "price": 119,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DTKJGZQF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DTKJGZQF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. 51% Off : The Man Company Anti Dandruff Shampoo (Pack of 2 x 100ml) at ₹278 Buy Max Qty | 100 ml @198 Grab 🔥 179",
-      "price": 198,
-      "original_price": 404,
-      "category": "Beauty",
-      "badge": "51% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B098NS6PVG?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T16:54:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518440.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B098NS6PVG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B098NS6PVG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
