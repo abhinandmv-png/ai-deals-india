@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T09:49:59Z",
+  "updated_at": "2026-12-25T10:19:24Z",
   "deals": [
+    {
+      "title": "246",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CM13J97X?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T10:19:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CM13J97X.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CM13J97X.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CM13J97X.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Flat 70-77% Off On ONLY Women Clothing. Dresses : Shirts : Trousers : Jeans : Tshirts : Tops : @1499 Other colour costs more 🔥",
       "price": 1499,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FPCJ25SR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FPCJ25SR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "934",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09F6SWGFT?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T07:17:14Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B09F6SWGFT.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09F6SWGFT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09F6SWGFT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
