@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T09:04:21Z",
+  "updated_at": "2026-12-25T09:04:27Z",
   "deals": [
+    {
+      "title": "Men’s Brief (Pack of 2) at ₹221",
+      "price": 221,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GPX7KL6K?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T09:04:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GPX7KL6K.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GPX7KL6K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GPX7KL6K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Tosaa Livmax Tri-ply Kadhai with Glass Lid 20 cm at 489/- Apply 335 coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DL3CH93D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DL3CH93D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "**GRAB** : Panasonic Automatic Electric Rice Cooker 20.2 Litres @16,512* Apply ₹250 Coupon + ₹882 Off With Kotak/Federal/Scapia CC",
-      "price": 16512,
-      "original_price": 882,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00A328JQC?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T06:13:33Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B00A328JQC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00A328JQC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00A328JQC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
