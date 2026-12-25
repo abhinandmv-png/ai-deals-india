@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T14:29:54Z",
+  "updated_at": "2026-12-25T14:45:18Z",
   "deals": [
+    {
+      "title": "3",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HFWRFHCC?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T14:45:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HFWRFHCC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HFWRFHCC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HFWRFHCC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". adidas Men's Breeze M Black1 Running Shoes 2071",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GYSTDF2B.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GYSTDF2B.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "78% Off - Upside Down Driving RC Car at ₹899 Average ₹1580+",
-      "price": 899,
-      "original_price": 1580,
-      "category": "Shopping",
-      "badge": "78% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FYWQ2152?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T14:58:39Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0FYWQ2152.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FYWQ2152.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FYWQ2152.01.LZZZZZZZ.jpg"
       ]
     }
   ]
