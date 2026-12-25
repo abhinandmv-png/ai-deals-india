@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T07:04:42Z",
+  "updated_at": "2026-12-25T07:04:55Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 460 Red: 799 Dr.Morepen GlucoOne Blood Glucose Monitor Model BG 03 with 25 Strips",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01GPLNIKG?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T07:04:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519498.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01GPLNIKG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01GPLNIKG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Kids Puzzle at Rs.92",
       "price": 92,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CKB9ZVQ6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CKB9ZVQ6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Trance Home Linen Signature Edition 100% Waterproof Mattress Protector At.611",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07SKN46XV?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T01:01:58Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B07SKN46XV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07SKN46XV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07SKN46XV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
