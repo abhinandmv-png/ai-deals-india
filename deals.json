@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T18:45:19Z",
+  "updated_at": "2026-12-25T18:59:45Z",
   "deals": [
+    {
+      "title": ". iPhone 16 69,949 With Bank Offer",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DGJ7TGDR?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T18:59:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DGJ7TGDR.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DGJ7TGDR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DGJ7TGDR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "720 Apply 40% Off Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CFF1XMT4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CFF1XMT4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lava A1 Josh 2027 Type-C with Dual Sim Keypad Mobile Phone at Rs.931.",
-      "price": 931,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HSNY9C9W?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T02:39:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518612.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HSNY9C9W.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HSNY9C9W.01.LZZZZZZZ.jpg"
       ]
     }
   ]
