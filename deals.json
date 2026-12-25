@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T04:04:17Z",
+  "updated_at": "2026-12-25T04:04:26Z",
   "deals": [
+    {
+      "title": "Upto 90% Off On Caprese Handbags 967",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00JJH0T6A?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T04:04:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519470.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00JJH0T6A.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00JJH0T6A.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 90% Off On Caprese Handbags 540",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FK33MZLZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FK33MZLZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. 81% off : Cread Craft Kitchen Apron At 97 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "81% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DR67GW52?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T15:39:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518429.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DR67GW52.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DR67GW52.01.LZZZZZZZ.jpg"
       ]
     }
   ]
