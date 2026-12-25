@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T10:19:56Z",
+  "updated_at": "2026-12-25T10:34:27Z",
   "deals": [
+    {
+      "title": ". Puma Men's Softride Clean V2 Shoes 2,184₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BSLHV98Q?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T10:34:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519538.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BSLHV98Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BSLHV98Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Red Tape Cotton Spandex Solid Chinos Men Comfortable Breathable 944",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08WH6MQQT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08WH6MQQT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥️ 730 Contour Plus Blood Glucose Monitor, Glucometer with 25 Free Test Strips | Accurate Diabetes Testing Kit.",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00JIRT9VM?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T07:54:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518505.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00JIRT9VM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00JIRT9VM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
