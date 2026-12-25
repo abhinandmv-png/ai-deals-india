@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T07:04:30Z",
+  "updated_at": "2026-12-25T07:04:42Z",
   "deals": [
+    {
+      "title": "Kids Puzzle at Rs.92",
+      "price": 92,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0093198UU?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T07:04:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0093198UU.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0093198UU.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0093198UU.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "399 Reg: 599 Solimo Glass Bottle with Airtight Cap (Transparent, 500 ml) - Set of 4",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07SKN46XV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07SKN46XV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Calvin Klein Automatic Watch at 7938 Calvin Klein Watch 4368 3822 Calvin Klein upto 65% off Apply 50% Off Coupon Fast",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "65% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HJ5YYV7Q?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T19:10:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HJ5YYV7Q.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HJ5YYV7Q.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HJ5YYV7Q.01.LZZZZZZZ.jpg"
       ]
     }
   ]
