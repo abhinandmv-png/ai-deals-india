@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T05:34:28Z",
+  "updated_at": "2026-12-25T05:49:20Z",
   "deals": [
+    {
+      "title": "Solimo Borosilicate Glass Lunch Boxe @499.",
+      "price": 499,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BX3VPJCW?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T05:49:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519482.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BX3VPJCW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BX3VPJCW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1496",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CR6CHN1W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CR6CHN1W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab fast 🔥 349 + 4% coupon 🔥 **Case-Magic 4-in-1 Multiport Type-C to Lightning Cable, Type-C to C Cable, USB-A to Lightning Cable, USB-A to C Cable| 65W/3A PD Fast Charging 480Mbps Data| for Mobile Tablet iPhone iPad La",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DTKJGZQF?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T17:09:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518442.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DTKJGZQF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DTKJGZQF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
