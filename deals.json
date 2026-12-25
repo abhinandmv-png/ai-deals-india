@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T07:19:22Z",
+  "updated_at": "2026-12-25T07:20:25Z",
   "deals": [
+    {
+      "title": "Lotus Botanicals Skin Brightening Day Cream 50g At.349",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08WB7RYVJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T07:20:24Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B08WB7RYVJ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08WB7RYVJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08WB7RYVJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 🤯 9199 Reg: 14999 27” FHD Monitor 120Hz",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CFFPLZXJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CFFPLZXJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab FAST 🔥 1970 ₹500 coupon+ cashback OTTOCAST Mini Pico 2026 Wireless CarPlay Adapter for iPhone & Android – Plug and Play WiFi 6 Bluetooth 5.4 Android Auto Adapter (Black)",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GX1MJBXV?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T02:54:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518479.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GX1MJBXV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GX1MJBXV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
