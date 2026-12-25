@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T01:19:20Z",
+  "updated_at": "2026-12-25T01:49:14Z",
   "deals": [
+    {
+      "title": "Beardo The Masculine Four- LSD,Mariner,Legend & GodFather Perfume for Men (20ml x 4) at Rs.344.",
+      "price": 344,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FLK7ZJDM?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T01:49:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519456.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FLK7ZJDM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FLK7ZJDM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Red Tape Sneakers for Men at Rs.1331.",
       "price": 1331,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HS4SRT6T.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HS4SRT6T.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. 86% off : BUYMZ Gold Ear Chain At 99 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "86% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DRV9YWGJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-19T14:38:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518417.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DRV9YWGJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DRV9YWGJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
