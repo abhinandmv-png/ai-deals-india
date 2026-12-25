@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T07:20:25Z",
+  "updated_at": "2026-12-25T07:34:58Z",
   "deals": [
+    {
+      "title": "Honeywell Air Purifier for Home & Office, 3-in-1, Pre, H13 HEPA, Activated Carbon, Removes 99.99% Pollutants, Allergens, Pet Dander, Smoke, Dust & Pollens - Air touch V1 @4998₹",
+      "price": 4998,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DB65HXZP?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T07:34:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519504.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DB65HXZP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DB65HXZP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lotus Botanicals Skin Brightening Day Cream 50g At.349",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H36RML5T.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H36RML5T.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bosch 7 kg 5 Star Front Load Fully-Automatic Washing Machine @ Rs,22,740 Apply 2250 Coupon + Bank Offer Using SBI Card",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CFFPLZXJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T03:43:29Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0CFFPLZXJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CFFPLZXJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CFFPLZXJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
