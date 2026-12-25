@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T07:49:22Z",
+  "updated_at": "2026-12-25T07:49:31Z",
   "deals": [
+    {
+      "title": "@663₹",
+      "price": 663,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07VNFP3C2?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T07:49:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519507.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07VNFP3C2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07VNFP3C2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@298₹",
       "price": 298,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DK3H3WD7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DK3H3WD7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 Adidas at 1086",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D6RPZ1W7?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T04:39:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518481.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D6RPZ1W7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D6RPZ1W7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
