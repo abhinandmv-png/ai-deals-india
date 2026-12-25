@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T13:44:41Z",
+  "updated_at": "2026-12-25T13:59:43Z",
   "deals": [
+    {
+      "title": ".. GRAB : Wildplay Chocolate Perfume (30ml) At 99 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DTJBRV99?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T13:59:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519590.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DTJBRV99.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DTJBRV99.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". 89% Off : Cread Craft Kitchen Apron At 57 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GHPNCMBL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GHPNCMBL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Milton Thermoware Water Bottle 500ml 232",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H4QFJ98D?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T14:24:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H4QFJ98D.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H4QFJ98D.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H4QFJ98D.01.LZZZZZZZ.jpg"
       ]
     }
   ]
