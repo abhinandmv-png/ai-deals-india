@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T14:29:45Z",
+  "updated_at": "2026-12-25T14:29:54Z",
   "deals": [
+    {
+      "title": ". adidas Men's Breeze M Black1 Running Shoes 2071",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00D3L58SW?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T14:29:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519599.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00D3L58SW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00D3L58SW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. GRAB : MIZUNA Sun Protection Arm Sleeves At 87 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FYWQ2152.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FYWQ2152.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "639 **Goodricke Khaass, Assam Long Leaf Black Tea with Sunehri Patti 1 kg, Strong Chai, Authentic Loose Leaf Blend**",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01LWQE1EJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T14:54:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518555.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01LWQE1EJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01LWQE1EJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
