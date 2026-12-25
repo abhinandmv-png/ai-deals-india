@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T17:14:44Z",
+  "updated_at": "2026-12-25T17:14:53Z",
   "deals": [
+    {
+      "title": ". PUMA Mens Tychonic Sneaker 1119",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CQRCM225?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T17:14:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CQRCM225.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CQRCM225.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CQRCM225.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Lakmé Eyeconic Sparkling 0.35G Cream Shimmering 119",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HWWMNZ16.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HWWMNZ16.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "SIBY Women's Tie Bow Sling Bag with Small Purse at Rs.599.",
-      "price": 599,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CKND7XZM?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T01:09:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518600.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CKND7XZM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CKND7XZM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
