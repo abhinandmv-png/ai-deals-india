@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T12:14:39Z",
+  "updated_at": "2026-12-25T12:14:50Z",
   "deals": [
+    {
+      "title": "@999₹",
+      "price": 999,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HG1839QL?tag=premiumde066c-21",
+      "posted_at": "2026-12-25T12:14:49Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519568.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HG1839QL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HG1839QL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Puma Men's Propel EL MU Running Shoe 1,639",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GKHJ25Y1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GKHJ25Y1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". TIMEX Analog Watch for Men Available in Multicolor Dial & Silver Stainless Steel 3,532₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F9YP86RW?tag=premiumde066c-21",
-      "posted_at": "2026-12-20T11:09:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518522.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F9YP86RW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F9YP86RW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
