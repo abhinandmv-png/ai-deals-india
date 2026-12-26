@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T04:25:45Z",
+  "updated_at": "2026-12-26T04:26:03Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 499 + 5% Coupon DR VAKU® 20W Charger Type C Adapter for 17/17 Air/17 Pro/17 Pro Max, 16/16 Plus/16 Pro/16 Pro Max/16e, 15/14/13/12/11 Series with PD 3.0 USB-C 20 Watt Fast Charging Adaptor-White",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08MW1DS89?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T04:26:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519667.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08MW1DS89.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08MW1DS89.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 392 Hit Flying Insect Killer - Mosquito & Fly Killer Spray (700Ml) | Instant Kill | Protection From Dengue & Malaria, Pack Of 1",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GPN9R146.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GPN9R146.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Stainless Steel Vacuum Flask, 1 Ltr at ₹579",
-      "price": 579,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0913GX9PW?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T04:54:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518634.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0913GX9PW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0913GX9PW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
