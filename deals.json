@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T01:40:40Z",
+  "updated_at": "2026-12-26T01:40:48Z",
   "deals": [
+    {
+      "title": "Ear Warmer Cover Headband at Rs.188.",
+      "price": 188,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B06XRBZLTH?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T01:40:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519651.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B06XRBZLTH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B06XRBZLTH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Frendo Metal Die-Cast SUV Toy Car at Rs.132.",
       "price": 132,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HFKCYBQV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HFKCYBQV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply 20% Coupon] MY ARMOR Memory Foam Pillow for Neck Pain at Rs.839.",
-      "price": 839,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CPPLNQRQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T03:40:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518621.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CPPLNQRQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CPPLNQRQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
