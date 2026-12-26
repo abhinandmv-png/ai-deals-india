@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T01:56:05Z",
+  "updated_at": "2026-12-26T02:50:39Z",
   "deals": [
+    {
+      "title": "Orient Electric Orbis Rechargeable Personal Fan @863",
+      "price": 863,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GQZGMNLC?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T02:50:38Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0GQZGMNLC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQZGMNLC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GQZGMNLC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "boAt Bassheads Wired in Ear Phones, at Rs.249.",
       "price": 249,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HLKYQY5Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HLKYQY5Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Treo By Milton Opalware Dinner Set Of 35 @1457",
-      "price": 1457,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H37215H7?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T04:24:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518628.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H37215H7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H37215H7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
