@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T11:11:00Z",
+  "updated_at": "2026-12-26T11:11:08Z",
   "deals": [
+    {
+      "title": "99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B079TQSV9S?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T11:11:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B079TQSV9S.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B079TQSV9S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B079TQSV9S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "149 reg: 299 Portronics iKonnect C Pro Type C to 3.5 mm Audio Jack Connector with DAC Headphone Converter Adapter Compatible with iPhone 15 Pro Max/15 Pro/15 Plus, Galaxy S23/S22/S21/S208 & Other Type C Phones",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07KJRWMF3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07KJRWMF3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pigeon by Stovekraft Inox Stainless Steel pressure cooker (5 Litre) at ₹1359",
-      "price": 1359,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07L5GZ8LH?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T08:54:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518688.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07L5GZ8LH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07L5GZ8LH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
