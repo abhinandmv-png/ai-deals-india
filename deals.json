@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T15:55:53Z",
+  "updated_at": "2026-12-26T15:56:00Z",
   "deals": [
+    {
+      "title": ". Puma No Logo Heather Men's Tee 449₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DN5RF4PF?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T15:56:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519772.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DN5RF4PF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DN5RF4PF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Lakmé 9to 5 Hya Beach Edit SPF Blush Weekend Flush Creamy 478₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07M8W8H7Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07M8W8H7Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "108",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FZKCBWSZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T15:09:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FZKCBWSZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FZKCBWSZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FZKCBWSZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
