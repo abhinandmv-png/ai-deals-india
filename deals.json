@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T10:25:48Z",
+  "updated_at": "2026-12-26T10:40:55Z",
   "deals": [
+    {
+      "title": ". French Connection Xylok Automatic Grey Dial Watch for Men 5,936₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G5Q1QSJZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T10:40:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0G5Q1QSJZ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G5Q1QSJZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G5Q1QSJZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Adidas Men's Running Sports Shoes Fluento M 1,600",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08GKP3L51.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08GKP3L51.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@37,990🔥🔥 Samsung 11 kg, AI Control, Super Speed, Wi-Fi, Hygiene Steam with Inbuilt Heater, Digital Inverter, Fully-Automatic Front Load Washing Machine (WW11CG604DLBTL, BLACK CAVIAR)",
-      "price": 37990,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CVQM77ZW?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T07:55:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518672.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CVQM77ZW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CVQM77ZW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
