@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T05:50:52Z",
+  "updated_at": "2026-12-26T05:55:44Z",
   "deals": [
+    {
+      "title": "Solimo Plastic Storage Jar & Container Set of 6 at Rs.255 💥 Link: Other Colours Selling at Rs.411",
+      "price": 255,
+      "original_price": 411,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CCVFR17C?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T05:55:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CCVFR17C.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CCVFR17C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CCVFR17C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Dabur Fem Handwash 1500ml @112.",
       "price": 112,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F2TW6TXP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F2TW6TXP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@849",
-      "price": 849,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BTSKSHNC?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T05:54:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518644.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BTSKSHNC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BTSKSHNC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
