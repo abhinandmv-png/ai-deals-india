@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T13:51:00Z",
+  "updated_at": "2026-12-26T13:55:53Z",
   "deals": [
+    {
+      "title": ". Acer Nano Pad Rechargeable Bluetooth Keyboard & Mouse Combo 799",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FFN61TFZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T13:55:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519749.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FFN61TFZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FFN61TFZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "TVS Racing Anti Matter Full Face Helmet @ Rs.1994",
       "price": 1994,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GFF7ZH2S.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GFF7ZH2S.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". RR Signature Raptor 1200mm BLDC Designer Ceiling Fan 3199",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FC2PZ39Z?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T11:09:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518717.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FC2PZ39Z.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FC2PZ39Z.01.LZZZZZZZ.jpg"
       ]
     }
   ]
