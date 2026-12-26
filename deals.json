@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T06:41:21Z",
+  "updated_at": "2026-12-26T07:10:48Z",
   "deals": [
+    {
+      "title": "Looooooot 🔥 Foldable 5-Step Ladder at ₹638 Check At your location",
+      "price": 638,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D1MMF994?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T07:10:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519692.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D1MMF994.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D1MMF994.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 541",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HPKFC6PH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HPKFC6PH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab🔥 635 Other colour costs more 🔥",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GZP7GWBF?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T06:10:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518648.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GZP7GWBF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GZP7GWBF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
