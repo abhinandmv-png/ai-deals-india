@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T14:11:07Z",
+  "updated_at": "2026-12-26T14:11:24Z",
   "deals": [
+    {
+      "title": "1545 Omron HN 289 (Black) Automatic Personal Digital Weight Machine With Large LCD Display and 4 Sensor Technology For Accurate Weight Measurement",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00HECU6M4?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T14:11:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519755.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00HECU6M4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00HECU6M4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Impulse Rucksack 80L Travel Bag 999₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CY9T1X2C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CY9T1X2C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Butterfly 750 Watts 4 Jar Mixer Grinder 900Ml Unbreakable Chopper 3244",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B096JW58MZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T12:09:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B096JW58MZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B096JW58MZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B096JW58MZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
