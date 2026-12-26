@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T08:56:07Z",
+  "updated_at": "2026-12-26T09:25:51Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 499 Reg: 799 OREI India to Europe (Schuko) Plug - Type E/F Europe Plug Adapter - 2 in 1 Universal Adapter for Europe, Perfect for Laptop, Camera, Charger - CE, RoHS - 2 Pack - Black - 5 Years Warranty",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B008Y8TF88?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T09:25:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519708.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B008Y8TF88.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B008Y8TF88.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Head & Shoulders Anti Dandruff Shampoo 1L @₹461",
       "price": 461,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DXTVLPDG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DXTVLPDG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Kids Watch at Rs.699",
-      "price": 699,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FJSF6HK4?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T07:09:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518663.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FJSF6HK4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FJSF6HK4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
