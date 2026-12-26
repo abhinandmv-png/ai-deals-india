@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T13:35:59Z",
+  "updated_at": "2026-12-26T13:51:00Z",
   "deals": [
+    {
+      "title": "TVS Racing Anti Matter Full Face Helmet @ Rs.1994",
+      "price": 1994,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F1MPPGCD?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T13:51:00Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0F1MPPGCD.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F1MPPGCD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F1MPPGCD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Frooti Mango Drink 600mlx6 (Gift Pack) @ Rs.130",
       "price": 130,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FC2PZ39Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FC2PZ39Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 186₹ Baby Dove Shampoo 400 ml, Mild No Tears Rich Moisture Baby Shampoo",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B071GWV52P?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T11:09:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518716.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B071GWV52P.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B071GWV52P.01.LZZZZZZZ.jpg"
       ]
     }
   ]
