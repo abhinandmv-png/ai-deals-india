@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T03:35:51Z",
+  "updated_at": "2026-12-26T03:37:09Z",
   "deals": [
+    {
+      "title": "Pigeon 3.3L Digital Air Fryer 1200W @2618",
+      "price": 2618,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FCBWN172?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T03:37:08Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0FCBWN172.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FCBWN172.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FCBWN172.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Kellogg's Millet Muesli 1kg @325",
       "price": 325,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07FNVB8WF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07FNVB8WF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot 🔥🔥 @455 Impakto Phoenix 2.0 Lightweight Cushioned Insocks Running Shoes for Men Other sizes costs more🔥",
-      "price": 455,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FSLCLKXC?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T04:54:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518632.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FSLCLKXC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FSLCLKXC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
