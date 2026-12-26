@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T04:40:49Z",
+  "updated_at": "2026-12-26T04:40:56Z",
   "deals": [
+    {
+      "title": "Hush Puppies Mens Shoes Loafer @1751. Size 7 & 9 :",
+      "price": 1751,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F1TVN86Y?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T04:40:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0F1TVN86Y.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F1TVN86Y.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F1TVN86Y.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Larah by Borosil Opalware Dinner Set 36Pcs @1559",
       "price": 1559,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09J14QVLW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09J14QVLW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Havells EPIC SIGNIA BLDC Ceiling Fan with Agentic AI Voice @3474.",
-      "price": 3474,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HMHTXZV8?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T05:25:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518639.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HMHTXZV8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HMHTXZV8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
