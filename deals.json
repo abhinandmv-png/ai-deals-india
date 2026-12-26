@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T07:10:48Z",
+  "updated_at": "2026-12-26T07:25:49Z",
   "deals": [
+    {
+      "title": ",195",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BXWQ5BZY?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T07:25:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519694.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BXWQ5BZY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BXWQ5BZY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Looooooot 🔥 Foldable 5-Step Ladder at ₹638 Check At your location",
       "price": 638,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CP7YG4JC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CP7YG4JC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Flat 70-77% Off On ONLY Women Clothing. Dresses : Shirts : Trousers : Jeans : Tshirts : Tops : Apply coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "77% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HPKFC6PH?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T06:25:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518652.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HPKFC6PH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HPKFC6PH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
