@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T12:56:00Z",
+  "updated_at": "2026-12-26T13:35:47Z",
   "deals": [
+    {
+      "title": "5-in-1 Dissolvable Magic Laundry Pods Detergent Capsules At.99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GNBWWW46?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T13:35:47Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0GNBWWW46.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GNBWWW46.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GNBWWW46.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Boldfit Sneakers for Men 649",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FFBCK5MB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FFBCK5MB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Ant Esports GW190 Racing Steering Wheel with Pedals 6,499₹",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CRDLKCMR?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T10:39:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CRDLKCMR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CRDLKCMR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CRDLKCMR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
