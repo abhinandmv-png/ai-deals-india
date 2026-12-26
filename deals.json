@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-25T19:00:00Z",
+  "updated_at": "2026-12-26T01:40:40Z",
   "deals": [
+    {
+      "title": "Frendo Metal Die-Cast SUV Toy Car at Rs.132.",
+      "price": 132,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FZC754KV?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T01:40:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FZC754KV.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FZC754KV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FZC754KV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "282",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CPPLNQRQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CPPLNQRQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Eveready Everflo Mini Rechargeable Emergency Fan, at Rs.871.",
-      "price": 871,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F2T6T82Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T03:40:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518620.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F2T6T82Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F2T6T82Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
