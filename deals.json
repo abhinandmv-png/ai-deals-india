@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T10:50:51Z",
+  "updated_at": "2026-12-26T10:55:54Z",
   "deals": [
+    {
+      "title": ". Preethi MiniBlend Blender, 2 Jars, 25000 RPM, Lump- Free Purees & Smoothies 2,086₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08L46ZKKZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T10:55:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519726.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08L46ZKKZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08L46ZKKZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Samsung 45W Type-C Super-Fast Charger with Cable @599.",
       "price": 599,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07L89PK8W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07L89PK8W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 1300 (Apply 5% coupon) **COFFEEZA Classico Aluminium Coffee Capsules, Intensity 6, Arabica Coffee, Nespresso Compatible, 3 Boxes of 10 Capsules (30 Total)**",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07KN6CL2T?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T08:24:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518679.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07KN6CL2T.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07KN6CL2T.01.LZZZZZZZ.jpg"
       ]
     }
   ]
