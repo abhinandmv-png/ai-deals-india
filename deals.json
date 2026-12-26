@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T01:55:57Z",
+  "updated_at": "2026-12-26T01:56:05Z",
   "deals": [
+    {
+      "title": "boAt Bassheads Wired in Ear Phones, at Rs.249.",
+      "price": 249,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DPXJJMXX?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T01:56:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519655.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DPXJJMXX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DPXJJMXX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Parachute Advansed Cocoa Repair Body Lotion at Rs.170.",
       "price": 170,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H37215H7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H37215H7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Philips 9-Watt LED Bulb (Pack of 4, White) at Rs. 275.",
-      "price": 275,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01303OKV8?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T04:09:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518626.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01303OKV8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01303OKV8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
