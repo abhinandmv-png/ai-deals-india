@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T03:37:09Z",
+  "updated_at": "2026-12-26T04:25:45Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 392 Hit Flying Insect Killer - Mosquito & Fly Killer Spray (700Ml) | Instant Kill | Protection From Dengue & Malaria, Pack Of 1",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07WH38Z6Z?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T04:25:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519666.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07WH38Z6Z.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07WH38Z6Z.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pigeon 3.3L Digital Air Fryer 1200W @2618",
       "price": 2618,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0913GX9PW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0913GX9PW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Puma Men Sneaker @1016",
-      "price": 1016,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07FNVB8WF?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T04:54:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B07FNVB8WF.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07FNVB8WF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07FNVB8WF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
