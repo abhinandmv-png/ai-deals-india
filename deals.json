@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T14:21:01Z",
+  "updated_at": "2026-12-26T14:25:52Z",
   "deals": [
+    {
+      "title": ".. 86% Off : Dish Drying Mat (40x30 cm) At 99 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "86% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GSGLGF46?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T14:25:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519758.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GSGLGF46.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GSGLGF46.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Odonil Air Freshener Room Spray - 440 ml Combo (Pack of 2, 220ml each) @ Rs.173",
       "price": 173,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BMVHSWYQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BMVHSWYQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "59 Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HK3HB3V7?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T12:39:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518729.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HK3HB3V7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HK3HB3V7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
