@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T07:25:49Z",
+  "updated_at": "2026-12-26T07:25:58Z",
   "deals": [
+    {
+      "title": "Dove Body Wash, 1L At Rs.284 Regular Rs.495",
+      "price": 284,
+      "original_price": 495,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BHTNWSZF?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T07:25:58Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519695.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BHTNWSZF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BHTNWSZF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ",195",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CXJBVSBZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CXJBVSBZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bajaj 10L Storage Water Heater @6555",
-      "price": 6555,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CP7YG4JC?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T06:32:48Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0CP7YG4JC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CP7YG4JC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CP7YG4JC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
