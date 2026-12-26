@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T05:55:44Z",
+  "updated_at": "2026-12-26T06:41:21Z",
   "deals": [
+    {
+      "title": "Grab 541",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DGGLZ2ZH?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T06:41:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519688.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DGGLZ2ZH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DGGLZ2ZH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Solimo Plastic Storage Jar & Container Set of 6 at Rs.255 💥 Link: Other Colours Selling at Rs.411",
       "price": 255,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GZP7GWBF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GZP7GWBF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "TrustBasket 5 Pcs Garden Tools @197.",
-      "price": 197,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F2TW6TXP?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T05:54:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F2TW6TXP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F2TW6TXP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F2TW6TXP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
