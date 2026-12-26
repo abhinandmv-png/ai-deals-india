@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T11:11:08Z",
+  "updated_at": "2026-12-26T11:25:51Z",
   "deals": [
+    {
+      "title": "23099 reg: 2999 Pigeon By Stovekraft ABS Plastic Acer Plus Induction Cooktop 1800 Watts With Feather Touch Control - Black",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0832W3B7Q?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T11:25:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519730.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0832W3B7Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0832W3B7Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "99",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FBLX5RFL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FBLX5RFL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 380 (Apply 10% coupon) **Amazon Brand - Vedaka Green Tea Honey & Lemon Flavor | 100 Bags | 150 g | Zero Calories | Rich in Antioxidants | No Artificial Colours & Preservatives**",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07KJRWMF3?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T08:55:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518691.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07KJRWMF3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07KJRWMF3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
