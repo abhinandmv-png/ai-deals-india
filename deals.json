@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T03:25:51Z",
+  "updated_at": "2026-12-26T03:25:59Z",
   "deals": [
+    {
+      "title": "@269",
+      "price": 269,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DZCY112K?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T03:25:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519660.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DZCY112K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DZCY112K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Milton cooker 73% off @ 900 Apply coupon",
       "price": 900,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FPRJLLNB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FPRJLLNB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Amazon Deal",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H8PLCDLD?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T04:24:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518630.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H8PLCDLD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H8PLCDLD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
