@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T07:40:48Z",
+  "updated_at": "2026-12-26T08:40:49Z",
   "deals": [
+    {
+      "title": "@324",
+      "price": 324,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C1JPLCWS?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T08:40:49Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519700.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C1JPLCWS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C1JPLCWS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab @859",
       "price": 859,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DFYLL8B5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DFYLL8B5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1498 **InstaCuppa Rechargeable Travel Milk Frother with 3 Speed Settings,4 Stainless Steel Whisks (Classic Froth,Egg Beater,Protein Mixer) Coffee Beater for Lattes & Cappuccino,Battery Powered,Black**",
-      "price": null,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B084DNNLFF?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T06:39:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518654.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B084DNNLFF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B084DNNLFF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
