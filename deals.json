@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T15:10:55Z",
+  "updated_at": "2026-12-26T15:25:53Z",
   "deals": [
+    {
+      "title": "Myntra : Flat 70-75% Off On Skechers Tshirts. FAAASSSTTT 🔥 634₹ WROGN Men's Sneakers | Knit Upper Design | Lace-up Closure",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "75% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GVF3NSQK?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T15:25:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GVF3NSQK.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GVF3NSQK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GVF3NSQK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. GRAB : SS 304 Geyser Connection Pipe At 94 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HW31149Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HW31149Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. 80% Off : Anjeer Loot 1KG at 379 Max 2 Qty :",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "80% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HWLCV9TG?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T14:40:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518741.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HWLCV9TG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HWLCV9TG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
