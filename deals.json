@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T16:26:08Z",
+  "updated_at": "2026-12-26T16:40:56Z",
   "deals": [
+    {
+      "title": ". Lee Cooper Multifunction Blue Square Dial Men's Watch 4,978₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DJM5KZFS?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T16:40:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519782.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DJM5KZFS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DJM5KZFS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 282 Reg: 499 True Elements Wholegrain Premium Quinoa 1kg - High Fibre Supergrain",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B06XSFGDK6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B06XSFGDK6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Presto! Disinfectant Toilet Cleaner, Original | 2 Litre At.299",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07KT852PD?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T15:33:11Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B07KT852PD.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07KT852PD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07KT852PD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
