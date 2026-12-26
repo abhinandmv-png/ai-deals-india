@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T11:40:49Z",
+  "updated_at": "2026-12-26T11:55:52Z",
   "deals": [
+    {
+      "title": ". Giordano Analog Watch for Men 2,477₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G4CH9XY9?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T11:55:52Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519734.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G4CH9XY9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G4CH9XY9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 64% Off On Adidas Originals Sneakers. . Solimo Plastic Storage Containers Set Of 12 (250ml Each) 289₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GYJQLY6Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GYJQLY6Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "326",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GV51TCSC?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T09:02:43Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0GV51TCSC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GV51TCSC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GV51TCSC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
