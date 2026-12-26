@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T16:10:58Z",
+  "updated_at": "2026-12-26T16:25:58Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 291 + 2% Coupon 💥️ Gecko Digital tds Meter for water testing | PPM Tester for Drinking Water, RO, Aquarium, Hydroponics | Water Hardness Level Checker | Total Dissolved Solids meter",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H3DXQ527?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T16:25:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519778.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H3DXQ527.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H3DXQ527.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pack of 2 at 229 Presto! Bathroom Cleaner | Floral | 2 Litre | 1 L X 2 Packs",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01MXSIAB8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01MXSIAB8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Mr Muscle Kitchen Cleaner - 450 ml At.198",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B011972YC4?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T15:32:55Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B011972YC4.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B011972YC4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B011972YC4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
