@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T01:40:48Z",
+  "updated_at": "2026-12-26T01:55:41Z",
   "deals": [
+    {
+      "title": "Goldmedal Voltup Universal Travel Adapter at Rs.877.",
+      "price": 877,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FPWPBSR7?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T01:55:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519652.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FPWPBSR7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FPWPBSR7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Ear Warmer Cover Headband at Rs.188.",
       "price": 188,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HLZYFXJB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HLZYFXJB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Livon Keratin Shampoo 1L @299",
-      "price": 299,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HFKCYBQV?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T03:54:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HFKCYBQV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HFKCYBQV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HFKCYBQV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
