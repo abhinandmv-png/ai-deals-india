@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T11:25:51Z",
+  "updated_at": "2026-12-26T11:40:49Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 64% Off On Adidas Originals Sneakers. . Solimo Plastic Storage Containers Set Of 12 (250ml Each) 289₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "64% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07P6VW9GQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-26T11:40:49Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07P6VW9GQ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07P6VW9GQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07P6VW9GQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "23099 reg: 2999 Pigeon By Stovekraft ABS Plastic Acer Plus Induction Cooktop 1800 Watts With Feather Touch Control - Black",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GV51TCSC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GV51TCSC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Havells 25L Storage Water Heater (Geyser) @7114* **Apply 20% Off Coupon** :",
-      "price": 7114,
-      "original_price": 8892,
-      "category": "Home",
-      "badge": "20% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FBLX5RFL?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T08:58:53Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0FBLX5RFL.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FBLX5RFL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FBLX5RFL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
