@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T04:56:26Z",
+  "updated_at": "2026-12-27T04:56:39Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 83% Off On Wildcraft Clothing. Men : Women : Puma Men Reeping XT Sneaker @1092",
+      "price": 1092,
+      "original_price": 6424,
+      "category": "Fashion",
+      "badge": "83% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07FNVB8WF?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T04:56:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519850.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07FNVB8WF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07FNVB8WF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loottt fasttt💥💥💥 Loot : Premium Afghani Anjeer (1kg) – Only ₹398🤯 ✨Premium Quality Afghani Anjeer ✨1kg Pack of Dried Figs ✨Perfect for Daily Snacking & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
       "price": 398,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B53ZVCWX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B53ZVCWX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "MRP Error 🔥 145 **Yardley London English Rose Perfumed Beauty Talc | For Fragrant Glow|100g**",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00G4UBY9Q?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T17:54:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518778.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00G4UBY9Q.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00G4UBY9Q.01.LZZZZZZZ.jpg"
       ]
     }
   ]
