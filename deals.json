@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T00:41:02Z",
+  "updated_at": "2026-12-27T01:11:30Z",
   "deals": [
+    {
+      "title": "Beardo Blue Curse & Sea Borne Perfume for Men - 50ml each (Pack of 2) at Rs.456.",
+      "price": 456,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HG29KQD4?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T01:11:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519825.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HG29KQD4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HG29KQD4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "FYLTR Men's Cotton Khaki Trousers at Rs.299.",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B06Y575GXS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B06Y575GXS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "991 **Ariel Power Gel Liquid Detergent for Front Load – 6kg | Removes 100 Dried Stains in 1 Wash | Faster Dissolving | Long-Lasting Fragrance | Color Protection | At the price of Powders**",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D6MS9DG9?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T16:25:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518760.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D6MS9DG9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D6MS9DG9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
