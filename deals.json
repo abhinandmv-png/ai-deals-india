@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T15:56:27Z",
+  "updated_at": "2026-12-27T16:11:17Z",
   "deals": [
+    {
+      "title": "Grab 🔥 Scotch-Brite Bathroom Floor Wiper | Long Wiper with 30 cm TPE Blade | Streak-Free Floor Cleaning and Drying, Lightweight, for Indoor and Outdoor Use",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00NBM3IE4?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T16:11:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519938.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00NBM3IE4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00NBM3IE4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 499 + 5% coupon True Elements No Added Sugar Muesli 1kg - High Fibre & Protein",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CTMWCPZW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CTMWCPZW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "MILTON Oscar 1000 Water Bottle 1 Litre each, set of 6 at 350/",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FLPT5LJ1?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T06:39:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518868.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FLPT5LJ1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FLPT5LJ1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
