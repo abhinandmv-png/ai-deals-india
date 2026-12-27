@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T16:11:17Z",
+  "updated_at": "2026-12-27T16:11:33Z",
   "deals": [
+    {
+      "title": "Grab 🔥 750 SOULWIT Sweat Proof Silicone Ear Cover for AirPods Max, Comfortable Fit for Gym Exercise, Easy to Clean, No Sound Quality Loss - Greenv",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BS8MGS81?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T16:11:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519939.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BS8MGS81.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BS8MGS81.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 Scotch-Brite Bathroom Floor Wiper | Long Wiper with 30 cm TPE Blade | Streak-Free Floor Cleaning and Drying, Lightweight, for Indoor and Outdoor Use",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GQHC62DG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GQHC62DG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Colors Queen Flawless Makeup Cover Foundation @89",
-      "price": 89,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CTMWCPZW?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T06:54:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CTMWCPZW.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CTMWCPZW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CTMWCPZW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
