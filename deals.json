@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T10:41:10Z",
+  "updated_at": "2026-12-27T10:41:26Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 410 Reg: 699 Grab FAST 💥️ 199 Reg: 299 STRIFF UltraMount Bike Mobile Holder with Push Button Release, Adjustable Height, 360° Rotation, One-Hand Lock, Anti-Shake Secure Handlebar Mount for Motorcycle, Bicycl",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FJ739KGZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T10:41:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519902.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FJ739KGZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FJ739KGZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 1814 Reg: 2999 HIKVISION DS-1ADOT-IPECO Super ECO LED Mini Night Vision Bullet Camera (2MP, 2PC)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B099QT9GJP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B099QT9GJP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Parachute Advansed 30 days Pro hair Growth Serum at Rs.199.",
-      "price": 199,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FTZ1LRDV?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T01:40:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FTZ1LRDV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FTZ1LRDV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FTZ1LRDV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
