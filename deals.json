@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T15:11:15Z",
+  "updated_at": "2026-12-27T15:11:31Z",
   "deals": [
+    {
+      "title": "Fast 🔥 749 + 5% Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FMDKQMCS?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T15:11:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519925.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FMDKQMCS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FMDKQMCS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot : Premium Chia Seeds (1kg) – Only ₹299🤯 ✨Premium Quality Chia Seeds ✨Rich in Fiber & Plant-Based Nutrition ✨Perfect for Smoothies, Drinks & Daily Use Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HGQS1PD6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HGQS1PD6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "352",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D7H3Q9LZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T05:33:15Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0D7H3Q9LZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D7H3Q9LZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D7H3Q9LZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
