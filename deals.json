@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T16:41:14Z",
+  "updated_at": "2026-12-27T16:41:25Z",
   "deals": [
+    {
+      "title": "GRAB : VISBY Wooden Money Bank At 99 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H2YCXLQ2?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T16:41:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H2YCXLQ2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H2YCXLQ2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H2YCXLQ2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "76% Off : JITRUVA Kitchen Knife Set (3 Pcs) At 142 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08HZT5HVB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08HZT5HVB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Havells Ceiling Fan at Rs.2399 Apply 20% Coupon",
-      "price": 2399,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GGRMXMYP?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T07:55:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GGRMXMYP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GGRMXMYP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GGRMXMYP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
