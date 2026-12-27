@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T02:11:12Z",
+  "updated_at": "2026-12-27T02:11:20Z",
   "deals": [
+    {
+      "title": "Amazon Basics Bluetooth-Enabled Extendable Selfie Stick/Tripod with Wireless Remote, at Rs.202.",
+      "price": 202,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C2YJ4W12?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T02:11:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519828.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C2YJ4W12.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C2YJ4W12.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[ Apply 2% Coupon] Lifelong Men's Raincoat Set at Rs.570.",
       "price": 570,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HF1S2KWY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HF1S2KWY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "LGrab FAST 🔥 899 **InstaCuppa Milk Frother for Coffee - Handheld Battery-Operated Electric Milk and Coffee Frother, Stainless Steel Whisk and Stand, Portable Foam Maker for Coffee, Cappuccino, Lattes, and Egg Beaters**",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0763K5HLQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T16:54:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518763.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0763K5HLQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0763K5HLQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
