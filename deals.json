@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T02:56:08Z",
+  "updated_at": "2026-12-27T03:26:16Z",
   "deals": [
+    {
+      "title": "Tata Coffee Gold Original, 50g Jar @145",
+      "price": 145,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09P8VB1QC?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T03:26:15Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09P8VB1QC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09P8VB1QC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09P8VB1QC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "HOMLY Twist Portable Cordless Blender at 1048/- Apply coupon 659",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GF2FPD7T.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GF2FPD7T.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. 81% Off : Jagannath Wooden Key Holder At 94 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "81% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HSYHY5G3?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T17:09:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518768.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HSYHY5G3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HSYHY5G3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
