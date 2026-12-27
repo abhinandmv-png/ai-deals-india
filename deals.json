@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T18:26:22Z",
+  "updated_at": "2026-12-27T18:26:30Z",
   "deals": [
+    {
+      "title": "Grab 🔥 279 + 5% coupon 🔥 Floor Wiper with Long Handle, 50 cm Wide Silicone Floor Squeegee with 180 Degree Rotating Head, Adjustable 110 cm Handle for Bathroom and Home Cleaning, Floor Squeegee Wiper",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HN52T31P?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T18:26:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519955.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HN52T31P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HN52T31P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 663 Prestige 1.5L PKOSS Stainless Steel Electric Kettle",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H9SB84R1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H9SB84R1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "419 Ketofy Zero Sugar (2x400g) |Stevia and Monk Fruit |No Maltodextrin, No Aspartame |No Bitter Aftertaste |Sugar Free |Tastes Just Like Sugar |Ultra Low GI Keto Sweetener | Natural Sweetener",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07N41FLH6?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T09:55:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518919.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07N41FLH6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07N41FLH6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
