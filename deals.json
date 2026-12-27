@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T16:41:25Z",
+  "updated_at": "2026-12-27T16:41:33Z",
   "deals": [
+    {
+      "title": "72% Off : HEMSHAIL Door Bottom Seal (2 Pcs) At 69 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "72% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GTHX1M39?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T16:41:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519945.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GTHX1M39.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GTHX1M39.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB : VISBY Wooden Money Bank At 99 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GWZXVTKN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GWZXVTKN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Symbol Women Paper Bag Trousers @219.",
-      "price": 219,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08HZT5HVB?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T08:18:20Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B08HZT5HVB.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08HZT5HVB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08HZT5HVB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
