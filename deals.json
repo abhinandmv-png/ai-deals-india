@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T03:41:02Z",
+  "updated_at": "2026-12-27T03:56:05Z",
   "deals": [
+    {
+      "title": "Mini Fridge Single Door at Rs.5036.",
+      "price": 5036,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DSWJW3H2?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T03:56:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519838.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DSWJW3H2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DSWJW3H2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Kesh Art Hair Growth Serum,50 ml at Rs.519.",
       "price": 519,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DY7GCNTX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DY7GCNTX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "5L at 579 **Amazon Brand - Presto! Dishwash Gel | Lemon | 5 L Refill Value Pack | Dishwash Liquid | Cuts Through Grease | Safe On Hands**",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FDX1Z8CB?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T17:24:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518770.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FDX1Z8CB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FDX1Z8CB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
