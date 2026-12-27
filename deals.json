@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T08:26:06Z",
+  "updated_at": "2026-12-27T08:26:16Z",
   "deals": [
+    {
+      "title": "@721",
+      "price": 721,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01LYLJ99X?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T08:26:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519884.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01LYLJ99X.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01LYLJ99X.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Men Shirt at ₹169 All Size Available",
       "price": 169,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DLW33WJW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DLW33WJW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Giordano Analog Watch and Wallet for Men & Boys at Rs.1,999.",
-      "price": 1999,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CY2VQ7PQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T00:54:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518813.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CY2VQ7PQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CY2VQ7PQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
