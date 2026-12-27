@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T16:11:53Z",
+  "updated_at": "2026-12-27T16:26:14Z",
   "deals": [
+    {
+      "title": "Grab FAST 🔥 Pack of 2 at 198",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DNWG6KXJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T16:26:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519942.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DNWG6KXJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DNWG6KXJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 307 Reg: 599 Herbal Essences Moroccan Argan oil Shampoo for Frizz Free, Soft Hair. With Argan Oil for Hair. Paraben Free , 400 ml",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D22GK2VH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D22GK2VH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Borosil Stainless Steel Lunch Box with Bag @499",
-      "price": 499,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BXJW1HGB?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T07:10:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518879.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BXJW1HGB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BXJW1HGB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
