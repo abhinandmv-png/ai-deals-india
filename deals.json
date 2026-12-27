@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T08:51:06Z",
+  "updated_at": "2026-12-27T09:56:10Z",
   "deals": [
+    {
+      "title": "280ml costs less than 190ml Milton Minimate 300 Thermosteel Water Bottle, 280ml @353",
+      "price": 353,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FHFZDT4M?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T09:56:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519891.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FHFZDT4M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FHFZDT4M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "MILTON Big Candy Tiffin Lunch Box Rs. 140",
       "price": 140,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H7B4JSLD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H7B4JSLD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Wipro 6W Alpha Downlight for Junction Box,pack of 4 at Rs.462.",
-      "price": 462,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CVTSK4S8?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T01:24:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518815.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CVTSK4S8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CVTSK4S8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
