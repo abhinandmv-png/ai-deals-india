@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-26T19:25:57Z",
+  "updated_at": "2026-12-27T00:41:02Z",
   "deals": [
+    {
+      "title": "FYLTR Men's Cotton Khaki Trousers at Rs.299.",
+      "price": 299,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DQ7NXG35?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T00:41:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519821.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DQ7NXG35.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DQ7NXG35.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Head & Shoulders , Anti Dandruff Shampoo 340ml 205₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D6MS9DG9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D6MS9DG9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 999 **Lagom Omani Seedless Dates 1 kg | Premium Pitted Khajoor from Oman | Soft, Naturally Sweet & Convenient | No Added Sugar, No Preservatives | Vegan, Gluten Free, Non-GMO**",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B099WFJZR1?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T16:24:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518759.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B099WFJZR1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B099WFJZR1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
