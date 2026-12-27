@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T15:51:09Z",
+  "updated_at": "2026-12-27T15:51:15Z",
   "deals": [
+    {
+      "title": "145",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HD6WSL3Z?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T15:51:15Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0HD6WSL3Z.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HD6WSL3Z.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HD6WSL3Z.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "EVEREADY 12W Emergency Inverter LED Bulb At.200",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07F5R4GVW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07F5R4GVW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "USB Hub at Rs.149",
-      "price": 149,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DHZBTM3R?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T05:54:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DHZBTM3R.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DHZBTM3R.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DHZBTM3R.01.LZZZZZZZ.jpg"
       ]
     }
   ]
