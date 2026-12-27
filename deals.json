@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T06:51:14Z",
+  "updated_at": "2026-12-27T06:56:05Z",
   "deals": [
+    {
+      "title": "Eitheo Indoor Hanging Table Tennis Set for Kids @145",
+      "price": 145,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D5QQL1K2?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T06:56:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D5QQL1K2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D5QQL1K2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D5QQL1K2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "199",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CLJW9PC4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CLJW9PC4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Milton Pro Kitchen Jewel Set at 1555.",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CGXB5ZDP?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T18:59:02Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0CGXB5ZDP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CGXB5ZDP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CGXB5ZDP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
