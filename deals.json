@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T16:41:33Z",
+  "updated_at": "2026-12-27T16:41:41Z",
   "deals": [
+    {
+      "title": "96% Off : VEPROIX Mini USB Night Light At 26 👉",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "96% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HN1VNMQC?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T16:41:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HN1VNMQC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HN1VNMQC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HN1VNMQC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "72% Off : HEMSHAIL Door Bottom Seal (2 Pcs) At 69 👉",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HG97GN9R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HG97GN9R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "WROGN Men's Lenticular Sliders @381.",
-      "price": 381,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GWZXVTKN?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T08:18:27Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0GWZXVTKN.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GWZXVTKN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GWZXVTKN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
