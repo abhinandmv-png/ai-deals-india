@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-27T06:41:19Z",
+  "updated_at": "2026-12-27T06:51:14Z",
   "deals": [
+    {
+      "title": "199",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BMV1DGJN?tag=premiumde066c-21",
+      "posted_at": "2026-12-27T06:51:13Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0BMV1DGJN.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BMV1DGJN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BMV1DGJN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loottt fasttt💥💥💥 Loot : 5-in-1 Dissolvable Magic Laundry Pods (15 Pack) – Only ₹99🤯 ✨15 Packs Designed for Up to 60 Washes ✨Suitable for Top & Front Load Machines ✨Tough Stain Fighter with Floral Aroma Buy Now👇🏻 🛒 BUY FA",
       "price": 99,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CGXB5ZDP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CGXB5ZDP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "49",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CMCW69WH?tag=premiumde066c-21",
-      "posted_at": "2026-12-21T18:39:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CMCW69WH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CMCW69WH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CMCW69WH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
