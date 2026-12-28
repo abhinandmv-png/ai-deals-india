@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T09:56:34Z",
+  "updated_at": "2026-12-28T09:56:43Z",
   "deals": [
+    {
+      "title": "SOULWIT Cooling Earpads for Bose 700(NC700) Headphones - Black @1500",
+      "price": 1500,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BWN4DKGS?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T09:56:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520111.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BWN4DKGS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BWN4DKGS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "SOULWIT Earpads for Bose (OE2/SoundLink/OE Wireless) ON-EAR Headphones @950",
       "price": 950,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C2ZGJ6KS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C2ZGJ6KS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 160 (Apply Coupon) **Ambrane Unbreakable 60W Fast Charging 1.5M Braided Type C to Type C Cable for Smartphones, Tablets, Laptops & Other Type C Devices, PD Technology, 480Mbps Data Sync (RCTT15, Black)**",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B082LSVT4B?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T18:31:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519029.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B082LSVT4B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B082LSVT4B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
