@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T10:57:21Z",
+  "updated_at": "2026-12-28T11:11:30Z",
   "deals": [
+    {
+      "title": ". Grab 💥💥💥 1,999₹ VIP Bastion Cabin Polycarbonate Hard Case 8-Wheel Trolley Bag, Sky Blue",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HCC2CHYH?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T11:11:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520130.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HCC2CHYH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HCC2CHYH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". amazon basics 10000mAh 20W Fast Charging Power Bank 850₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00ZYLMQH0.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00ZYLMQH0.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Dabur Almond Hair Oil - 650 ml at Rs.223.",
-      "price": 223,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D66P1Y13?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T01:17:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519052.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D66P1Y13.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D66P1Y13.01.LZZZZZZZ.jpg"
       ]
     }
   ]
