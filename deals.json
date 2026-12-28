@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T15:11:31Z",
+  "updated_at": "2026-12-28T15:26:31Z",
   "deals": [
+    {
+      "title": ". Lenovo IdeaPad Slim 5 OLED Ultra 9 (16 GB/512 GB SSD) IdeaPad Slim 5 Laptop 1,04,990 18,000 off with ICICI Credit Card 189",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G52LM86X?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T15:26:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0G52LM86X.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G52LM86X.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G52LM86X.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "125",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09N1QN565.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09N1QN565.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Kids Adventure Car Race Track with 4 Rescue Vehicles at ₹899 + Coupon Average ₹1300+",
-      "price": 899,
-      "original_price": 1300,
-      "category": "Toys",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B097ZQY31L?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T07:14:30Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B097ZQY31L.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B097ZQY31L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B097ZQY31L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
