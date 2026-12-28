@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T14:58:40Z",
+  "updated_at": "2026-12-28T14:58:50Z",
   "deals": [
+    {
+      "title": "LOOOT Deal 🔥 96 Reg: 190 **Sunfeast Dark Fantasy Yumfills Whoopie Pie, Chocolate Chip,242 g**",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B06WGM2HK2?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T14:58:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520196.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B06WGM2HK2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B06WGM2HK2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "LOOT Deal 💥️ 350 reg: 699 Cutting EDGE 750ml Borosilicate Glass Water Bottle (Red Sleeve, Set of 2)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DH8C24SS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DH8C24SS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AJIO : Upto 75% Off On DNMX Clothing. Men : Jeans : Shirts : Sweaters : Sweatshirt : Jackets : More : Women : Sweaters : Top : Shirts : Jeans : More : Looooooot 🔥 261",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "75% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G6YVSXM8?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T05:34:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519100.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G6YVSXM8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G6YVSXM8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
