@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T14:59:16Z",
+  "updated_at": "2026-12-28T14:59:26Z",
   "deals": [
+    {
+      "title": "Grab 🔥 299 **Continental Speciale Instant Coffee **",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D3L9GP1H?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T14:59:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D3L9GP1H.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D3L9GP1H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D3L9GP1H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 179 + 5% Coupon 🔥 **Ambrane 2 in 1 OTG Adapter | Type-C**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09691GYRQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09691GYRQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "GRAB : Bella Vita Luxury Men's Perfume Gift Set (20 ml x 4) at Rs.449 💥 Link:",
-      "price": 449,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09231NL5H?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T07:03:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09231NL5H.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09231NL5H.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09231NL5H.01.LZZZZZZZ.jpg"
       ]
     }
   ]
