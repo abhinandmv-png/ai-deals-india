@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T14:41:38Z",
+  "updated_at": "2026-12-28T14:51:40Z",
   "deals": [
+    {
+      "title": "Bigmuscles Nutrition Creatine Monohydrate [83 Servings, Unflavoured] at Rs.649",
+      "price": 649,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GPM1V9C5?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T14:51:39Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0GPM1V9C5.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GPM1V9C5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GPM1V9C5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Larah by BOROSIL 200 ml Opalware Kulhad Cup Set of 6 315₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D181N2XW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D181N2XW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Intex Kiddie Floats @283. • Regular Price 472₹",
-      "price": 283,
-      "original_price": null,
-      "category": "Toys",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01N4WTXKU?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T05:02:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B01N4WTXKU.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01N4WTXKU.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01N4WTXKU.01.LZZZZZZZ.jpg"
       ]
     }
   ]
