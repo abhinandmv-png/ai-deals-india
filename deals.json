@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T09:11:40Z",
+  "updated_at": "2026-12-28T09:41:31Z",
   "deals": [
+    {
+      "title": "MILTON Marine Stainless Steel Bottle, 880ml @193.",
+      "price": 193,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FGXJQ9KF?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T09:41:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FGXJQ9KF.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FGXJQ9KF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FGXJQ9KF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "2999 InstaCuppa Portable Blender for Smoothies & Juices,Mixer Juicer that Crushes Ice,Electric Shaker USB Rechargeable Battery with 4000 mAh 230 Watts Motor,500 ML Juice Maker,Black",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FPXKMT65.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FPXKMT65.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 329 **Digital Weighing Scale for Kitchen | Electronic Weighing Scale With Back light LCD Display and high precision sensors | Range of 1g-10 kg (Black)**",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CQ8JVK2D?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T17:47:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519019.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CQ8JVK2D.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CQ8JVK2D.01.LZZZZZZZ.jpg"
       ]
     }
   ]
