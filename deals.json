@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T14:11:40Z",
+  "updated_at": "2026-12-28T14:21:29Z",
   "deals": [
+    {
+      "title": "Gesto 5 Meter Warm White LED Rope Strip Light Rs. 275",
+      "price": 275,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HFP8R37K?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T14:21:28Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0HFP8R37K.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HFP8R37K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HFP8R37K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "40",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F7XPTCDV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F7XPTCDV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot 🔥 MANQ Men's Casual Blazer @999.",
-      "price": 999,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08RZ7K77S?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T04:31:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519085.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08RZ7K77S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08RZ7K77S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
