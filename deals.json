@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T15:51:14Z",
+  "updated_at": "2026-12-28T16:06:03Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 545 Vilvah Goat Milk Shampoo | with Ceramides for Dry & Frizzy Hair | Nourishing Natural Shampoo that Strengthens, Smoothens & Adds Shine | Sulphate-Free Hair Cleanser for Men & Women | 250ml",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09QYS6XXS?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T16:06:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520212.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09QYS6XXS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09QYS6XXS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Grab 🔥 1,339₹ Aristocrat Altitude 8-Wheel Cabin Size Hard Case Trolley Bag",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G49GV4HC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G49GV4HC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Logitech PRO X2 SUPERSTRIKE Lightspeed Wireless Gaming Mouse Deal Price ₹15596 Coupon ₹3,889",
-      "price": 15596,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GBRGLPMP?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T07:45:17Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519120.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GBRGLPMP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GBRGLPMP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
