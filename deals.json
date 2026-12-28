@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T06:12:19Z",
+  "updated_at": "2026-12-28T06:26:28Z",
   "deals": [
+    {
+      "title": "@10,999🔥🔥",
+      "price": 10999,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BBW22L41?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T06:26:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520042.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BBW22L41.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BBW22L41.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Mouse ₹89",
       "price": 89,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CWR9HK6X.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CWR9HK6X.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Reebok Men's Jk Lastmile Running Shoe 1,448₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08TMHLTYW?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T13:34:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518975.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08TMHLTYW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08TMHLTYW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
