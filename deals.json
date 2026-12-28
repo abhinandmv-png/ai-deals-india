@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T08:41:28Z",
+  "updated_at": "2026-12-28T08:41:36Z",
   "deals": [
+    {
+      "title": "@852 SNAPPSY Fruit Bowl for Kitchen Counter Serving Bowl with Metal Rack for Cake Dessert 3 Tier Gold Shelf",
+      "price": 852,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GF7WBZ6S?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T08:41:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520090.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GF7WBZ6S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GF7WBZ6S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@519",
       "price": 519,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D33H9FFH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D33H9FFH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 275 (Coupon) Reg: 499 **Kitchen Knife Set 3 Pieces High Carbon Stainless Steel Chef, Cleaver & Utility Knives with Non-Slip Handles and Blade Covers for Vegetable, Fruit, Meat Cutting**",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HJRDY8LV?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T17:04:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519011.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HJRDY8LV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HJRDY8LV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
