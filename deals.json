@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T14:21:29Z",
+  "updated_at": "2026-12-28T14:26:30Z",
   "deals": [
+    {
+      "title": "249 Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HSSHKXNS?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T14:26:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HSSHKXNS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HSSHKXNS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HSSHKXNS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Gesto 5 Meter Warm White LED Rope Strip Light Rs. 275",
       "price": 275,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FCCBLXQV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FCCBLXQV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "281",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F7XPTCDV?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T04:46:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F7XPTCDV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F7XPTCDV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F7XPTCDV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
