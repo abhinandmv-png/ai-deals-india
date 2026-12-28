@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T14:51:40Z",
+  "updated_at": "2026-12-28T14:56:34Z",
   "deals": [
+    {
+      "title": ". Crompton Arno Neo 3 L Instant Water Heater 2599",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FGXKVD9F?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T14:56:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520179.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FGXKVD9F.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FGXKVD9F.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bigmuscles Nutrition Creatine Monohydrate [83 Servings, Unflavoured] at Rs.649",
       "price": 649,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GCSQBN3G.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GCSQBN3G.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab faaaast 🔥🔥 Buke Thrust 26T MTB Bicycles for Adults|Wheel Size:26 inches @1819",
-      "price": 1819,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D181N2XW?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T05:02:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519091.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D181N2XW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D181N2XW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
