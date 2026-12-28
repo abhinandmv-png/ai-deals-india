@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T09:51:25Z",
+  "updated_at": "2026-12-28T09:56:34Z",
   "deals": [
+    {
+      "title": "SOULWIT Earpads for Bose (OE2/SoundLink/OE Wireless) ON-EAR Headphones @950",
+      "price": 950,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B081CBJD65?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T09:56:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520110.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B081CBJD65.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B081CBJD65.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Signoraware Meal Mate Stainless Steel Big Lunch Box (450mlx3, Red) Rs. 594",
       "price": 594,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B082LSVT4B.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B082LSVT4B.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Wembley Shoot-A-Basketball Board Game for Kids – 1-2 Players 305 Apply coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DBL8Z23F?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T18:31:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DBL8Z23F.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DBL8Z23F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DBL8Z23F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
