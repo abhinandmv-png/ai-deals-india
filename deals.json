@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T07:27:23Z",
+  "updated_at": "2026-12-28T07:56:31Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 438 DiabeSmart No Added Sugar Almond Cookies (200g), No Added Sugar Biscuits, Low GI No Maida Digestive Biscuits with Ayurvedic Ingredients, Zero Sugar Diabetic Cookies, Baked Healthy Diabetic Snacks",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CHCGQQT5?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T07:56:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520078.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CHCGQQT5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CHCGQQT5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@479",
       "price": 479,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DXKD4TCJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DXKD4TCJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "276 Polyfix Rapid HV Glue for adhesion of MDF, Furniture, PVC/WPC board, Mica, Charcoal, Rubber, Ceramics, Metals, Plastics, Stone, Marble etc. - 125g",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CB4CVB29?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T16:34:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519007.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CB4CVB29.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CB4CVB29.01.LZZZZZZZ.jpg"
       ]
     }
   ]
