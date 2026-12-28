@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T06:41:57Z",
+  "updated_at": "2026-12-28T06:42:10Z",
   "deals": [
+    {
+      "title": "Grab faaaast 🔥 boAt Airdopes Prime 412, 4Mics AI-ENx Tech Other colours costs more 🔥",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FDFRGWN8?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T06:42:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520051.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FDFRGWN8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FDFRGWN8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Ant Esports KM1400 Pro Backlit Membrane Gaming Keyboard @599",
       "price": 599,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D3VF9CJL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D3VF9CJL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". 89% Off : Steel Mesh Food Cover Lid At 45 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "89% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HTPT1QTC?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T14:34:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518986.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HTPT1QTC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HTPT1QTC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
