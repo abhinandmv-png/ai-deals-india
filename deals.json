@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T02:36:17Z",
+  "updated_at": "2026-12-28T02:41:20Z",
   "deals": [
+    {
+      "title": "Hard Plastic Cricket Bat @129.",
+      "price": 129,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H2FNQ33N?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T02:41:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H2FNQ33N.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H2FNQ33N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H2FNQ33N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Borosil KLIP-N-STORE Square Containers @467.",
       "price": 467,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GXYXDZF1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GXYXDZF1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Upto 90% Off On Highlander Men Clothing. Shirts Tshirts Trousers Jeans Shorts : Winterwear : Co-Ords : . Dell KM3322W Wireless USB Keyboard and Mouse Combo 1,429₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "90% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09T3H12GV?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T11:11:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518942.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09T3H12GV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09T3H12GV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
