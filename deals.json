@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T15:26:31Z",
+  "updated_at": "2026-12-28T15:36:03Z",
   "deals": [
+    {
+      "title": ". adidas Men's Running Sports Shoes 1114",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BYL3L5PT?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T15:36:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0BYL3L5PT.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BYL3L5PT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BYL3L5PT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Lenovo IdeaPad Slim 5 OLED Ultra 9 (16 GB/512 GB SSD) IdeaPad Slim 5 Laptop 1,04,990 18,000 off with ICICI Credit Card 189",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FCYZPV2S.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FCYZPV2S.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab : Complete Santa Costume for Boys & Girls @369.",
-      "price": 369,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09N1QN565?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T07:17:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519115.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09N1QN565.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09N1QN565.01.LZZZZZZZ.jpg"
       ]
     }
   ]
