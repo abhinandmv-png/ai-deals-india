@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T03:56:23Z",
+  "updated_at": "2026-12-28T03:56:33Z",
   "deals": [
+    {
+      "title": "Grab @10,499 Apply 1k off coupon Tribit StormBox Max Portable Bluetooth Speaker, 60W, 360° Sound, Black",
+      "price": 10499,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H1RL5XJN?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T03:56:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520015.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H1RL5XJN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H1RL5XJN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Larah by Borosil Dinner Set, 28 Pieces @1161. Apply ₹475 Off Coupon :",
       "price": 1161,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07JM1PJ3H.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07JM1PJ3H.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 85% Off On Branded Clothing & Shoes. FCUK : Shoes : Aeropostale : Shoes : 599 + 3% Coupon 💥️ TEACURRY Belly Fat Tea(1 Month Pack, 30 Herbal Tea Bags)- Helps With Belly Fat, Water Weight, Bloating, 60 Gms",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "85% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09V144TBV?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T11:49:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518949.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09V144TBV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09V144TBV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
