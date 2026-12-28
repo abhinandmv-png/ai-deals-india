@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T10:36:25Z",
+  "updated_at": "2026-12-28T10:41:31Z",
   "deals": [
+    {
+      "title": ". Grab 💥💥💥 2499 Reg: 3299 JBL Quantum 100M2 Wired Gaming Headphones, Supports Windows sonic spatial audio",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D6NKHNRP?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T10:41:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520124.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D6NKHNRP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D6NKHNRP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Orient Electric 9W High Glow LED bulb Pack of 4 Rs. 206",
       "price": 206,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09Y5N4M7Z.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09Y5N4M7Z.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "( Ratan) Plastic Bucket 13Ltr at Rs. 239.",
-      "price": 239,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09VC8H2XR?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T01:17:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519048.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09VC8H2XR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09VC8H2XR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
