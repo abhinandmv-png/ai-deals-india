@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T04:26:52Z",
+  "updated_at": "2026-12-28T04:27:03Z",
   "deals": [
+    {
+      "title": "Grab faaaast 🔥🔥 @672 Other colours costs more 🔥",
+      "price": 672,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FYXT81KL?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T04:27:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520020.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FYXT81KL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FYXT81KL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ATTRO Oxy Motivational 1000ml Water Bottle Set Of 2 @119",
       "price": 119,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DZTMV8P3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DZTMV8P3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "289 Olay Natural Aura Night Cream | Nourishes Skin for Healthy Glow | Fights 7 Signs of Ageing | with Niacinamide and Vitamin E | Normal, Oily, Dry, Combination | 50g",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00ENZTBJ4?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T12:18:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518956.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00ENZTBJ4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00ENZTBJ4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
