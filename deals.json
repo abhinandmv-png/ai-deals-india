@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T04:27:03Z",
+  "updated_at": "2026-12-28T04:56:24Z",
   "deals": [
+    {
+      "title": "🔥🔥 Lenovo IdeaPad Slim 3 Smartchoice 13th Gen Intel Core i7-13620H 15.3 inch (38.8cm) WUXGA IPS Laptop @78,240",
+      "price": 78240,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H94K2RSC?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T04:56:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520021.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H94K2RSC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H94K2RSC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab faaaast 🔥🔥 @672 Other colours costs more 🔥",
       "price": 672,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0755FBFMJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0755FBFMJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Daniel Hechter Paris Belleville Collection Modern Multi Functional Watch for Men 2,210",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DZTMV8P3?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T12:19:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DZTMV8P3.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DZTMV8P3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DZTMV8P3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
