@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T17:21:06Z",
+  "updated_at": "2026-12-28T18:06:02Z",
   "deals": [
+    {
+      "title": ". SignoraWare Plastic Square Dinner Set of 23 Pcs 712₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00JJH0P1O?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T18:06:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B00JJH0P1O.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00JJH0P1O.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00JJH0P1O.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Oral B Toothbrush (Pack of 4) 135₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C6K19YP7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C6K19YP7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Mamaearth Lemon Anti-Dandruff Shampoo at 299",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DV9ZXGX2?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T09:02:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DV9ZXGX2.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DV9ZXGX2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DV9ZXGX2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
