@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T16:06:13Z",
+  "updated_at": "2026-12-28T16:21:03Z",
   "deals": [
+    {
+      "title": "994 + 5% Smartivity DIY Microscope 100x Zoom STEM Toy for Kids 8-14",
+      "price": null,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07XTK9DMX?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T16:21:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520216.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07XTK9DMX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07XTK9DMX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 307 Maharishi Ayurveda Lipomap for Heart Health and Cholesterol Care | Ayurvedic Medicine for Cholesterol Management| Highly Effective Herbs | Assists in managing daily stress | 40 Tablets Pack of 1",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08KT924WC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08KT924WC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pureit 25 Litre Water Geyser @5,299.",
-      "price": 5299,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HP9DQ7ST?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T08:32:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519129.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HP9DQ7ST.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HP9DQ7ST.01.LZZZZZZZ.jpg"
       ]
     }
   ]
