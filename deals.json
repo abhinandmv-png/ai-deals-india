@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T07:12:41Z",
+  "updated_at": "2026-12-28T07:26:26Z",
   "deals": [
+    {
+      "title": "Amazon Deal",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HMRF3PF9?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T07:26:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520063.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HMRF3PF9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HMRF3PF9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "67% Off : Layer’r Shot Body Spray 120ml Pack Of 2 @164.",
       "price": 164,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CH3G9VR2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CH3G9VR2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1649",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GXV5X15P?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T14:49:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518989.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GXV5X15P.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GXV5X15P.01.LZZZZZZZ.jpg"
       ]
     }
   ]
