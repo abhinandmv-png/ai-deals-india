@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T13:06:46Z",
+  "updated_at": "2026-12-28T13:11:32Z",
   "deals": [
+    {
+      "title": ". INALSA 500W Mixer Grinder 3 Stainless Steel Jars 1898",
+      "price": 1898,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FB8MP7HC?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T13:11:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520154.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FB8MP7HC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FB8MP7HC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "147:",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H79ZG9XF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H79ZG9XF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[Any Bank CC] Haier Smart Choice 9 Kg Fully Automatic Top Load Washing Machine, at Rs.19,140.",
-      "price": 19140,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GQSVKJWK?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T02:32:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519069.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GQSVKJWK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GQSVKJWK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
