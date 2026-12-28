@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T18:06:02Z",
+  "updated_at": "2026-12-28T18:36:40Z",
   "deals": [
+    {
+      "title": ". BAJAJ DX 7 Light Weight 1000W Dry Iron 799₹ . Puma Cliff Sneakers Quarry-White 983",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B56YG338?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T18:36:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0B56YG338.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B56YG338.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B56YG338.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". SignoraWare Plastic Square Dinner Set of 23 Pcs 712₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00001QHVP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00001QHVP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "55",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C6K19YP7?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T09:47:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519137.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C6K19YP7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C6K19YP7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
