@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T10:57:06Z",
+  "updated_at": "2026-12-28T10:57:12Z",
   "deals": [
+    {
+      "title": ". HP H400 Wireless Headset 1599",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H41KXHNV?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T10:57:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H41KXHNV.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H41KXHNV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H41KXHNV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". PUMA Men's Melanite Sneaker 💥 1,259₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DX79RV1L.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DX79RV1L.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply 2% Coupon] OYO BABY Full Body Support Pillow for Pregnancy at Rs.1172.",
-      "price": 1172,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H82ZCPMR?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T01:17:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H82ZCPMR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H82ZCPMR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H82ZCPMR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
