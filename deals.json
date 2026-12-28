@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T15:36:03Z",
+  "updated_at": "2026-12-28T15:36:13Z",
   "deals": [
+    {
+      "title": ". Lakmé 9to 5 Hya Beach Edit Correcting Brightening Concealer SPF 40 456₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GGBZ6GXB?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T15:36:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520208.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GGBZ6GXB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GGBZ6GXB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". adidas Men's Running Sports Shoes 1114",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07Q2BRTV7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07Q2BRTV7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "69 Reg: 140+ Eveready Ultima Alkaline AAA Battery, 400% Longer Lasting, Pack of 4",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FCYZPV2S?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T07:17:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519116.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FCYZPV2S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FCYZPV2S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
