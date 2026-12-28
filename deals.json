@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T09:11:28Z",
+  "updated_at": "2026-12-28T09:11:40Z",
   "deals": [
+    {
+      "title": "2999 InstaCuppa Portable Blender for Smoothies & Juices,Mixer Juicer that Crushes Ice,Electric Shaker USB Rechargeable Battery with 4000 mAh 230 Watts Motor,500 ML Juice Maker,Black",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B3G5XZN5?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T09:11:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520096.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B3G5XZN5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B3G5XZN5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@819",
       "price": 819,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CQ8JVK2D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CQ8JVK2D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "LOOOT Deal 🔥 388 Reg: 699 **Longway Eggo 350 Watt Egg Boiler/Cooker for Steaming, Cooking & Boiling, 3 Boiling Modes, Boil Upto 1 Years Warranty 7 Eggs (Blue)**",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BMFXCJC2?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T17:46:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519018.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BMFXCJC2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BMFXCJC2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
