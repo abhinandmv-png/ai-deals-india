@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T09:41:31Z",
+  "updated_at": "2026-12-28T09:41:40Z",
   "deals": [
+    {
+      "title": "@4049 Apply coupon",
+      "price": 4049,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08Z82RPK2?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T09:41:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520100.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08Z82RPK2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08Z82RPK2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "MILTON Marine Stainless Steel Bottle, 880ml @193.",
       "price": 193,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09ZPZJ6VV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09ZPZJ6VV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 498 Reg: 699 **WARMEO MICROMATE Microwave-Safe Stainless Steel Lunch Box, Bpa Free, Perfect for Office, School, Travelling, Combo(800ml+150 ml),Green**",
-      "price": null,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FPXKMT65?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T17:47:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519020.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FPXKMT65.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FPXKMT65.01.LZZZZZZZ.jpg"
       ]
     }
   ]
