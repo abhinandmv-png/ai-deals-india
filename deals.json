@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T11:26:36Z",
+  "updated_at": "2026-12-28T11:42:15Z",
   "deals": [
+    {
+      "title": "640 **Vilvah Milk Drops Brightening Serum | Fades Dark Spots, Treats Hyperpigmentation & Evens Skin Tone | Hyaluronic Acid & Alpha Arbutin Serum for Women & Men | Suitable for All Skin Types | 20ml**",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BLCM1BQD?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T11:42:15Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520140.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BLCM1BQD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BLCM1BQD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Wonderchef Platinum Digital Air Fryer Kitchen 4.5L 1350W Rapid 10 Pre-Set 4,199",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07S96B1LJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07S96B1LJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ SBI CC] Kenneth Cole Men's Watch at Rs.2468.",
-      "price": 2468,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DR2B9DV9?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T01:18:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519055.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DR2B9DV9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DR2B9DV9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
