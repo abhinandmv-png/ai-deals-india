@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T02:12:00Z",
+  "updated_at": "2026-12-28T02:12:08Z",
   "deals": [
+    {
+      "title": "Portronics Conch Gamma in-Ear Wired Earphone, at Rs.299.",
+      "price": 299,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07ZH7X1P1?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T02:12:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520005.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07ZH7X1P1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07ZH7X1P1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "PHILIPS LED Cove Light for Ceiling at Rs.2186.",
       "price": 2186,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H7MFWLV1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H7MFWLV1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "29",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BMJM7CFT?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T10:55:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0BMJM7CFT.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BMJM7CFT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BMJM7CFT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
