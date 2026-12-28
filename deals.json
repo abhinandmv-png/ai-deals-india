@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T06:26:28Z",
+  "updated_at": "2026-12-28T06:26:38Z",
   "deals": [
+    {
+      "title": "Sony LinkBuds Clip Open-Ear Truly Wireless Earbuds, Comfortable & Secure Fit, Lightweight Clip-On Design, Touch Controls, Ambient Sound Awareness, Water Resistant, Up to 37 Hrs of Playback, Greige Deal Price ₹14989 Coupo",
+      "price": 14989,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G4SFQGVF?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T06:26:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520046.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G4SFQGVF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G4SFQGVF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@10,999🔥🔥",
       "price": 10999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F5HRXL1D.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F5HRXL1D.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 499₹ F Gear Brio Kids Backpack|Water-Resistant Polyester",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CWR9HK6X?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T13:34:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518976.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CWR9HK6X.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CWR9HK6X.01.LZZZZZZZ.jpg"
       ]
     }
   ]
