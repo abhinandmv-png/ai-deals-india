@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T13:41:38Z",
+  "updated_at": "2026-12-28T13:41:47Z",
   "deals": [
+    {
+      "title": "AJIO : Upto 75% Off On DNMX Clothing. Men : Jeans : Shirts : Sweaters : Sweatshirt : Jackets : More : Women : Sweaters : Top : Shirts : Jeans : More : .. Loottt fasttt💥💥💥 Loot : MarwarBites Phool Makhana (1kg) – Only ₹70",
+      "price": 700,
+      "original_price": 2800,
+      "category": "Fashion",
+      "badge": "75% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FJ8S3Y1B?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T13:41:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520166.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FJ8S3Y1B.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FJ8S3Y1B.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "AJIO : Upto 75% Off On DNMX Clothing. Men : Jeans : Shirts : Sweaters : Sweatshirt : Jackets : More : Women : Sweaters : Top : Shirts : Jeans : More : . Maharaja Whiteline Speedmix Plus Hand Blender with Stainless Steel ",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09Z6QP8ZH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09Z6QP8ZH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "uppercase Geo (Small) 56Cms, Hardsided Cabin Trolley Bag at 2280",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F3XP1712?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T03:17:11Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519076.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F3XP1712.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F3XP1712.01.LZZZZZZZ.jpg"
       ]
     }
   ]
