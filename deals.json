@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T01:51:29Z",
+  "updated_at": "2026-12-28T02:11:30Z",
   "deals": [
+    {
+      "title": "Portronics Toad II Bluetooth Mouse at Rs.539.",
+      "price": 539,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BSGWLT5Y?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T02:11:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520000.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BSGWLT5Y.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BSGWLT5Y.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "53% Off : L’Oréal Paris Hyaluronic Acid Oil Control Serum 15ml @ Rs.187",
       "price": 187,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BPMB2ND2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BPMB2ND2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab : Complete Santa Costume with Cap, Beard & Goggles at Rs.270 + Coupon. Regular Price - ₹500+",
-      "price": 270,
-      "original_price": 500,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09N1QRXBL?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T10:14:17Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B09N1QRXBL.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09N1QRXBL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09N1QRXBL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
