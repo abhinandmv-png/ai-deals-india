@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-28T01:41:29Z",
+  "updated_at": "2026-12-28T01:51:29Z",
   "deals": [
+    {
+      "title": "53% Off : L’Oréal Paris Hyaluronic Acid Oil Control Serum 15ml @ Rs.187",
+      "price": 187,
+      "original_price": 398,
+      "category": "Beauty",
+      "badge": "53% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GCDQYR4P?tag=premiumde066c-21",
+      "posted_at": "2026-12-28T01:51:28Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0GCDQYR4P.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GCDQYR4P.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GCDQYR4P.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Cotton Printed Night Suit Set @273.",
       "price": 273,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09N1QRXBL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09N1QRXBL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "LOWEST 💥️ 44 Pieces at 799 Amazon Brand - Supples Premium Baby Diaper Pants | 44 Baby Diapers | XXXL | 18-35 Kg | 12 Hrs Absorption | Cushiony Cotton Soft Fabric | Phthalates-Free | Triple Leak Guard | 22 Count, Pack of ",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D2RPQ8XT?tag=premiumde066c-21",
-      "posted_at": "2026-12-22T10:10:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_518930.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D2RPQ8XT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D2RPQ8XT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
