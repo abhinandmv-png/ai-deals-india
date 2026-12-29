@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T16:36:27Z",
+  "updated_at": "2026-12-29T16:36:44Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 1089 Reg: 1800 Scotch-Brite Twin Bucket Spin Mop with Easy Wring & Rinse System, 360° Adjustable Handle, High Absorbency Microfiber for Deep Cleaning on All Floor Types, 1 Extra Refill (Green)",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07LDKFM2Y?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T16:36:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520426.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07LDKFM2Y.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07LDKFM2Y.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 370 Mother Sparsh 99% Pure Water (Unscented) Baby Wipes with Lid I Natural Plant Made Cloth - Thick Wet Wipes I 72 Pcs/Pack - Pack of 2 (Saver Pack)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F5M3N998.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F5M3N998.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1999 500 Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HKD9X9FC?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T12:19:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519346.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HKD9X9FC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HKD9X9FC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
