@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T14:52:02Z",
+  "updated_at": "2026-12-29T15:36:21Z",
   "deals": [
+    {
+      "title": ". American Tourister Cleva S | Luggage Trolley Bag (67 cm) 4,099",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GXYSF1YR?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T15:36:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GXYSF1YR.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GXYSF1YR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GXYSF1YR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "**GRAB : **Vicks VapoRub Classic, 50ml at 147.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B075Z1DL1Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B075Z1DL1Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@1005",
-      "price": 1005,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DPFPDYSF?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T09:35:23Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519313.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DPFPDYSF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DPFPDYSF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
