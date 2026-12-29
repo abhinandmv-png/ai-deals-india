@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T07:51:26Z",
+  "updated_at": "2026-12-29T07:51:35Z",
   "deals": [
+    {
+      "title": "Loot 100 :",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HQHSFXZS?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T07:51:35Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520321.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HQHSFXZS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HQHSFXZS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@208",
       "price": 208,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C73P1BWT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C73P1BWT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Women's Nightsuit 585 Grab 🔥 1099 Reg: 1400+ **Yogabar 26% High Protein Oats 1kg, Pack of 3 , Dark Chocolate - Breakfast Cereal with Wholegrains, 26% Protein & No added sugar - Oats High Protein for Gym - Premium Prote",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FYD581QN?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T18:05:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519217.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FYD581QN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FYD581QN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
