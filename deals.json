@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T12:06:19Z",
+  "updated_at": "2026-12-29T12:21:29Z",
   "deals": [
+    {
+      "title": ". Grab 💥💥💥 1269 630 Coupon Solimo Premium Faux Leather Muddha Bean Bag Filled",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08GS6JLGR?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T12:21:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520386.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08GS6JLGR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08GS6JLGR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Loottt fasttt💥💥💥 Loot : Edamame Beans (500g) – High in Protein Only ₹370🤯 ✨42% Protein | Protein Snack ✨High-Protein Plant-Based Food ✨500g Pack of Edamame Beans Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
       "price": 370,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07S74PZYZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07S74PZYZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "USHA 15L Storage Water Heater @6921* Apply ₹1920 Off Coupon :",
-      "price": 6921,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HLPWTQGH?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T05:35:00Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0HLPWTQGH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HLPWTQGH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HLPWTQGH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
