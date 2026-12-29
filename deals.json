@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T00:51:08Z",
+  "updated_at": "2026-12-29T01:21:48Z",
   "deals": [
+    {
+      "title": "60",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00N2FOXD0?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T01:21:48Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B00N2FOXD0.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00N2FOXD0.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00N2FOXD0.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Boldfit Sliders for Woman, Premium PU Strap Women Slippers with Cushioned Eva Fo... Deal Price: ₹199 | 75% OFF",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BQRNHR48.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BQRNHR48.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Lee Cooper Multifunction Black Square Dial Men's Watch 4,594",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DF7WV2HX?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T11:17:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DF7WV2HX.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DF7WV2HX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DF7WV2HX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
