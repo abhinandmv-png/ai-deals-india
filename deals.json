@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T05:06:13Z",
+  "updated_at": "2026-12-29T05:21:12Z",
   "deals": [
+    {
+      "title": "Grab :",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HWYL9KP8?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T05:21:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520291.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HWYL9KP8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HWYL9KP8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab @1905 Apply coupon",
       "price": 1905,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HW7YHCZQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HW7YHCZQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pigeon Electric Kettle 1.5L @479.",
-      "price": 479,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07WMS7TWB?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T15:04:08Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07WMS7TWB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
