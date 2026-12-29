@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T13:52:25Z",
+  "updated_at": "2026-12-29T14:06:20Z",
   "deals": [
+    {
+      "title": "219",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08HZTK4HW?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T14:06:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B08HZTK4HW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08HZTK4HW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08HZTK4HW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Havells Vitonica 500W Juicer Mixer Grinder 2 Stainless Steel Jars 2,890₹",
       "price": 2890,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08DXLGJ3K.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08DXLGJ3K.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 899 InstaCuppa Mini Electric Chopper for Kitchen, 50% Longer Use 1800 mAh Battery Onion Cutter, USB-C Garlic Mincer for 50% Faster Charging, 45 W Fast Vegetables Chopping for Busy Moms, 250 ML",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09CKSYBLR?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T07:50:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519297.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09CKSYBLR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09CKSYBLR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
