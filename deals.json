@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T12:21:38Z",
+  "updated_at": "2026-12-29T13:06:19Z",
   "deals": [
+    {
+      "title": ". American Tourister Cleva S Luggage Trolley Bag (77 cm) 4,599₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GXYT9XMR?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T13:06:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520392.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GXYT9XMR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GXYT9XMR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Grab 🔥 2,621₹ Polycab Wizzy Plus BLDC 1200mm Remote Ceiling Fan",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B083LJGP9M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B083LJGP9M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "BeyBee Premium Stroller Pram for Baby| at 4011/",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CVXPGYJJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T06:20:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519272.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CVXPGYJJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CVXPGYJJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
