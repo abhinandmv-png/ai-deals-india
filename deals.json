@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T18:06:30Z",
+  "updated_at": "2026-12-29T18:36:24Z",
   "deals": [
+    {
+      "title": ". Acerpure Cordless Wet & Dry Vacuum Cleaner 8,999₹",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DJ33T6CS?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T18:36:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DJ33T6CS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DJ33T6CS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DJ33T6CS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "152",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HG1RNWX7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HG1RNWX7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Bigmuscles Nutrition Clean Plant Protein (1kg, Chocolate Noir) at Rs.1398",
-      "price": 1398,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H8SDMDV7?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T13:50:18Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H8SDMDV7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H8SDMDV7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H8SDMDV7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
