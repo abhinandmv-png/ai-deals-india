@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T16:06:23Z",
+  "updated_at": "2026-12-29T16:06:34Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 256 Aptivate Syrup 100% Ayurvedic Appetite Stimulant For Children | Aptivate Syrup Helps Boost Immunity Naturally - (Pineapple Flavour, 450ml)",
+      "price": null,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08JM46LH5?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T16:06:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520416.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08JM46LH5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08JM46LH5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Havells ESO 750 Watt Mixer Grinder 3,290₹",
       "price": 7,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BFRKPPR6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BFRKPPR6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "1",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H9L81F45?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T10:19:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H9L81F45.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H9L81F45.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H9L81F45.01.LZZZZZZZ.jpg"
       ]
     }
   ]
