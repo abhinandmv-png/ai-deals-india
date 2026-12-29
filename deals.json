@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T16:06:34Z",
+  "updated_at": "2026-12-29T16:06:44Z",
   "deals": [
+    {
+      "title": "MRP ERROR🔥 640 Tikitoro Kids Conditioning Shampoo for 4-10 years | pH 5.5 & Allergen-Free | Moringa, Rice Protein, Sacred Lotus Extract | No Parabens or Sulfates | 100% Vegan (300ml x 1)",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09WKDSP8G?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T16:06:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520417.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09WKDSP8G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09WKDSP8G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 256 Aptivate Syrup 100% Ayurvedic Appetite Stimulant For Children | Aptivate Syrup Helps Boost Immunity Naturally - (Pineapple Flavour, 450ml)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GR64G4H6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GR64G4H6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@478₹",
-      "price": 478,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BFRKPPR6?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T10:19:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519321.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BFRKPPR6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BFRKPPR6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
