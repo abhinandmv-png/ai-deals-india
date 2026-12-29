@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T03:51:46Z",
+  "updated_at": "2026-12-29T04:06:20Z",
   "deals": [
+    {
+      "title": "72% off🔥 25 Ltr Vertical Storage Water Geyser @3535 Apply 1320₹ Off Coupon :",
+      "price": 3535,
+      "original_price": 12625,
+      "category": "Home",
+      "badge": "72% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HP9DQ7ST?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T04:06:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520277.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HP9DQ7ST.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HP9DQ7ST.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "800watts @980",
       "price": 980,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C7MJF5CH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C7MJF5CH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Orient Electric Stark Quartz Room Heater 1199",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08P3844WP?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T14:32:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08P3844WP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08P3844WP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08P3844WP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
