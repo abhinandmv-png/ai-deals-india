@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T09:06:15Z",
+  "updated_at": "2026-12-29T09:21:20Z",
   "deals": [
+    {
+      "title": "615 + 5% Coupon Parasoft Moisturizing Cream with Aloe Vera - 500g | Deep Hydration Intense Moisturizer for Dry & Dehydrated Skin, Non-Greasy, All-Season Daily Skincare,",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07PGMGVNN?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T09:21:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520337.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07PGMGVNN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07PGMGVNN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Ikea 365+ Plate, White, 27 cm (11 \") at 50",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D3GTD5MP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D3GTD5MP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Axis CC] Lenovo ThinkBook 14, Intel Core 5 210H, 16GB RAM, 512GB SSD, Laptop at Rs.76,041.",
-      "price": 76041,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FKBQC3PX?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T00:49:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519232.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FKBQC3PX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FKBQC3PX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
