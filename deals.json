@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T16:21:56Z",
+  "updated_at": "2026-12-29T16:22:07Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ pack of 4 at 872 pack of at 617 Nurturing Green® Metal Plant Stands for Balcony, 24 Inch, Black, Set of 4",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CBX1VLDZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T16:22:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520422.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CBX1VLDZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CBX1VLDZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 999 Reg: 1679 Stoa Paris Queen Size Premium Flat Bedsheet with 2 Pillow Covers, 300 TC Satin Bed Set, 90x100 Inch, Easy on Skin & Hair, Aesthetic Home Decor, Wedding Gift for Couples, Date Night - Harbour Mi",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HBVVKZFD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HBVVKZFD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". INALSA Air Fryer 5.5L 1400W 3,647",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FQNDD9BJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T11:20:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FQNDD9BJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FQNDD9BJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FQNDD9BJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
