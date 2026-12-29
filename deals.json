@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T17:06:24Z",
+  "updated_at": "2026-12-29T17:21:23Z",
   "deals": [
+    {
+      "title": ". Tp-link USB WiFi Dongle 300Mbps High Gain Wireless 739",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00416Q5KI?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T17:21:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B00416Q5KI.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00416Q5KI.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00416Q5KI.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Lenovo V15 G4 AMD Ryzen 5 7520U DOS 15.6 inch FHD Thin & Lite Laptop, AMD 59,490",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D3HSN89M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D3HSN89M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "199",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HD15VVLY?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T12:50:16Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0HD15VVLY.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HD15VVLY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HD15VVLY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
