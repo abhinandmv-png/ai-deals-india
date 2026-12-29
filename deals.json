@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T16:51:28Z",
+  "updated_at": "2026-12-29T17:06:24Z",
   "deals": [
+    {
+      "title": ". Lenovo V15 G4 AMD Ryzen 5 7520U DOS 15.6 inch FHD Thin & Lite Laptop, AMD 59,490",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F7HRM9JX?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T17:06:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0F7HRM9JX.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F7HRM9JX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F7HRM9JX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Ajio : Upto 70% Off On Puma Clothing Men's : Women's : . HRX Icon Cabin Size Red Polypropylene Hard Shell Suitcase 1199",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HD15VVLY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HD15VVLY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". HAVELLS ADNIS 1800 Watt Room Heater 1,599₹",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FMXCD9WG?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T12:34:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FMXCD9WG.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FMXCD9WG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FMXCD9WG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
