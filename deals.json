@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T16:22:07Z",
+  "updated_at": "2026-12-29T16:22:20Z",
   "deals": [
+    {
+      "title": "Grab 💥️ Dr. Morepen Blood Pressure Monitor Model BP-02",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01N14XN87?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T16:22:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520423.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01N14XN87.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01N14XN87.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ pack of 4 at 872 pack of at 617 Nurturing Green® Metal Plant Stands for Balcony, 24 Inch, Black, Set of 4",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FNDJRTXP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FNDJRTXP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". ASUS (2026), AMD Ryzen 3 iGPU, 8GB RAM, 512GB SSD, All in One PC 54,490 6,500 off with Indian Bank Credit Card",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HBVVKZFD?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T11:20:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HBVVKZFD.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HBVVKZFD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HBVVKZFD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
