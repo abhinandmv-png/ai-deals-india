@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T13:21:19Z",
+  "updated_at": "2026-12-29T13:21:29Z",
   "deals": [
+    {
+      "title": "AJIO Loot : Upto 90% Off On Buda Jeans Co Clothing. Men : Women : . Havells Enviro Pro Grid-Tied Inverter 3.3 kW 23,580",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HFRK119V?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T13:21:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HFRK119V.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HFRK119V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HFRK119V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". ASUS TUF Gaming A15, Gaming Laptop, AMD Ryzen 7 155, RTX 3050 GPU 90,899",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F9FX7RJ9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F9FX7RJ9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apply ₹645 Off Coupon | Havells BLDC Ceiling Fan 1200mm @2645.",
-      "price": 2645,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GWCZ7S2X?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T06:50:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519290.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GWCZ7S2X.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GWCZ7S2X.01.LZZZZZZZ.jpg"
       ]
     }
   ]
