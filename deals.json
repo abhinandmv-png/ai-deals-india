@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T05:36:13Z",
+  "updated_at": "2026-12-29T05:36:22Z",
   "deals": [
+    {
+      "title": "INALSA steam iron handheld for clothes @1989",
+      "price": 1989,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HSRFSSWQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T05:36:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520297.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HSRFSSWQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HSRFSSWQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@1690",
       "price": 1690,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01AW9Y022.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01AW9Y022.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". adidas Womens Lite Racer CLN 2.0 Running Shoe 1769",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08HJ34B9Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T15:17:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08HJ34B9Y.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08HJ34B9Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08HJ34B9Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
