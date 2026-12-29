@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T09:52:33Z",
+  "updated_at": "2026-12-29T09:52:45Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 873 Ariel Power Gel Liquid Detergent for Top Load & Semi Auto – 6kg",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D6MY6FMR?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T09:52:45Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520353.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D6MY6FMR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D6MY6FMR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 315 Novel Baby Wet Wipes 80 Wipes x Pack of 6 (480 Wipes) | Aloe Vera, Chamomile, Vitamin E Enriched | pH Balanced, Alcohol, Hypoallergenic & Paraben-Free | Soft Gentle Baby Wipes with Lid",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/A1FX47DUGW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/A1FX47DUGW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "PHILIPS Space Glow 1ft LED Linear Cabinet Light,pack of 4 at Rs.1089.",
-      "price": 1089,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CPYKVXZ4?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T02:20:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519245.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CPYKVXZ4.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CPYKVXZ4.01.LZZZZZZZ.jpg"
       ]
     }
   ]
