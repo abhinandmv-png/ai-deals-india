@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T19:47:25Z",
+  "updated_at": "2026-12-29T19:47:51Z",
   "deals": [
+    {
+      "title": "69 Reg: 140+ Eveready Ultima Alkaline AAA Battery, 400% Longer Lasting, Pack of 4",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FCYZPV2S?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T19:47:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520477.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FCYZPV2S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FCYZPV2S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 184 reg: 370 Sunfeast Dark Fantasy Choco Fills, 460g Original Filled Cookies with Choco Crème | Perfect Snack",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09C6Q73F3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09C6Q73F3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Larah by Borosil 13 Pcs Opalware Dinner Set @642. Apply ₹258 Off Coupon :",
-      "price": 642,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07G4CCSS6?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T14:50:18Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B07G4CCSS6.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07G4CCSS6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07G4CCSS6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
