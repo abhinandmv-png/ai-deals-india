@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T07:51:35Z",
+  "updated_at": "2026-12-29T08:21:16Z",
   "deals": [
+    {
+      "title": "Safari Solace 30L Laptop Backpack at ₹1,199",
+      "price": 1199,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B097GLN6WB?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T08:21:15Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B097GLN6WB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B097GLN6WB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B097GLN6WB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot 100 :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07CYV3D7W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07CYV3D7W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 209 Reg: 250 **Nippo Thor Leakproof Alkaline AAA Batteries 1.5V | Longer Lasting Batteries | Guaranteed 15 Months in Remote | Eco Friendly | Suited for All Types of Modern Devices|Pack of 10**",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C73P1BWT?tag=premiumde066c-21",
-      "posted_at": "2026-12-23T18:05:28Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519218.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C73P1BWT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C73P1BWT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
