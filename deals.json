@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T19:47:51Z",
+  "updated_at": "2026-12-29T19:48:01Z",
   "deals": [
+    {
+      "title": "249 Reg: 399 CELLO H2O Stainless Steel Water Bottle For Office & Daily Use 1000 ml, Silver | Single Wall Freezer & Fridge Safe, Lightweight & Stylish Leakproof Rustproof Steel Water Bottle For School, Gym & Travel",
+      "price": null,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07F5SL8HR?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T19:48:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520478.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07F5SL8HR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07F5SL8HR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "69 Reg: 140+ Eveready Ultima Alkaline AAA Battery, 400% Longer Lasting, Pack of 4",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FX9R121C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FX9R121C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "400",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09C6Q73F3?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T15:04:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09C6Q73F3.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09C6Q73F3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09C6Q73F3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
