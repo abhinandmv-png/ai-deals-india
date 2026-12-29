@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T09:21:20Z",
+  "updated_at": "2026-12-29T09:36:16Z",
   "deals": [
+    {
+      "title": "499 Namhya Period Care Herbal Mint Tea – 100g (50 Cups) – Mint Tea Leaves, Shatavari, Ashoka, Lodhra, Saffron – Relieves Cramps, PMS, Balances Hormones – Natural, No Preservatives",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CF1Z5DFM?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T09:36:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520338.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CF1Z5DFM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CF1Z5DFM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "615 + 5% Coupon Parasoft Moisturizing Cream with Aloe Vera - 500g | Deep Hydration Intense Moisturizer for Dry & Dehydrated Skin, Non-Greasy, All-Season Daily Skincare,",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GV56CKFD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GV56CKFD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra Loot : Upto 84% Off + Extra 30% Off. Men : Women : 📌 Apply Code : NORETURNXOFF (Non-Returnable) Solimo Plastic Water Bottle 1 Litre Each | (Set Of 6) @194.",
-      "price": 194,
-      "original_price": 1212,
-      "category": "Shopping",
-      "badge": "84% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D3GTD5MP?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T01:05:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0D3GTD5MP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D3GTD5MP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D3GTD5MP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
