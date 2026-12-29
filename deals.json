@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T11:21:49Z",
+  "updated_at": "2026-12-29T12:06:19Z",
   "deals": [
+    {
+      "title": ".. Loottt fasttt💥💥💥 Loot : Edamame Beans (500g) – High in Protein Only ₹370🤯 ✨42% Protein | Protein Snack ✨High-Protein Plant-Based Food ✨500g Pack of Edamame Beans Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
+      "price": 370,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HY2VKN7W?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T12:06:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520383.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HY2VKN7W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HY2VKN7W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "599 61",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HLPWTQGH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HLPWTQGH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "586 APPLY COUPON SET OF 6🔥🔥 PEXPO STEEO BOTTLES",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0968HTNSX?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T05:20:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519264.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0968HTNSX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0968HTNSX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
