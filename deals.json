@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T10:06:22Z",
+  "updated_at": "2026-12-29T10:37:54Z",
   "deals": [
+    {
+      "title": "AJIO: Upto 75% Off On Branded Clothing. Master Link : Men's : Shirts : Jeans : T-shirts : Jackets: Sweatshirts : Sweaters : Blazers : Women's : Kids : . Secret Temptation Body Spray Women 120ml 100₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "75% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B071ZQ2MZ1?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T10:37:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B071ZQ2MZ1.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B071ZQ2MZ1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B071ZQ2MZ1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab @4982 Apply coupon",
       "price": 4982,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BSXFXT1G.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BSXFXT1G.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Cello Stainless Steel Water Bottle Set of 2, 1000ml @396",
-      "price": 396,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H3KT1PZ7?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T02:50:05Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0H3KT1PZ7.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H3KT1PZ7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H3KT1PZ7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
