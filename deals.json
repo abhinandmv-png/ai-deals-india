@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T15:36:21Z",
+  "updated_at": "2026-12-29T16:06:23Z",
   "deals": [
+    {
+      "title": ". Havells ESO 750 Watt Mixer Grinder 3,290₹",
+      "price": 7,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D7VHY924?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T16:06:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520415.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D7VHY924.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D7VHY924.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". American Tourister Cleva S | Luggage Trolley Bag (67 cm) 4,099",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H9L81F45.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H9L81F45.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@355₹",
-      "price": 355,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B075Z1DL1Q?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T10:05:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519318.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B075Z1DL1Q.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B075Z1DL1Q.01.LZZZZZZZ.jpg"
       ]
     }
   ]
