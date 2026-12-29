@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T17:21:23Z",
+  "updated_at": "2026-12-29T17:21:36Z",
   "deals": [
+    {
+      "title": ".. Loottt fasttt💥💥💥 Loot : Orthopedic Memory Foam Pillow – Only ₹464🤯 ✨Soft & Cooling Cushion ✨Designed for Neck & Shoulder Support ✨Comfortable for Everyday Sleeping Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
+      "price": 464,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CY5MNLVF?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T17:21:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520434.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CY5MNLVF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CY5MNLVF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Tp-link USB WiFi Dongle 300Mbps High Gain Wireless 739",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G2YH28FH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G2YH28FH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Reebok Men's Rmsora1811 Sneaker 1465",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D3HSN89M?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T13:04:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519351.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D3HSN89M.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D3HSN89M.01.LZZZZZZZ.jpg"
       ]
     }
   ]
