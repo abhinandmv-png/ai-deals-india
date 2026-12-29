@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T09:51:22Z",
+  "updated_at": "2026-12-29T09:51:30Z",
   "deals": [
+    {
+      "title": "Grab faaaast 🔥 669 Other colour costs more 🔥",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B749CCHF?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T09:51:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520346.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B749CCHF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B749CCHF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 191 reg: 348 Wild Stone Ultra Sensual, Forest Spice and Musk Soaps for Bath, (Pack of 6, 100gm each) | Grade 1 soaps | Refreshing Bath Soap for Men | Skin-Friendly and Energizing",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CCVJLRLK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CCVJLRLK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "2-in-1 Car Vacuum Cleaner at Rs.348.",
-      "price": 348,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09TPXJQJP?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T01:50:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519239.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09TPXJQJP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09TPXJQJP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
