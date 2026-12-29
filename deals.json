@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T16:22:32Z",
+  "updated_at": "2026-12-29T16:36:27Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 370 Mother Sparsh 99% Pure Water (Unscented) Baby Wipes with Lid I Natural Plant Made Cloth - Thick Wet Wipes I 72 Pcs/Pack - Pack of 2 (Saver Pack)",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07JPGWH5R?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T16:36:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520425.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07JPGWH5R.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07JPGWH5R.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "LOOOT Deal 🔥🔥 799 Reg; 1499 DailyObjects Reversible Desk Matte Sand Premium Vegan Leather Desk Mat|Anti-Skid|Anti-Slip|85 * 45cm|Spread Turf Desk/Laptop Mat for Work from Home/Gaming- Extended Mouse pad and Keyboard Desk",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HKD9X9FC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HKD9X9FC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Bajaj Almond Body Lotion 400ml 170₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CC9KFR26?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T12:19:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CC9KFR26.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CC9KFR26.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CC9KFR26.01.LZZZZZZZ.jpg"
       ]
     }
   ]
