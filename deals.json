@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T14:51:41Z",
+  "updated_at": "2026-12-29T14:52:02Z",
   "deals": [
+    {
+      "title": "**GRAB : **Vicks VapoRub Classic, 50ml at 147.",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0010KQ19I?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T14:52:02Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0010KQ19I.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0010KQ19I.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0010KQ19I.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "394",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DPFPDYSF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DPFPDYSF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apply 40% Off Coupon :",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "40% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HP9Z31VF?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T09:35:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519310.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HP9Z31VF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HP9Z31VF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
