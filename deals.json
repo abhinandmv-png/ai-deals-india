@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T09:52:06Z",
+  "updated_at": "2026-12-29T09:52:21Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 249 Pack of 6 Wonderchef Venice Stainless Steel Fork Set of 6 | Classic Design and Gloss Finish | 100% Food-Grade Stainless Steel | Non-Corrosive and Sturdy | Unbreakable | Easy to Clean",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DFYY3FTG?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T09:52:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520351.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DFYY3FTG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DFYY3FTG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "LOOT 💥️ 99 Reg: 349 EITHEO Geometric Angle Blocks for Kids | 26 Pcs Montessori Sorting & Stacking Educational Toy | Colorful Shape Sorter Puzzle 1-3 Years | Learning Activity Toy for Boys & Girls",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CTTSBWJC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CTTSBWJC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "SignoraWare Director High Microwave Safe Office Lunch Box Set with Bag at Rs.438.",
-      "price": 438,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0754BT569?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T02:20:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519243.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0754BT569.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0754BT569.01.LZZZZZZZ.jpg"
       ]
     }
   ]
