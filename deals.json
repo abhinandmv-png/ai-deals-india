@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29T09:52:21Z",
+  "updated_at": "2026-12-29T09:52:33Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 315 Novel Baby Wet Wipes 80 Wipes x Pack of 6 (480 Wipes) | Aloe Vera, Chamomile, Vitamin E Enriched | pH Balanced, Alcohol, Hypoallergenic & Paraben-Free | Soft Gentle Baby Wipes with Lid",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09GP8BLSM?tag=premiumde066c-21",
+      "posted_at": "2026-12-29T09:52:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520352.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09GP8BLSM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09GP8BLSM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 249 Pack of 6 Wonderchef Venice Stainless Steel Fork Set of 6 | Classic Design and Gloss Finish | 100% Food-Grade Stainless Steel | Non-Corrosive and Sturdy | Unbreakable | Easy to Clean",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CPYKVXZ4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CPYKVXZ4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "RR Signature 5 Star BLDC Ceiling Fan @2379",
-      "price": 2379,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CTTSBWJC?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T02:20:09Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519244.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CTTSBWJC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CTTSBWJC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
