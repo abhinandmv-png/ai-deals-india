@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T06:16:26Z",
+  "updated_at": "2026-12-30T06:16:32Z",
   "deals": [
+    {
+      "title": "AmazonBasics 2 Ply Facial Tissue Box ₹399",
+      "price": 399,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FM89LJQW?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T06:16:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FM89LJQW.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FM89LJQW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FM89LJQW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1615",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FLK7ZJDM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FLK7ZJDM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Red Tape Sneakers for Men at Rs.1331.",
-      "price": 1331,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HRPZBCTK?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T01:19:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519455.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HRPZBCTK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HRPZBCTK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
