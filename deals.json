@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T06:54:11Z",
+  "updated_at": "2026-12-30T06:54:20Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 189 Ant Esports AEKS100 Kitchen Weighing Machine/Food Scale for Health, Fitness, Shop,Home Baking & Cooking with Large LCD Display,Tare Function, OverLoad Indicator, Weigh Up to 10Kgs, 30 Months Warranty",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CP2FPPM5?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T06:54:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520566.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CP2FPPM5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CP2FPPM5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 301 Saffola Muesli Kesar Crunch with Flavour Pops, 700 gm | 15 in 1 Fruit and Nuts, Seeds, Millet & more | Cereals for breakfast rich in wholegrain, protein, fibre",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G39TCFQ3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G39TCFQ3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "3 Tier Steamer at Rs.1179",
-      "price": 1179,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DYTCL5NR?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T03:49:17Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519467.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DYTCL5NR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DYTCL5NR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
