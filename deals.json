@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T03:46:36Z",
+  "updated_at": "2026-12-30T03:52:00Z",
   "deals": [
+    {
+      "title": "66% Off : Lakme Matte Lip 3.5ml Liquid @421",
+      "price": 421,
+      "original_price": 1238,
+      "category": "Shopping",
+      "badge": "66% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DFVP9SQ6?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T03:52:00Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0DFVP9SQ6.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DFVP9SQ6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DFVP9SQ6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Apply coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B088TQJPSP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B088TQJPSP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 347 Gillette Mach 3 Turbo Shaving Razor For Men | Most Comfortable Shave | With 3D Flexi Head That Adjusts To Your Face",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09CF4S8V3?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T17:49:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519411.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09CF4S8V3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09CF4S8V3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
