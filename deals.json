@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T02:37:06Z",
+  "updated_at": "2026-12-30T02:46:21Z",
   "deals": [
+    {
+      "title": "Cello Opalware Dinner Set, 57Pc @2750",
+      "price": 2750,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C74JSF37?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T02:46:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520496.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C74JSF37.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C74JSF37.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "59% Off : Head & Shoulders 2-In-1 Shampoo + Conditioner @517",
       "price": 517,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BFX998FX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BFX998FX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 853 Reg. 1499 Bio Essence Bio-Age'Luxe Skin Expert Cream With Retinoid A | Retinol ++ | Firming, Fights Wrinkles & Fine Lines | Neck Firming | Anti Ageing Cream | 45G",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BNNMKRT5?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T16:51:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519395.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BNNMKRT5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BNNMKRT5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
