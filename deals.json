@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T13:39:09Z",
+  "updated_at": "2026-12-30T13:52:17Z",
   "deals": [
+    {
+      "title": "Bigmuscles Nutrition Nitra Isolate [1kg, Rich Chocolate] at Rs.1999",
+      "price": 1999,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DMVZ3WD2?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T13:52:17Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0DMVZ3WD2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DMVZ3WD2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DMVZ3WD2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Lavie Sport Duke 23L Laptop Backpack 1,749₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DR67GW52.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DR67GW52.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 85% Off On Branded Clothing. Aeropostale : FCUK : Amazon Fire TV Stick 4K Select at Rs.4,499",
-      "price": 4499,
-      "original_price": 29993,
-      "category": "Electronics",
-      "badge": "85% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CN3ZGJ6H?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T13:35:41Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0CN3ZGJ6H.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CN3ZGJ6H.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CN3ZGJ6H.01.LZZZZZZZ.jpg"
       ]
     }
   ]
