@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T18:09:37Z",
+  "updated_at": "2026-12-30T18:40:19Z",
   "deals": [
+    {
+      "title": ". PUMA Men's Track Suit 🔥 1,850₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DQ2JJB1C?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T18:40:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DQ2JJB1C.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DQ2JJB1C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DQ2JJB1C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 49 **Magic Eraser | Pack of 1 | No Scratch Multi-Surface Cleaning Sponge | Removes 100+ Tough Stains | Just Add Water | Walls, Kitchen, Bathroom, Shoes & Switch Boards**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DVGRGQ3T.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DVGRGQ3T.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 1899 Reg: 2499 UltraProlink 12 in 1 Tower Extension Board Surge Protector Multi-Port |8 AC Sockets, 3 USB-A + 1 Type-C Port 3.4A | Spike Guard | Higher Device Safety with ISI Approved Heavy Duty Cable-2m/6.5 ft",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CGNP4CVF?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T18:29:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519634.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CGNP4CVF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CGNP4CVF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
