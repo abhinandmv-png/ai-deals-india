@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T06:54:30Z",
+  "updated_at": "2026-12-30T06:54:40Z",
   "deals": [
+    {
+      "title": "Treo by Milton Glass Tea Mug Set of 6, 220 ml @298.",
+      "price": 298,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BLBBX8H7?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T06:54:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520568.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BLBBX8H7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BLBBX8H7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "5Kg at 425",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H75SWGD3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H75SWGD3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Upto 90% Off On Caprese Handbags 967",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "90% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00JJH0T6A?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T04:04:25Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519470.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00JJH0T6A.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00JJH0T6A.01.LZZZZZZZ.jpg"
       ]
     }
   ]
