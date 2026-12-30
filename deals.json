@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T06:54:20Z",
+  "updated_at": "2026-12-30T06:54:30Z",
   "deals": [
+    {
+      "title": "5Kg at 425",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B075754F89?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T06:54:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520567.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B075754F89.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B075754F89.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 189 Ant Esports AEKS100 Kitchen Weighing Machine/Food Scale for Health, Fitness, Shop,Home Baking & Cooking with Large LCD Display,Tare Function, OverLoad Indicator, Weigh Up to 10Kgs, 30 Months Warranty",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00JJH0T6A.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00JJH0T6A.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Upto 90% Off On Caprese Handbags 540",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "90% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G39TCFQ3?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T04:04:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519469.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G39TCFQ3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G39TCFQ3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
