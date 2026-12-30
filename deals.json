@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T10:24:08Z",
+  "updated_at": "2026-12-30T10:24:39Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 70% Off On GAP Clothing + Extra 10% Off. Women : Men : Girls : Boys : Apply Code : MYNGAP10 (Min. Order ₹1499) Half Price 💥️ 240 Ova News Ovulation Test Kit for women planning pregnancy | 6 LH Test Trips | ",
+      "price": 1499,
+      "original_price": 4997,
+      "category": "Fashion",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BPT49T6V?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T10:24:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520632.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BPT49T6V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BPT49T6V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "MRP Error 💥️ Sreedhareeyam Ayurveda Herbal Baby Cream Kajal for Newborn - From Renowned Eye Hospital, Authentic for Babies and Adults with Gooseberry, Sahadevi, Yashtimadhu and Castor Oil, Natural Black Color",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FP2YQWJL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FP2YQWJL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Flat 70-77% Off On ONLY Women Clothing. Dresses : Shirts : Trousers : Jeans : Tshirts : Tops : 299",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "77% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09D9NX13D?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T11:04:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09D9NX13D.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09D9NX13D.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09D9NX13D.01.LZZZZZZZ.jpg"
       ]
     }
   ]
