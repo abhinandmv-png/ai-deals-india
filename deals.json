@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T08:24:18Z",
+  "updated_at": "2026-12-30T08:24:27Z",
   "deals": [
+    {
+      "title": "@896 @2299",
+      "price": 896,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H9SZT78D?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T08:24:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520602.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H9SZT78D.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H9SZT78D.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@896 Amazon Basics USB Type-C Hub Dock ₹799",
       "price": 896,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08ZNJ88GK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08ZNJ88GK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@11989₹",
-      "price": 11989,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00FLYWNYQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T07:49:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519508.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00FLYWNYQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00FLYWNYQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
