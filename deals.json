@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T02:46:31Z",
+  "updated_at": "2026-12-30T02:46:40Z",
   "deals": [
+    {
+      "title": "2-Door Wooden Shoe Cabinet with Drawer Storage at Rs.8,024 💥 Apply Rs.4,000 Off Coupon Link:",
+      "price": 8024,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07FT2N6BV?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T02:46:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520498.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07FT2N6BV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07FT2N6BV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Helios Alton NXT Single Bed Without Storage at 4660/- Apply coupon 1000",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B081B496BT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B081B496BT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab Fast 🔥 240 (Coupon) Reg : 400+ Mother Sparsh Milky Baby Lotion-400ML | Extra Gentle Moisturizer Hypoallergenic & pH balanced | With Milk Protein, Coconut Oil & Shea Butter | No Parabens, No Mineral Oil | Safe for Ne",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C595BHR5?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T17:04:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519398.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C595BHR5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C595BHR5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
