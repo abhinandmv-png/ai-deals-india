@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T04:16:22Z",
+  "updated_at": "2026-12-30T04:31:29Z",
   "deals": [
+    {
+      "title": "Upto 70% Off On Blackberrys Men’s Clothing. Apply coupon @795",
+      "price": 795,
+      "original_price": 2650,
+      "category": "Fashion",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CBPGJZXC?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T04:31:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520535.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CBPGJZXC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CBPGJZXC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1341",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GDPKX5K5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GDPKX5K5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab FAST 🔥 378 Kleenex® 2 ply Facial Tissue Cube Box, 80 Pulls, Pack of 4 (Total 320 Sheets) (60042)",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01M9GCCFR?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T18:34:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519429.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01M9GCCFR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01M9GCCFR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
