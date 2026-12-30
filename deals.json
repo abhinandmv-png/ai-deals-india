@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T07:09:03Z",
+  "updated_at": "2026-12-30T07:09:15Z",
   "deals": [
+    {
+      "title": "@909",
+      "price": 909,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B4KH3Z4G?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T07:09:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520576.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B4KH3Z4G.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B4KH3Z4G.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "180",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0971GNY2S.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0971GNY2S.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Solimo Borosilicate Glass Lunch Boxe @499.",
-      "price": 499,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BX3VPJCW?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T05:49:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519482.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BX3VPJCW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BX3VPJCW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
