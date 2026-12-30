@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T12:39:08Z",
+  "updated_at": "2026-12-30T12:39:17Z",
   "deals": [
+    {
+      "title": ". Puma Men's Fierce Runner Running Shoe 2,099₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CPF31ZYY?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T12:39:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CPF31ZYY.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CPF31ZYY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CPF31ZYY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Neeman's Colourblocked Sneakers for Men 699 300 off Coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DCNVBFCL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DCNVBFCL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Havells Glace Plus 1000W Dry Iron 591 Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08WX6S5KF?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T12:44:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08WX6S5KF.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08WX6S5KF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08WX6S5KF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
