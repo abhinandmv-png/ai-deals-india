@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T04:02:14Z",
+  "updated_at": "2026-12-30T04:02:24Z",
   "deals": [
+    {
+      "title": "Faaaast @693",
+      "price": 693,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00JJH0M12?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T04:02:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B00JJH0M12.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00JJH0M12.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00JJH0M12.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Apply coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B073XQ8QXK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B073XQ8QXK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Crompton DX 750W Mixer Grinder 4 Jars 3 Stainless Steel 1L 3,099",
-      "price": 3,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H69TBSNW?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T18:05:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H69TBSNW.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H69TBSNW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H69TBSNW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
