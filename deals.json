@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T01:37:06Z",
+  "updated_at": "2026-12-30T01:46:22Z",
   "deals": [
+    {
+      "title": "[Apply 2% Coupon] The Man Company Black EDT & Night EDP Perfume Combo Gift Set for Men at Rs.431.",
+      "price": 431,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DH8DHS6Q?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T01:46:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520487.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DH8DHS6Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DH8DHS6Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Set Wet Luxury Perfume Gift Set (4x18ml) @199. **Apply 41% Off Coupon** :",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B083YCW1GD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B083YCW1GD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Puma Men's Rivel Sneaker 1644",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09HTJ1HZX?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T16:04:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09HTJ1HZX.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09HTJ1HZX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09HTJ1HZX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
