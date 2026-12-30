@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T06:54:40Z",
+  "updated_at": "2026-12-30T06:54:49Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 284 Reg: 499 Matrix Black, Blue, White Dial, Day & Date Functioning, Stainless Steel Strap Analog Watch for Men & Women",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BNHD7MM3?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T06:54:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520569.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BNHD7MM3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BNHD7MM3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Treo by Milton Glass Tea Mug Set of 6, 220 ml @298.",
       "price": 298,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C8DMLKP7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C8DMLKP7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Treo By Milton Opalware Dinner Set Of 6 @382.",
-      "price": 382,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H75SWGD3?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T04:50:26Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0H75SWGD3.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H75SWGD3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H75SWGD3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
