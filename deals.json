@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T02:46:21Z",
+  "updated_at": "2026-12-30T02:46:31Z",
   "deals": [
+    {
+      "title": "Helios Alton NXT Single Bed Without Storage at 4660/- Apply coupon 1000",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HC3PDJCY?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T02:46:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520497.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HC3PDJCY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HC3PDJCY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Cello Opalware Dinner Set, 57Pc @2750",
       "price": 2750,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C595BHR5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C595BHR5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 280 Honey Twigs Ginger Infused Honey - infused with ginger powder and extract | Honey, 240gms (8g x 30 Sachets) | For a Healthy Lifestyle",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BFX998FX?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T17:04:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519396.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BFX998FX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BFX998FX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
