@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T06:54:58Z",
+  "updated_at": "2026-12-30T06:55:14Z",
   "deals": [
+    {
+      "title": "581 + 2% coupon Meyer Neurozan - Enhance Cognitive Functions with Ginkgo Biloba, Serine, Choline, Magnesium - Stress Relief, Anxiety Support, and Sleep Health - Gluten-Free Multivitamin, 1 count, 30 capsules",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B018773CIO?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T06:55:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520572.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B018773CIO.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B018773CIO.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "549 GELIXER CollagenPep (Vanilla Flavour) Collagen Powder 150g, Premium Proven Japanese Bovine Collagen Peptides for Knee Pain Due to Osteoarthritis, Healthy Joint Wellness (Pack of 15 x 10g Sachets)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HN1XWCQ7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HN1XWCQ7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Milton Water Jug 1900 ml @119.",
-      "price": 119,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GC5WHGBG?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T05:34:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519480.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GC5WHGBG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GC5WHGBG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
