@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T01:46:22Z",
+  "updated_at": "2026-12-30T01:46:31Z",
   "deals": [
+    {
+      "title": "Pump'd Men's Training Basketball Co-ord Set - Tracksuit For Men at Rs.359.",
+      "price": 359,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G5JQFZTV?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T01:46:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520488.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G5JQFZTV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G5JQFZTV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "[Apply 2% Coupon] The Man Company Black EDT & Night EDP Perfume Combo Gift Set for Men at Rs.431.",
       "price": 431,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BMVVH1X9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BMVVH1X9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 1Kg at ₹660 Society Masala Chai — Five-Spice Indian Masala Tea, Real Cardamom Ginger Clove Black Pepper Lemongrass Blended Into Assam CTC, Hasmukhrai & Co. Since 1924 | 1 kg Pouch | No Flavouring",
-      "price": 660,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B083YCW1GD?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T16:05:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519387.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B083YCW1GD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B083YCW1GD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
