@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T01:31:21Z",
+  "updated_at": "2026-12-30T01:37:06Z",
   "deals": [
+    {
+      "title": "Set Wet Luxury Perfume Gift Set (4x18ml) @199. **Apply 41% Off Coupon** :",
+      "price": 199,
+      "original_price": 337,
+      "category": "Beauty",
+      "badge": "41% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GQHV7JJM?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T01:37:06Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0GQHV7JJM.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQHV7JJM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GQHV7JJM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Gym Equipment for Home Workout at Rs. 1614.",
       "price": 1614,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09HTJ1HZX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09HTJ1HZX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Lenovo LOQ Tower AMD Ryzen 7 8745HX (16GB RAM/512GB SSD/NVIDIA RTX 5060 8GB) 1,49,940 10,050 off with SBI Credit Card",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HGB6V5TJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T15:34:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HGB6V5TJ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HGB6V5TJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HGB6V5TJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
