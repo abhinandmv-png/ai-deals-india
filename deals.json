@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T01:46:51Z",
+  "updated_at": "2026-12-30T02:37:06Z",
   "deals": [
+    {
+      "title": "59% Off : Head & Shoulders 2-In-1 Shampoo + Conditioner @517",
+      "price": 517,
+      "original_price": 1261,
+      "category": "Beauty",
+      "badge": "59% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09N6VT7V6?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T02:37:06Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B09N6VT7V6.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09N6VT7V6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09N6VT7V6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "CareFoam Cervical Memory Foam Pillow for Neck Support at Rs.474.",
       "price": 474,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BNNMKRT5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BNNMKRT5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 💥 456₹ HP KM190 Wired Mouse and Keyboard Combo",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DXPQ8PSX?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T16:51:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519394.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DXPQ8PSX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DXPQ8PSX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
