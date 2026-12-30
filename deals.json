@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T05:32:05Z",
+  "updated_at": "2026-12-30T05:32:14Z",
   "deals": [
+    {
+      "title": "Solimo Plastic Storage Containers (12 x 750ml) @374.",
+      "price": 374,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BDRC429H?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T05:32:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520552.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BDRC429H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BDRC429H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lowest : HAVELLS 1800 Watt Room Heater @1290.",
       "price": 1290,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09R2JMNJ2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09R2JMNJ2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Mini Jug for Philips Coffee maker at Rs.690.",
-      "price": 690,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07NYFBZP8?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T00:49:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519450.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07NYFBZP8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07NYFBZP8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
