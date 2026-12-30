@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T13:52:17Z",
+  "updated_at": "2026-12-30T13:54:10Z",
   "deals": [
+    {
+      "title": "🔥🔥 599₹ pTron Studio w/ 60Hrs Playtime, Wireless Over-Ear Headphones",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FQJNJPPV?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T13:54:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520669.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FQJNJPPV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FQJNJPPV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bigmuscles Nutrition Nitra Isolate [1kg, Rich Chocolate] at Rs.1999",
       "price": 1999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DTJBRV99.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DTJBRV99.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". 89% Off : Cread Craft Kitchen Apron At 57 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "89% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DR67GW52?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T13:44:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519587.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DR67GW52.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DR67GW52.01.LZZZZZZZ.jpg"
       ]
     }
   ]
