@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T03:52:00Z",
+  "updated_at": "2026-12-30T04:01:21Z",
   "deals": [
+    {
+      "title": "Office Table at Rs.6112 Apply Coupon",
+      "price": 6112,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GPCD83KQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T04:01:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520512.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GPCD83KQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GPCD83KQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "66% Off : Lakme Matte Lip 3.5ml Liquid @421",
       "price": 421,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FS1WKY3R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FS1WKY3R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 780 EMBARK Pack Of 3 Fresh Perfumed Deodorant Spray For Men (My Life, My Time & My Story) - 150Ml Each | Gift Set Pack(Pack Of 1",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B088TQJPSP?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T17:50:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B088TQJPSP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B088TQJPSP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B088TQJPSP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
