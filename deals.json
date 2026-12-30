@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T12:39:17Z",
+  "updated_at": "2026-12-30T13:24:07Z",
   "deals": [
+    {
+      "title": ". Pepsodent Sensitive Care Toothpaste 75gm x 2 152₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GL22X6XD?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T13:24:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GL22X6XD.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GL22X6XD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GL22X6XD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Puma Men's Fierce Runner Running Shoe 2,099₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F9VNQ3QY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F9VNQ3QY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". IFB 8 Kg 5 Star Fully Automatic Front Load Washing Machine 32015 1250 Off Coupon 4125 Off With SBI EMI",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DCNVBFCL?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T12:59:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DCNVBFCL.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DCNVBFCL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DCNVBFCL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
