@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T18:40:30Z",
+  "updated_at": "2026-12-30T18:54:46Z",
   "deals": [
+    {
+      "title": "203 Myntra Grab : Upto 84% Off On The Indian Garage Co. Clothing. . Treo By Milton Opalware Dinner Set Of 6 363₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "84% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H75S954H?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T18:54:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H75S954H.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H75S954H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H75S954H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Panasonic 3W LED Downlight (Pack Of 2) 183₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HGM4F5S5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HGM4F5S5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "241",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CG1Z8RB3?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T18:44:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CG1Z8RB3.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CG1Z8RB3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CG1Z8RB3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
