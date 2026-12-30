@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T14:54:09Z",
+  "updated_at": "2026-12-30T15:09:15Z",
   "deals": [
+    {
+      "title": ". Morphy Richards 2 IN 1 750 W Sandwich Maker 2635",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D1YFRB3Y?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T15:09:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0D1YFRB3Y.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D1YFRB3Y.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D1YFRB3Y.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "363",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D6N6166W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D6N6166W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥️ 381 Z Magnetism Classic Talcum Powder for Men 200g | Woody & Musky Fragrance | Fights Body Odor | Long Lasting Freshness | Silky Smooth Deodorizing Talc | Suitable for All Skin Types | Pack of 2",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09CGWP8KC?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T15:44:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519610.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09CGWP8KC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09CGWP8KC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
