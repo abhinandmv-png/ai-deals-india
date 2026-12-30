@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T09:39:05Z",
+  "updated_at": "2026-12-30T09:54:07Z",
   "deals": [
+    {
+      "title": "Upto 83% Off On Men Winter Jacket's 50% Off : Wild Stone Edge Face Wash 100ml @92.",
+      "price": 92,
+      "original_price": 541,
+      "category": "Fashion",
+      "badge": "83% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07KSPKVGL?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T09:54:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07KSPKVGL.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07KSPKVGL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07KSPKVGL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lenovo ThinkBook 14, Intel Core 5 210H, 16GB RAM, 512GB SSD, Laptop @₹96,990 ₹8000 off with Indian Bank Credit Card",
       "price": 96990,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CM13J97X.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CM13J97X.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Flat 70-77% Off On ONLY Women Clothing. Dresses : Shirts : Trousers : Jeans : Tshirts : Tops : @1499 Other colour costs more 🔥",
-      "price": 1499,
-      "original_price": 6517,
-      "category": "Fashion",
-      "badge": "77% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F48DQ4N9?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T09:49:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519526.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F48DQ4N9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F48DQ4N9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
