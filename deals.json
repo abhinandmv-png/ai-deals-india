@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T04:01:31Z",
+  "updated_at": "2026-12-30T04:01:40Z",
   "deals": [
+    {
+      "title": "Apply coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G5XZ261V?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T04:01:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520515.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G5XZ261V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G5XZ261V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Apply coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H667K4WP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H667K4WP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 370 Protein Chef - Keto Almond Cookies (200g), High Protein, No added sugar, 1g net carbs per cookie, Lower in Carbs, Higher in protein",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09TSW28LK?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T17:50:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519415.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09TSW28LK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09TSW28LK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
