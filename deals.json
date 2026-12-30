@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T06:54:01Z",
+  "updated_at": "2026-12-30T06:54:11Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 301 Saffola Muesli Kesar Crunch with Flavour Pops, 700 gm | 15 in 1 Fruit and Nuts, Seeds, Millet & more | Cereals for breakfast rich in wholegrain, protein, fibre",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CWLP15LD?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T06:54:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520565.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CWLP15LD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CWLP15LD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "200",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DYTCL5NR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DYTCL5NR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Larah by Borosil Opalware Dinner Set, 35 Pcs @1524",
-      "price": 1524,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07THDMPSP?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T03:19:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519466.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07THDMPSP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07THDMPSP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
