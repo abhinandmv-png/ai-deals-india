@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T05:31:55Z",
+  "updated_at": "2026-12-30T05:32:05Z",
   "deals": [
+    {
+      "title": "Lowest : HAVELLS 1800 Watt Room Heater @1290.",
+      "price": 1290,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FMXCD9WG?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T05:32:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520551.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FMXCD9WG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FMXCD9WG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Edyell Motorcycle Bluetooth Headset @1,299 Apply Code：10OV7TIM at final payment page",
       "price": 1299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07NYFBZP8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07NYFBZP8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Coupon + ICICI CC ] ACTIVA Amazon 10L Storage Water Heater at Rs.2787.",
-      "price": 2787,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07V4LR779?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T00:49:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519449.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07V4LR779.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07V4LR779.01.LZZZZZZZ.jpg"
       ]
     }
   ]
