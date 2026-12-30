@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T04:02:53Z",
+  "updated_at": "2026-12-30T04:07:00Z",
   "deals": [
+    {
+      "title": "Puma Unisex Running Shoe @1039",
+      "price": 1039,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09XV5PHDQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T04:07:00Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B09XV5PHDQ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09XV5PHDQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09XV5PHDQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Apply coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GX79GK44.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GX79GK44.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 190 NILOUFER Cafe Platinum Tea Powder 250gms | Strong Assam & Aromatic Blend | Premium Loose Leaf Chai for Rich Taste & Flavour",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08NF96877?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T18:21:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519426.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08NF96877.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08NF96877.01.LZZZZZZZ.jpg"
       ]
     }
   ]
