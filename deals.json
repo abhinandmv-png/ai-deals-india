@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T09:54:07Z",
+  "updated_at": "2026-12-30T09:54:17Z",
   "deals": [
+    {
+      "title": "@299",
+      "price": 299,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/9389432359?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T09:54:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520618.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/9389432359.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/9389432359.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 83% Off On Men Winter Jacket's 50% Off : Wild Stone Edge Face Wash 100ml @92.",
       "price": 92,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GZL5FK2M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GZL5FK2M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "246",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CM13J97X?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T10:19:23Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CM13J97X.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CM13J97X.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CM13J97X.01.LZZZZZZZ.jpg"
       ]
     }
   ]
