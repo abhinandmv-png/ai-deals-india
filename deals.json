@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T10:54:12Z",
+  "updated_at": "2026-12-30T10:54:20Z",
   "deals": [
+    {
+      "title": ". LG 24G411B 60 cm (24 Inch) Ultragear FHD(1920 x 1080) IPS Gaming Monitor 8,399",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HFSTXB48?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T10:54:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HFSTXB48.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HFSTXB48.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HFSTXB48.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Morphy Richards AT 200 Bread Toaster 700W 2 slices 6 Different Browning 1,690₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CHMB39H5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CHMB39H5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AGARO Blaze USB 3.0 to Type C OTG Adapter, Compatible with Thunderbolt to USB Adapter, Laptops Including MacBook Pro, Air and All Type-C Devices, Portable and High-Speed Data Transfer @99₹",
-      "price": 99,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07PFJ5W31?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T11:34:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519559.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07PFJ5W31.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07PFJ5W31.01.LZZZZZZZ.jpg"
       ]
     }
   ]
