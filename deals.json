@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T02:46:40Z",
+  "updated_at": "2026-12-30T03:16:21Z",
   "deals": [
+    {
+      "title": "Treo by Milton Dinner Set of 35 pcs @₹1,439.",
+      "price": 1439,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H36RML5T?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T03:16:21Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520499.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H36RML5T.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H36RML5T.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "2-Door Wooden Shoe Cabinet with Drawer Storage at Rs.8,024 💥 Apply Rs.4,000 Off Coupon Link:",
       "price": 8024,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09KGJ4HX3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09KGJ4HX3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 362 Reg: 600+ Mother Sparsh Plant Powered Baby Laundry Liquid Detergent With Bio - Enzymes and Eucalyptus Oil | Without Dyes & Optical Brighteners -1 Litre",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B081B496BT?tag=premiumde066c-21",
-      "posted_at": "2026-12-24T17:19:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519401.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B081B496BT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B081B496BT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
