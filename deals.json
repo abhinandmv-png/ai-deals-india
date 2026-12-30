@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-30T15:24:21Z",
+  "updated_at": "2026-12-30T15:24:29Z",
   "deals": [
+    {
+      "title": "58",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H6PNKGCX?tag=premiumde066c-21",
+      "posted_at": "2026-12-30T15:24:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H6PNKGCX.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H6PNKGCX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H6PNKGCX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "29",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08WKFSN84.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08WKFSN84.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Solimo Stainless Steel Insulated Flask 1000 ml 459₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08FXNP7CH?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T15:59:42Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08FXNP7CH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08FXNP7CH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08FXNP7CH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
