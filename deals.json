@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T04:54:39Z",
+  "updated_at": "2026-12-31T04:54:49Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 159 Sunny Herbals Arnica Shampoo | Reduces Hair Fall | Strengthens Hair from Roots | Soothes Itchy Scalp | Controls Dandruff | Adds Natural Shine | Made with Arnica & Catharis | For All Hair Types, 250 ml",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B093GQ9QL5?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T04:54:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520805.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B093GQ9QL5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B093GQ9QL5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Grab : Upto 84% Off On The Indian Garage Co. Clothing. Myntra : Upto 80% Off On Bewakoof Clothing. Men : Women : Grab 💥️ 166 Reg: 250+ Saffola 25g High Protein Oats | 14g Fibre | 400g | No Refined Sugar | With Alm",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GNJ2CB8N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GNJ2CB8N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". ZOUK Weekender Duffle Bag 🔥 1,472₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DZ7ZR66N?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T10:41:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519723.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DZ7ZR66N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DZ7ZR66N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
