@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T02:54:53Z",
+  "updated_at": "2026-12-31T02:55:01Z",
   "deals": [
+    {
+      "title": "Pigeon Electric Kettle 1.5 L, 1300 Watt @449",
+      "price": 449,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07WMS7TWB?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T02:55:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520785.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07WMS7TWB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07WMS7TWB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "500ml @99 Apply coupon",
       "price": 99,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BXWQ5BZY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BXWQ5BZY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Looooooot 🔥 Foldable 5-Step Ladder at ₹638 Check At your location",
-      "price": 638,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D1MMF994?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T07:10:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519692.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D1MMF994.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D1MMF994.01.LZZZZZZZ.jpg"
       ]
     }
   ]
