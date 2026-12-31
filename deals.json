@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T05:26:20Z",
+  "updated_at": "2026-12-31T05:26:29Z",
   "deals": [
+    {
+      "title": "Looooooot 🔥 1829 Other colour 7k+",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D181N2XW?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T05:26:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520817.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D181N2XW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D181N2XW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Flipkart Loot : Upto 85% Off On Branded Shoe (Limited Stock). Master Link : Puma : Adidas : Reebok : Campus : Redtape : Ducati : Crocs : Grab 💥️ 681 + 3% Expanding Cookware Organizer Space Saving Storage For Pan Lids Bak",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G5288XKZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G5288XKZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Ambrane 20000mAh Powerbank with in-Build Type C Cable 1,899₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DZHF6N9Q?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T12:55:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519744.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DZHF6N9Q.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DZHF6N9Q.01.LZZZZZZZ.jpg"
       ]
     }
   ]
