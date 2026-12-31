@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T14:09:46Z",
+  "updated_at": "2026-12-31T14:24:30Z",
   "deals": [
+    {
+      "title": "🔥🔥 789₹ Ant Esports KM1610 LED Wired Gaming Keyboard and Mouse Combo",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CMXQN2B4?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T14:24:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520911.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CMXQN2B4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CMXQN2B4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "316 Reg: 500+ DeHaat Honest Farms | Pesticide-Free | Phool Makhana Premium Mithila Makhana 200g | Festive Special | Unflavoured | Vrat Friendly | Fasting Special | Naturally Contains Protein",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B093T57RZ7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B093T57RZ7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Mini Fridge Single Door at Rs.5036.",
-      "price": 5036,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DSWJW3H2?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T03:56:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519838.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DSWJW3H2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DSWJW3H2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
