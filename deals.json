@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T13:54:47Z",
+  "updated_at": "2026-12-31T13:54:56Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 717 Fevicol Marine - Fast Setting | Best in class waterproof adhesive | Superior Coverage | Bonds with Plywood, Laminates | 2Kg",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08BPJQTYV?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T13:54:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520907.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08BPJQTYV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08BPJQTYV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 599 KNYA Men's Short Sleeve Short Length Lab Coat | Medical White Coat with 3 Pockets for Doctors, Nurses & Medical Students | Laboratory Uniform, Male Medical Apron for Science Lab",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09P8VB1QC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09P8VB1QC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "HOMLY Twist Portable Cordless Blender at 1048/- Apply coupon 659",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HDVYS8WF?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T02:56:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519833.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HDVYS8WF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HDVYS8WF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
