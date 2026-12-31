@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T01:39:27Z",
+  "updated_at": "2026-12-31T01:39:36Z",
   "deals": [
+    {
+      "title": "Lifelong Portable Mini Fan with LED Light at Rs.603.",
+      "price": 603,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GT5FHB6N?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T01:39:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520772.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GT5FHB6N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GT5FHB6N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "boAt Swift Lynk Hub with Type-C PD 100W 2-Way Port, at Rs.299.",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DZCY112K.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DZCY112K.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Milton cooker 73% off @ 900 Apply coupon",
-      "price": 900,
-      "original_price": 3333,
-      "category": "Shopping",
-      "badge": "73% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GMFR8BD5?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T03:25:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519659.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GMFR8BD5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GMFR8BD5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
