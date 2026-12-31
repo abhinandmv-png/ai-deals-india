@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T13:54:56Z",
+  "updated_at": "2026-12-31T14:07:38Z",
   "deals": [
+    {
+      "title": "MILTON Aspire 1500 Serving Casserole, 1180ml @199.",
+      "price": 199,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CQTLNRC6?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T14:07:37Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0CQTLNRC6.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CQTLNRC6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CQTLNRC6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 717 Fevicol Marine - Fast Setting | Best in class waterproof adhesive | Superior Coverage | Bonds with Plywood, Laminates | 2Kg",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CF8D8K1M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CF8D8K1M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Tata Coffee Gold Original, 50g Jar @145",
-      "price": 145,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09P8VB1QC?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T03:26:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B09P8VB1QC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09P8VB1QC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09P8VB1QC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
