@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T05:24:40Z",
+  "updated_at": "2026-12-31T05:26:09Z",
   "deals": [
+    {
+      "title": "Solimo Stainless Steel Bottles Set of 3, 1L Each @459.",
+      "price": 459,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C7BVXB7N?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T05:26:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520815.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C7BVXB7N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C7BVXB7N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "FAST : Solimo Stainless Steel Lunch Box, Set of 7 @342. Apply ₹294 Off Coupon :",
       "price": 342,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B097G723NR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B097G723NR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Giordano Analog Watch for Men 2,477₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G4CH9XY9?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T11:55:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519734.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G4CH9XY9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G4CH9XY9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
