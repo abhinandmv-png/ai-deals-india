@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T16:36:30Z",
+  "updated_at": "2026-12-31T17:36:34Z",
   "deals": [
+    {
+      "title": "277",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G813XR4L?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T17:36:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520956.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G813XR4L.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G813XR4L.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Orient Electric Enamour Classic Neo 15L 6550",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09WMN19YL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09WMN19YL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 422 + 5% Coupon PrimaBaby Cotton Squares, Soft & Gentle, Chemical Free, 60 Pieces Pack of 2",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09BF9Q3YD?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T12:41:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519911.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09BF9Q3YD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09BF9Q3YD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
