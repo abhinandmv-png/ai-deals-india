@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T03:24:20Z",
+  "updated_at": "2026-12-31T03:39:20Z",
   "deals": [
+    {
+      "title": "Puma Womens Lightstorm Sneaker @1090",
+      "price": 1090,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CYGWT5H8?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T03:39:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520790.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CYGWT5H8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CYGWT5H8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 384 **Sunny Herbals Aloevera Calendula Cream | Helps with Dry Skin | Reduces Hyperpigmentation | Fades Melasma | Soothes Skin Issues | Deeply Hydrates | With Aloe Vera & Calendula| Natural Nourishment, 500 gm**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C1JPLCWS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C1JPLCWS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab @859",
-      "price": 859,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FDKKFJ58?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T07:40:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519696.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FDKKFJ58.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FDKKFJ58.01.LZZZZZZZ.jpg"
       ]
     }
   ]
