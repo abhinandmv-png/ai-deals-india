@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T07:52:24Z",
+  "updated_at": "2026-12-31T08:07:26Z",
   "deals": [
+    {
+      "title": "Parachute Advansed Shampoo 650ml @200. Apply 50% Off Coupon :",
+      "price": 200,
+      "original_price": 400,
+      "category": "Beauty",
+      "badge": "50% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GQV6ZD9S?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T08:07:26Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0GQV6ZD9S.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQV6ZD9S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GQV6ZD9S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "RR Signature Exhaust Fan @549.",
       "price": 549,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HWY1BWCD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HWY1BWCD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. 84% Off : Nail Clipper Set (Set of 4) At 82 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "84% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F4KPFWQ5?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T14:55:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519762.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F4KPFWQ5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F4KPFWQ5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
