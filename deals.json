@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T09:39:24Z",
+  "updated_at": "2026-12-31T09:54:57Z",
   "deals": [
+    {
+      "title": "Sony DualSense Wireless Controller Ice Blue @4390",
+      "price": 4390,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09SM6ML4K?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T09:54:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09SM6ML4K.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09SM6ML4K.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09SM6ML4K.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loot @1",
       "price": 1,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DJM5KZFS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DJM5KZFS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥️ 282 Reg: 499 True Elements Wholegrain Premium Quinoa 1kg - High Fibre Supergrain",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01LEMUGFG?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T16:26:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519779.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01LEMUGFG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01LEMUGFG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
