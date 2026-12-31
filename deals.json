@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T02:54:32Z",
+  "updated_at": "2026-12-31T02:54:42Z",
   "deals": [
+    {
+      "title": "300ml set of 6 @322",
+      "price": 322,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HRZZQZ5C?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T02:54:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520782.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HRZZQZ5C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HRZZQZ5C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "15.6-Inch Water-Resistant Laptop Sleeve with Handle - Pack of 2 @299",
       "price": 299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DGGLZ2ZH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DGGLZ2ZH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Solimo Plastic Storage Jar & Container Set of 6 at Rs.255 💥 Link: Other Colours Selling at Rs.411",
-      "price": 255,
-      "original_price": 411,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CCVFR17C?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T05:55:44Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CCVFR17C.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CCVFR17C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CCVFR17C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
