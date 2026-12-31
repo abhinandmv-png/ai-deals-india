@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T14:55:16Z",
+  "updated_at": "2026-12-31T15:06:26Z",
   "deals": [
+    {
+      "title": "99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DTYY9G4Z?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T15:06:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520927.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DTYY9G4Z.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DTYY9G4Z.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Bajaj Instant 5L Water Heater 🔥 3,599₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D5QQL1K2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D5QQL1K2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "199",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BMV1DGJN?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T06:51:13Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0BMV1DGJN.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BMV1DGJN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BMV1DGJN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
