@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T18:06:41Z",
+  "updated_at": "2026-12-31T18:07:35Z",
   "deals": [
+    {
+      "title": "Skechers Rosencrans Canada Red Watch @793.",
+      "price": 793,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FX5ZBVLC?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T18:07:34Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0FX5ZBVLC.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FX5ZBVLC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FX5ZBVLC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". SafeWash Top Load Matic Liquid Detergent 1.8 L Refill Pouch 199₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07JVNDQCN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07JVNDQCN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 286 Pigeon Liquid Cleanser for Baby Toys & Vegetables | Gentle Natural Formula | Food-Grade Standard | Fragrance-Neutral | 200 ml Each | Pack of 2 (Refill Pack)",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B079RWL222?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T14:56:17Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519922.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B079RWL222.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B079RWL222.01.LZZZZZZZ.jpg"
       ]
     }
   ]
