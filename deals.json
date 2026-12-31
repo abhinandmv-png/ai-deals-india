@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T01:09:27Z",
+  "updated_at": "2026-12-31T01:24:18Z",
   "deals": [
+    {
+      "title": "ROWLANS Fashionable Mens Beach Slippers at Rs.468.",
+      "price": 468,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DVYYR6M2?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T01:24:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520767.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DVYYR6M2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DVYYR6M2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ZEBRONICS Wireless Headphones at Rs.2699.",
       "price": 2699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BNVNGXL3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BNVNGXL3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Goldmedal Voltup Universal Travel Adapter at Rs.877.",
-      "price": 877,
-      "original_price": null,
-      "category": "Travel",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FPWPBSR7?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T01:55:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519652.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FPWPBSR7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FPWPBSR7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
