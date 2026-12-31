@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T14:54:31Z",
+  "updated_at": "2026-12-31T14:54:40Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 227 + 2% Coupon GREEN WORTH Pure Aloe Vera Gel for face, skin and hair | with Vit B3, E and Pro-Vit B5 | 200 gms",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B084RJ3XQ9?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T14:54:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520922.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B084RJ3XQ9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B084RJ3XQ9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 342 Reg: 700+ Amazon Brand - Supples Baby Wet Wipes | 432 Wipes | 72 Wipes x 6 Packs | Enriched With Aloe Vera and Vitamin E | Alcohol-Free and Paraben-Free | Pure Water-Based formulation",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HFKKRLX1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HFKKRLX1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "62% Off : Maybelline New York Sunkisser Highlighter + Blush @265.",
-      "price": 265,
-      "original_price": 697,
-      "category": "Shopping",
-      "badge": "62% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CWS29GZ2?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T05:36:12Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0CWS29GZ2.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CWS29GZ2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CWS29GZ2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
