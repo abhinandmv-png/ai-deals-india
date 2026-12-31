@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T13:54:38Z",
+  "updated_at": "2026-12-31T13:54:47Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 599 KNYA Men's Short Sleeve Short Length Lab Coat | Medical White Coat with 3 Pockets for Doctors, Nurses & Medical Students | Laboratory Uniform, Male Medical Apron for Science Lab",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09PRM999J?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T13:54:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520905.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09PRM999J.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09PRM999J.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "305 + 3% Coupon Moha Herbal Hair Conditioner with Aloe Vera, Jojoba, Almond & Olive Oil for Soft, Silky, Smooth & Tangle-Free Hair | Ayurvedic Hydration for Dry & Frizzy Hair | Locks in Moisture, Repairs and Nourishes De",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HDVYS8WF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HDVYS8WF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "MELVIS 41L Expandable Travel Bag for Women at Rs.272.",
-      "price": 272,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HHXFWQJB?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T02:11:34Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HHXFWQJB.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HHXFWQJB.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HHXFWQJB.01.LZZZZZZZ.jpg"
       ]
     }
   ]
