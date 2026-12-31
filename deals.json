@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T05:54:42Z",
+  "updated_at": "2026-12-31T05:54:51Z",
   "deals": [
+    {
+      "title": "King Size Bed Without Storage @10,749 Apply 4000₹ Off Coupon :",
+      "price": 10749,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GQBSVK7M?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T05:54:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520822.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GQBSVK7M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GQBSVK7M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1210",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FFN61TFZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FFN61TFZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "TVS Racing Anti Matter Full Face Helmet @ Rs.1994",
-      "price": 1994,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F1MPPGCD?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T13:51:00Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0F1MPPGCD.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F1MPPGCD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F1MPPGCD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
