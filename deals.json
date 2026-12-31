@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T15:51:25Z",
+  "updated_at": "2026-12-31T15:51:32Z",
   "deals": [
+    {
+      "title": ". Razer DeathAdder Ergonomic Wired Gaming Mouse 1399",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B092R71V77?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T15:51:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B092R71V77.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B092R71V77.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B092R71V77.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "481",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FHFZDT4M.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FHFZDT4M.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "MILTON Big Candy Tiffin Lunch Box Rs. 140",
-      "price": 140,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FH6PTQ7C?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T08:51:06Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0FH6PTQ7C.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FH6PTQ7C.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FH6PTQ7C.01.LZZZZZZZ.jpg"
       ]
     }
   ]
