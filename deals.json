@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T05:09:43Z",
+  "updated_at": "2026-12-31T05:24:25Z",
   "deals": [
+    {
+      "title": "TOSAA Triply Tasla with Glass Lid (2000 ml) @596.",
+      "price": 596,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H7XHVQZ9?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T05:24:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520812.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H7XHVQZ9.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H7XHVQZ9.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 700 Scotch-Brite Long Wiper, Superior TPE Blade (Blade Length: 30 cm), Streak Free Clean, Lightweight, Indoor and Outdoor Cleaning, Mopping (Pack of 2)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07P6VW9GQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07P6VW9GQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "23099 reg: 2999 Pigeon By Stovekraft ABS Plastic Acer Plus Induction Cooktop 1800 Watts With Feather Touch Control - Black",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0832W3B7Q?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T11:25:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519730.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0832W3B7Q.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0832W3B7Q.01.LZZZZZZZ.jpg"
       ]
     }
   ]
