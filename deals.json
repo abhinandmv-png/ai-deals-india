@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T17:51:28Z",
+  "updated_at": "2026-12-31T17:51:38Z",
   "deals": [
+    {
+      "title": "950",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CGXB5ZDP?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T17:51:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520959.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CGXB5ZDP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CGXB5ZDP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "825",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GYSTDF2B.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GYSTDF2B.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 4756 Reg: 7000+ TAG Gamerz Aurora Mid-Tower Gaming Cabinet | Curved Tempered Glass Front & Side Panels | 6X ARGB Infinity Mirror Fans | ATX/M-ATX/ITX | 360mm Radiator Support | USB Type-C 3.2 Gen2 | Black",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FQJJYY68?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T12:56:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519913.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FQJJYY68.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FQJJYY68.01.LZZZZZZZ.jpg"
       ]
     }
   ]
