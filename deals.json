@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T02:24:39Z",
+  "updated_at": "2026-12-31T02:39:25Z",
   "deals": [
+    {
+      "title": "Lifelong Ear Cleaning Tool With Camera at Rs.899.",
+      "price": 899,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C14JXXRR?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T02:39:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520778.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C14JXXRR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C14JXXRR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@1299",
       "price": 1299,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F1TVN86Y.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F1TVN86Y.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Larah by Borosil Opalware Dinner Set 36Pcs @1559",
-      "price": 1559,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C7MGW6ZC?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T04:40:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519670.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C7MGW6ZC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C7MGW6ZC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
