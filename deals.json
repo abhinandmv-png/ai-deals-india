@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T13:54:29Z",
+  "updated_at": "2026-12-31T13:54:38Z",
   "deals": [
+    {
+      "title": "305 + 3% Coupon Moha Herbal Hair Conditioner with Aloe Vera, Jojoba, Almond & Olive Oil for Soft, Silky, Smooth & Tangle-Free Hair | Ayurvedic Hydration for Dry & Frizzy Hair | Locks in Moisture, Repairs and Nourishes De",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0743DJKZC?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T13:54:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520904.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0743DJKZC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0743DJKZC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Crompton Wave Star 400MM Table Fan 2035",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HHXFWQJB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HHXFWQJB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Lee Cooper Multifunction Black Square Dial Men's Watch at Rs.4588.",
-      "price": 4588,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DF7T58TK?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T02:11:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519829.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DF7T58TK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DF7T58TK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
