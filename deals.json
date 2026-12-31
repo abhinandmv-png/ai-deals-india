@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T12:39:29Z",
+  "updated_at": "2026-12-31T12:54:30Z",
   "deals": [
+    {
+      "title": ". EcoLink Pocket Pal Handheld Fan (Beige) 1134",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GD8Q28V5?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T12:54:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GD8Q28V5.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GD8Q28V5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GD8Q28V5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". CELLO Foldable Plastic Cabinet | 4 Tier Cabinet | Multipurpose Storage Organizers 2,258₹",
       "price": 2258,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DQ7NXG35.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DQ7NXG35.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Head & Shoulders , Anti Dandruff Shampoo 340ml 205₹",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0769LRX82?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T19:25:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0769LRX82.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0769LRX82.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0769LRX82.01.LZZZZZZZ.jpg"
       ]
     }
   ]
