@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T04:39:33Z",
+  "updated_at": "2026-12-31T04:39:44Z",
   "deals": [
+    {
+      "title": "Razer DeathAdder Essential Gaming Mouse for ₹1,399",
+      "price": 1399,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B094Q1GJSD?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T04:39:44Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520799.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B094Q1GJSD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B094Q1GJSD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Solimo Stainless Lunch Box Set of 4 with Fabric Bag ₹341",
       "price": 341,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C4DNVPX5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C4DNVPX5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". GIGABYTE GV-N506TWF2OC-8GD Graphics Card 68,250",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F5B8KQJR?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T10:10:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0F5B8KQJR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F5B8KQJR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F5B8KQJR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
