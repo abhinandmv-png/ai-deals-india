@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T14:54:50Z",
+  "updated_at": "2026-12-31T14:54:59Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 204 Reg: 300+ Society One Minute Tea | Pack of 24 | Travel Pack | Masala Tea | 336 g | Strong blend | Made with Indian spices | Pack of 1",
+      "price": null,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C1K8HJCR?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T14:54:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520924.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C1K8HJCR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C1K8HJCR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 100 + 10% Coupon Society One Minute Tea | Ginger Lemongrass Flavour | Made with Lemongrass & Ginger | Flavoured Instant Tea | 14g X 10 Sachets (140g) | Pack of 1",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FPRC6S38.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FPRC6S38.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Solimo Ceramic 16 Piece Polka Dot Dinner Set for ₹1,442",
-      "price": 1442,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B7S5R36N?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T05:41:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519853.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B7S5R36N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B7S5R36N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
