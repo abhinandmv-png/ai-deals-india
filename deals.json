@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T03:54:21Z",
+  "updated_at": "2026-12-31T04:24:27Z",
   "deals": [
+    {
+      "title": "Kidsmate Supernova 20T Fat Tire Cycle (20 x 3.0) ₹4,299",
+      "price": 4299,
+      "original_price": null,
+      "category": "Toys",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GL2YM81V?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T04:24:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520796.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GL2YM81V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GL2YM81V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@1699 Apply coupon",
       "price": 1699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C7MH41GZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C7MH41GZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Upto 77% Off On The Indian Garage Co Sweater For Men @825",
-      "price": 825,
-      "original_price": 3587,
-      "category": "Shopping",
-      "badge": "77% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07BRRFKJL?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T08:55:50Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519702.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07BRRFKJL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07BRRFKJL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
