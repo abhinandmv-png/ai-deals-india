@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T04:54:23Z",
+  "updated_at": "2026-12-31T04:54:39Z",
   "deals": [
+    {
+      "title": "Myntra Grab : Upto 84% Off On The Indian Garage Co. Clothing. Myntra : Upto 80% Off On Bewakoof Clothing. Men : Women : Grab 💥️ 166 Reg: 250+ Saffola 25g High Protein Oats | 14g Fibre | 400g | No Refined Sugar | With Alm",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "84% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GGJ2TH8Z?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T04:54:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GGJ2TH8Z.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GGJ2TH8Z.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GGJ2TH8Z.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra Grab : Upto 84% Off On The Indian Garage Co. Clothing. Myntra : Upto 80% Off On Bewakoof Clothing. Men : Women : Grab 💥️ 550 Reg: 800+ Saffola Cold Pressed Coconut Oil, 0 Trans fat, No chemicals or heat, Unrefined",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DZ7ZR66N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DZ7ZR66N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". French Connection Xylok Automatic Grey Dial Watch for Men 5,936₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G5Q1QSJZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T10:40:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0G5Q1QSJZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G5Q1QSJZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G5Q1QSJZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
