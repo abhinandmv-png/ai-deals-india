@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T14:39:51Z",
+  "updated_at": "2026-12-31T14:54:31Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 342 Reg: 700+ Amazon Brand - Supples Baby Wet Wipes | 432 Wipes | 72 Wipes x 6 Packs | Enriched With Aloe Vera and Vitamin E | Alcohol-Free and Paraben-Free | Pure Water-Based formulation",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07QN6MGF7?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T14:54:30Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520920.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07QN6MGF7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07QN6MGF7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab FAST 💥️ 183 Reg: 499 Novel Baby Wet Wipes 80 Wipes x Pack of 3 (240 Wipes) | Aloe Vera, Chamomile, Vitamin E Enriched | pH Balanced, Alcohol, Hypoallergenic & Paraben-Free | Soft Gentle Baby Wipes with Lid",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CWS29GZ2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CWS29GZ2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Myntra : Upto 83% Off On Wildcraft Clothing. Men : Women : Puma Men Reeping XT Sneaker @1092",
-      "price": 1092,
-      "original_price": 6424,
-      "category": "Fashion",
-      "badge": "83% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07FNVB8WF?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T04:56:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519850.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07FNVB8WF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07FNVB8WF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
