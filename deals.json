@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T08:52:25Z",
+  "updated_at": "2026-12-31T08:54:25Z",
   "deals": [
+    {
+      "title": "AGARO Hobby Knife Set, 29 pcs ₹299 👉🏻",
+      "price": 299,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09WQHH3HZ?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T08:54:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09WQHH3HZ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09WQHH3HZ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09WQHH3HZ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Hit Anti Roach Gel Pack Of 1 At.150",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DN5RF4PF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DN5RF4PF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Lakmé 9to 5 Hya Beach Edit SPF Blush Weekend Flush Creamy 478₹",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GGBQM7YR?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T15:55:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GGBQM7YR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GGBQM7YR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GGBQM7YR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
