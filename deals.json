@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T18:07:35Z",
+  "updated_at": "2026-12-31T18:21:30Z",
   "deals": [
+    {
+      "title": ". Bumtum Baby Stroller for 6-36 Months - with Adjustable Backrest 2,999₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CP9JPTGF?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T18:21:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CP9JPTGF.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CP9JPTGF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CP9JPTGF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Skechers Rosencrans Canada Red Watch @793.",
       "price": 793,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HG52YFFX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HG52YFFX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Solimo Shot Glass Set Of 6, 30ml at 193.",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07JVNDQCN?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T15:06:20Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B07JVNDQCN.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07JVNDQCN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07JVNDQCN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
