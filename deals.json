@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T18:51:35Z",
+  "updated_at": "2026-12-31T18:51:43Z",
   "deals": [
+    {
+      "title": "213",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HGGM9JBX?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T18:51:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HGGM9JBX.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HGGM9JBX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HGGM9JBX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "36",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07G184SJ2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07G184SJ2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "grab fast 🔥 285 + 3% coupon Pintola 25g High Protein Dark Chocolate & Cranberry Muesli 400g, No Refined Sugar, High Fibre, Breakfast Cereal",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D86Y26XQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T15:56:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519936.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D86Y26XQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D86Y26XQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
