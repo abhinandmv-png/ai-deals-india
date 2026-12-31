@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T05:26:29Z",
+  "updated_at": "2026-12-31T05:54:22Z",
   "deals": [
+    {
+      "title": "Havells Dry Iron Adore Plus 1100 Watts, Iron Press, Greblon Non Sick Soleplate with German Technology, Shock Proof Body, Aerodynamic Design, 360° Swivel Cord, 2 Year Manufacturer Warranty (Black) Deal Price ₹625",
+      "price": 625,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FRG1B53N?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T05:54:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520819.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FRG1B53N.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FRG1B53N.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Looooooot 🔥 1829 Other colour 7k+",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GNBWWW46.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GNBWWW46.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Boldfit Sneakers for Men 649",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G5288XKZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T12:56:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0G5288XKZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G5288XKZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G5288XKZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
