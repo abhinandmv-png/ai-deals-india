@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T15:06:26Z",
+  "updated_at": "2026-12-31T15:06:37Z",
   "deals": [
+    {
+      "title": "206 Mr Muscle Kitchen Cleaner - 450 ml",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B011972YC4?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T15:06:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520929.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B011972YC4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B011972YC4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "99",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DQYF6DQD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DQYF6DQD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Eitheo Indoor Hanging Table Tennis Set for Kids @145",
-      "price": 145,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D5QQL1K2?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T06:56:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0D5QQL1K2.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D5QQL1K2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D5QQL1K2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
