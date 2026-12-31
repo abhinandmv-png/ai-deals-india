@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T05:09:23Z",
+  "updated_at": "2026-12-31T05:09:34Z",
   "deals": [
+    {
+      "title": "Reversible Quilt Blanket @ 699",
+      "price": 699,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B076BSFTSN?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T05:09:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520809.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B076BSFTSN.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B076BSFTSN.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 349 Amazon Brand - Presto! Naphthalene Balls | 1 Kg | 200 Gram X 5 Packs",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B079TQSV9S.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B079TQSV9S.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "149 reg: 299 Portronics iKonnect C Pro Type C to 3.5 mm Audio Jack Connector with DAC Headphone Converter Adapter Compatible with iPhone 15 Pro Max/15 Pro/15 Plus, Galaxy S23/S22/S21/S208 & Other Type C Phones",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CVN4DNWY?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T11:11:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519728.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CVN4DNWY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CVN4DNWY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
