@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T16:21:50Z",
+  "updated_at": "2026-12-31T16:36:30Z",
   "deals": [
+    {
+      "title": ". Orient Electric Enamour Classic Neo 15L 6550",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C81V8G64?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T16:36:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C81V8G64.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C81V8G64.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C81V8G64.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "193",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09BF9Q3YD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09BF9Q3YD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab FAST 🔥 410 ( Apply 20% Coupon ) PhotonMax Power Display, Aesthetic Unbreakable, 100W 5Amp Fast Charging Type A/C to Type-C, Nylon Braided Cable for Smartphones, Tablets, Laptops, PD Technology 1.2 Meter",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H1HCVY7G?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T12:26:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519910.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H1HCVY7G.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H1HCVY7G.01.LZZZZZZZ.jpg"
       ]
     }
   ]
