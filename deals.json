@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T04:55:07Z",
+  "updated_at": "2026-12-31T05:09:23Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 349 Amazon Brand - Presto! Naphthalene Balls | 1 Kg | 200 Gram X 5 Packs",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07VXHXFJ2?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T05:09:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520808.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07VXHXFJ2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07VXHXFJ2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "429 Reg: 699 Softovac SF Sugar Free Isabgol Psyllium Husk Powder, 450 g",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CVN4DNWY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CVN4DNWY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. Loottt fasttt💥💥💥 Loot : Stainless Steel Clothes Drying Rope 10 Meter with Hooks – Only ₹195🤯 ✨Strong Steel Clothesline for Everyday Use ✨Rust-Resistant Design for Long-Term Convenience ✨Suitable for Balcony, Travel, C",
-      "price": 195,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HM7LSKZ3?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T11:10:51Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519727.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HM7LSKZ3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HM7LSKZ3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
