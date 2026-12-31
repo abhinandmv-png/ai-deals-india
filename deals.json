@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T14:39:41Z",
+  "updated_at": "2026-12-31T14:39:51Z",
   "deals": [
+    {
+      "title": "Grab FAST 💥️ 183 Reg: 499 Novel Baby Wet Wipes 80 Wipes x Pack of 3 (240 Wipes) | Aloe Vera, Chamomile, Vitamin E Enriched | pH Balanced, Alcohol, Hypoallergenic & Paraben-Free | Soft Gentle Baby Wipes with Lid",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09GP9N5RX?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T14:39:50Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520918.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09GP9N5RX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09GP9N5RX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 165 Society Tea Society Leaf Tea 250g Jar",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07FNVB8WF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07FNVB8WF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loottt fasttt💥💥💥 Loot : Premium Afghani Anjeer (1kg) – Only ₹398🤯 ✨Premium Quality Afghani Anjeer ✨1kg Pack of Dried Figs ✨Perfect for Daily Snacking & Gifting Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
-      "price": 398,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HW31149Q?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T04:56:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519848.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HW31149Q.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HW31149Q.01.LZZZZZZZ.jpg"
       ]
     }
   ]
