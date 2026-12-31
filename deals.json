@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T18:21:30Z",
+  "updated_at": "2026-12-31T18:22:35Z",
   "deals": [
+    {
+      "title": "Spotzero By Milton SZ Clean Up Pedal Bin, 12 Litres @195.",
+      "price": 195,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B091X2YRGL?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T18:22:34Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B091X2YRGL.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B091X2YRGL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B091X2YRGL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Bumtum Baby Stroller for 6-36 Months - with Adjustable Backrest 2,999₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FMDKQMCS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FMDKQMCS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot : Premium Chia Seeds (1kg) – Only ₹299🤯 ✨Premium Quality Chia Seeds ✨Rich in Fiber & Plant-Based Nutrition ✨Perfect for Smoothies, Drinks & Daily Use Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CHANGES",
-      "price": 299,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HG52YFFX?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T15:11:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519923.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HG52YFFX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HG52YFFX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
