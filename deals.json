@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T14:55:09Z",
+  "updated_at": "2026-12-31T14:55:16Z",
   "deals": [
+    {
+      "title": ". Bajaj Instant 5L Water Heater 🔥 3,599₹",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C86D8D9V?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T14:55:16Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520926.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C86D8D9V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C86D8D9V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 229 reg: 400+ Presto! 2 Ply Facial Tissue Box | 600 Pulls | 200 Pulls X 3 Cartons | Soft And Highly Absorbent | 100% Natural Virgin Cellulose Fiber",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BMV1DGJN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BMV1DGJN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loottt fasttt💥💥💥 Loot : 5-in-1 Dissolvable Magic Laundry Pods (15 Pack) – Only ₹99🤯 ✨15 Packs Designed for Up to 60 Washes ✨Suitable for Top & Front Load Machines ✨Tough Stain Fighter with Floral Aroma Buy Now👇🏻 🛒 BUY FA",
-      "price": 99,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HVC762X2?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T06:41:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519859.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HVC762X2.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HVC762X2.01.LZZZZZZZ.jpg"
       ]
     }
   ]
