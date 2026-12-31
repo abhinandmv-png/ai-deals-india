@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T09:54:57Z",
+  "updated_at": "2026-12-31T10:54:25Z",
   "deals": [
+    {
+      "title": "99",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FQ5L2F67?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T10:54:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FQ5L2F67.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FQ5L2F67.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FQ5L2F67.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Sony DualSense Wireless Controller Ice Blue @4390",
       "price": 4390,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08JCDPDGM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08JCDPDGM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Lee Cooper Multifunction Blue Square Dial Men's Watch 4,978₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DJM5KZFS?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T16:40:56Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519782.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DJM5KZFS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DJM5KZFS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
