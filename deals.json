@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T03:09:35Z",
+  "updated_at": "2026-12-31T03:24:20Z",
   "deals": [
+    {
+      "title": "Grab 🔥 384 **Sunny Herbals Aloevera Calendula Cream | Helps with Dry Skin | Reduces Hyperpigmentation | Fades Melasma | Soothes Skin Issues | Deeply Hydrates | With Aloe Vera & Calendula| Natural Nourishment, 500 gm**",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B093H9DVT6?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T03:24:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520788.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B093H9DVT6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B093H9DVT6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 421 Reg 699 **Scott® 3 ply Toilet Paper Tissue Roll, 12 Rolls, 160 Pulls/Roll (Total 1,920 Sheets) (21226)**",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FDKKFJ58.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FDKKFJ58.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Dove Body Wash, 1L At Rs.284 Regular Rs.495",
-      "price": 284,
-      "original_price": 495,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BHTNWSZF?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T07:25:58Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519695.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BHTNWSZF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BHTNWSZF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
