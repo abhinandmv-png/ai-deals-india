@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T07:10:27Z",
+  "updated_at": "2026-12-31T07:24:23Z",
   "deals": [
+    {
+      "title": "Apply 7000 Coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07HH5JPW2?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T07:24:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520844.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07HH5JPW2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07HH5JPW2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 80% Off On CULT Sports Clothing & Accessories. Men : Women : Upto 80% Off On Bewakoof Clothing. Men : Women : Upto 73% Off On Puma Backpack 9.5 Inch 24 CM 1100 GM Food Grade Pure Iron Tawa at 399",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HVPPC79C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HVPPC79C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. GRAB : FYV Fleece Thermal Leggings At 209 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D99Z6QBS?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T14:40:55Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519760.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D99Z6QBS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D99Z6QBS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
