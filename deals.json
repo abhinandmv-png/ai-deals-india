@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T02:55:01Z",
+  "updated_at": "2026-12-31T03:09:35Z",
   "deals": [
+    {
+      "title": "Grab 🔥 421 Reg 699 **Scott® 3 ply Toilet Paper Tissue Roll, 12 Rolls, 160 Pulls/Roll (Total 1,920 Sheets) (21226)**",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00VY567Q6?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T03:09:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520787.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00VY567Q6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00VY567Q6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Pigeon Electric Kettle 1.5 L, 1300 Watt @449",
       "price": 449,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BHTNWSZF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BHTNWSZF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ",195",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BXWQ5BZY?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T07:25:48Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519694.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BXWQ5BZY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BXWQ5BZY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
