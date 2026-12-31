@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T06:22:23Z",
+  "updated_at": "2026-12-31T06:40:03Z",
   "deals": [
+    {
+      "title": "Upto 90% Off - Sangria Kurta Sets For Women @229",
+      "price": 229,
+      "original_price": 2290,
+      "category": "Fashion",
+      "badge": "90% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B551V4TJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T06:40:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520829.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B551V4TJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B551V4TJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "70% OFF : Dunlop Graphite Cv 3.0 Tennis Racquet @ 4867",
       "price": 4867,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C8NG5CYJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C8NG5CYJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Amazon basics Memory Foam Car Neck Rest for Vehicle Seat 629₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CQ2DNJ8N?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T13:56:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CQ2DNJ8N.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CQ2DNJ8N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CQ2DNJ8N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
