@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T06:54:44Z",
+  "updated_at": "2026-12-31T07:09:27Z",
   "deals": [
+    {
+      "title": "1199",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HHQ1V3B8?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T07:09:26Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520839.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HHQ1V3B8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HHQ1V3B8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Laptop Stand at Rs.199 Apply Coupon",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GSGLGF46.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GSGLGF46.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Odonil Air Freshener Room Spray - 440 ml Combo (Pack of 2, 220ml each) @ Rs.173",
-      "price": 173,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B3XPJTFG?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T14:21:01Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0B3XPJTFG.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B3XPJTFG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B3XPJTFG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
