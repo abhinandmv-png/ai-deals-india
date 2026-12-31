@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T14:39:31Z",
+  "updated_at": "2026-12-31T14:39:41Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 165 Society Tea Society Leaf Tea 250g Jar",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B017ICN8KQ?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T14:39:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520917.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B017ICN8KQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B017ICN8KQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Swiggy LOOTT 💥 199₹ Search :KFC KFC Mad Duo Meal Selected Pincodes Grab 💥️ 711 Mirada Cute Pink Bunny Soft Toy for Girls/Kids | Huggable Rabbit with Long Ears | Soft Stuffed Plush Animal, Cute Soft Toys, Baby Toys, Stu",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HW31149Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HW31149Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Carlington Analog Watches for Women at Rs.799.",
-      "price": 799,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09LQQN516?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T04:11:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519843.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09LQQN516.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09LQQN516.01.LZZZZZZZ.jpg"
       ]
     }
   ]
