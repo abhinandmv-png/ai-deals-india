@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T04:54:49Z",
+  "updated_at": "2026-12-31T04:54:57Z",
   "deals": [
+    {
+      "title": "2399 Stuffcool Click Plus 10000mAh Made in India Magnetic Wireless Powerbank Perfect for iPhone 12/13/14 Series, with Fast Wired Charging Charges iPhone 50% in 30 mins (Grey)",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CG668622?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T04:54:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520806.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CG668622.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CG668622.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 159 Sunny Herbals Arnica Shampoo | Reduces Hair Fall | Strengthens Hair from Roots | Soothes Itchy Scalp | Controls Dandruff | Adds Natural Shine | Made with Arnica & Catharis | For All Hair Types, 250 ml",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08L46ZKKZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08L46ZKKZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Samsung 45W Type-C Super-Fast Charger with Cable @599.",
-      "price": 599,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GNJ2CB8N?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T10:50:51Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B0GNJ2CB8N.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GNJ2CB8N.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GNJ2CB8N.01.LZZZZZZZ.jpg"
       ]
     }
   ]
