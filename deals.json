@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T04:54:57Z",
+  "updated_at": "2026-12-31T04:55:07Z",
   "deals": [
+    {
+      "title": "429 Reg: 699 Softovac SF Sugar Free Isabgol Psyllium Husk Powder, 450 g",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C7812HL8?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T04:55:07Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520807.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C7812HL8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C7812HL8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "2399 Stuffcool Click Plus 10000mAh Made in India Magnetic Wireless Powerbank Perfect for iPhone 12/13/14 Series, with Fast Wired Charging Charges iPhone 50% in 30 mins (Grey)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HM7LSKZ3.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HM7LSKZ3.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Preethi MiniBlend Blender, 2 Jars, 25000 RPM, Lump- Free Purees & Smoothies 2,086₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08L46ZKKZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T10:55:53Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519726.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08L46ZKKZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08L46ZKKZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
