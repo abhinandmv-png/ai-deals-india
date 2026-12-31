@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T01:24:18Z",
+  "updated_at": "2026-12-31T01:24:25Z",
   "deals": [
+    {
+      "title": "Red Tape Men's T-Shirt at Rs.379.",
+      "price": 379,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B5QR3T6S?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T01:24:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520768.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B5QR3T6S.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B5QR3T6S.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "ROWLANS Fashionable Mens Beach Slippers at Rs.468.",
       "price": 468,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09HC85ZPS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09HC85ZPS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "BEYBEE Front Open Full Sleeves Sleepsuit,Set of 3 at Rs.294",
-      "price": 294,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BNVNGXL3?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T01:55:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519653.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BNVNGXL3.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BNVNGXL3.01.LZZZZZZZ.jpg"
       ]
     }
   ]
