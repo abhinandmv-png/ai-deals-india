@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T00:39:37Z",
+  "updated_at": "2026-12-31T00:54:20Z",
   "deals": [
+    {
+      "title": "Car Cleaning Kit at Rs.449",
+      "price": 449,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D5D29R1B?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T00:54:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520764.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D5D29R1B.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D5D29R1B.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 164 Reg: 210 Quaker Oats - 1 kg",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FZC754KV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FZC754KV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "282",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GHFG5BFQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-25T18:59:59Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GHFG5BFQ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GHFG5BFQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GHFG5BFQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
