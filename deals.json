@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T12:07:47Z",
+  "updated_at": "2026-12-31T12:09:26Z",
   "deals": [
+    {
+      "title": ". Bajaj Plastic GX 8 750 DLX 750W Mixer 3299",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07RHSQ1N2?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T12:09:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07RHSQ1N2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07RHSQ1N2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07RHSQ1N2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Milton Water Jug 1900 ml @119.",
       "price": 119,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B086374DS9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B086374DS9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Apply 30% Off Coupon",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "30% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HCNWVKCD?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T18:41:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HCNWVKCD.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HCNWVKCD.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HCNWVKCD.01.LZZZZZZZ.jpg"
       ]
     }
   ]
