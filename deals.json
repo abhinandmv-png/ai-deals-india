@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T09:09:34Z",
+  "updated_at": "2026-12-31T09:39:24Z",
   "deals": [
+    {
+      "title": "Loot @1",
+      "price": 1,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H75Y1WD5?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T09:39:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0H75Y1WD5.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H75Y1WD5.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H75Y1WD5.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 365 Skillofun Wooden Alphabet ABCD Learning Tray, Develops Problem-Solving Skills, Fine Motor, Spatial Awareness, Hand-Eye Coordination, Durable, Safe, Premium Wood, Non-Toxic Paints",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01LEMUGFG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01LEMUGFG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥️ 291 + 2% Coupon 💥️ Gecko Digital tds Meter for water testing | PPM Tester for Drinking Water, RO, Aquarium, Hydroponics | Water Hardness Level Checker | Total Dissolved Solids meter",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H3DXQ527?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T16:25:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519778.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H3DXQ527.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H3DXQ527.01.LZZZZZZZ.jpg"
       ]
     }
   ]
