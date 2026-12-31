@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T13:24:36Z",
+  "updated_at": "2026-12-31T13:39:25Z",
   "deals": [
+    {
+      "title": ". Prestige 500W Nexus Mixer Grinder 2485",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FQ5BF4VY?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T13:39:25Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0FQ5BF4VY.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FQ5BF4VY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FQ5BF4VY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "171",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C2YJ4W12.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C2YJ4W12.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "[ Apply 2% Coupon] Lifelong Men's Raincoat Set at Rs.570.",
-      "price": 570,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GKNLNJJS?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T02:11:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519827.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GKNLNJJS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GKNLNJJS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
