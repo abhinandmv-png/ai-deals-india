@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T07:09:27Z",
+  "updated_at": "2026-12-31T07:10:27Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 80% Off On CULT Sports Clothing & Accessories. Men : Women : Upto 80% Off On Bewakoof Clothing. Men : Women : Upto 73% Off On Puma Backpack 9.5 Inch 24 CM 1100 GM Food Grade Pure Iron Tawa at 399",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "80% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CNK388BJ?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T07:10:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520842.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CNK388BJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CNK388BJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "1199",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D99Z6QBS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D99Z6QBS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ".. 86% Off : Dish Drying Mat (40x30 cm) At 99 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "86% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GSGLGF46?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T14:25:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519758.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GSGLGF46.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GSGLGF46.01.LZZZZZZZ.jpg"
       ]
     }
   ]
