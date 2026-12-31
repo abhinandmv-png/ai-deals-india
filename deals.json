@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T00:54:20Z",
+  "updated_at": "2026-12-31T01:09:18Z",
   "deals": [
+    {
+      "title": "PHILIPS Space Glow 1ft LED Linear Cabinet Light,pack of 4 at Rs.794.",
+      "price": 794,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CPYKVXZ4?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T01:09:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520765.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CPYKVXZ4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CPYKVXZ4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Car Cleaning Kit at Rs.449",
       "price": 449,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B06XRBZLTH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B06XRBZLTH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Frendo Metal Die-Cast SUV Toy Car at Rs.132.",
-      "price": 132,
-      "original_price": null,
-      "category": "Toys",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FZC754KV?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T01:40:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0FZC754KV.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FZC754KV.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FZC754KV.01.LZZZZZZZ.jpg"
       ]
     }
   ]
