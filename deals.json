@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T13:39:25Z",
+  "updated_at": "2026-12-31T13:54:29Z",
   "deals": [
+    {
+      "title": ". Crompton Wave Star 400MM Table Fan 2035",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HDZ6SZ9H?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T13:54:29Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520903.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HDZ6SZ9H.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HDZ6SZ9H.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Prestige 500W Nexus Mixer Grinder 2485",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DF7T58TK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DF7T58TK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Amazon Basics Bluetooth-Enabled Extendable Selfie Stick/Tripod with Wireless Remote, at Rs.202.",
-      "price": 202,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C2YJ4W12?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T02:11:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519828.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C2YJ4W12.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C2YJ4W12.01.LZZZZZZZ.jpg"
       ]
     }
   ]
