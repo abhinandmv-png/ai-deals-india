@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T05:26:09Z",
+  "updated_at": "2026-12-31T05:26:20Z",
   "deals": [
+    {
+      "title": "Flipkart Loot : Upto 85% Off On Branded Shoe (Limited Stock). Master Link : Puma : Adidas : Reebok : Campus : Redtape : Ducati : Crocs : Grab 💥️ 681 + 3% Expanding Cookware Organizer Space Saving Storage For Pan Lids Bak",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "85% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DJBTXYNS?tag=premiumde066c-21",
+      "posted_at": "2026-12-31T05:26:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520816.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DJBTXYNS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DJBTXYNS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Solimo Stainless Steel Bottles Set of 3, 1L Each @459.",
       "price": 459,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DZHF6N9Q.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DZHF6N9Q.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 2,002₹ Safari Cabin Astra Neo 8 Wheels 56cm Size Carry-on Trolley Bag",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B097G723NR?tag=premiumde066c-21",
-      "posted_at": "2026-12-26T12:27:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519741.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B097G723NR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B097G723NR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
