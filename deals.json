@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T16:06:14Z",
+  "updated_at": "2027-01-01T16:50:39Z",
   "deals": [
+    {
+      "title": ". Larah by BOROSIL 140ml Opalware Coffee & Tea 12 Pcs Set of 6 400₹",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C89GJJ65?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T16:50:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0C89GJJ65.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C89GJJ65.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C89GJJ65.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 3979 Reg: 5999 Pureit P15 15 Litre Vertical Storage Water Geyser | 5 Star BEE Rated Heater 2kW Heating Element | Glass-Lined Tank | Built for Hard Water & High-Rise Buildings | Warranty: 5 Yr Tank, 2 Yr Comprehens",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BLCM1BQD.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BLCM1BQD.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Wonderchef Platinum Digital Air Fryer Kitchen 4.5L 1350W Rapid 10 Pre-Set 4,199",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H3TRVG26?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T11:26:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H3TRVG26.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H3TRVG26.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H3TRVG26.01.LZZZZZZZ.jpg"
       ]
     }
   ]
