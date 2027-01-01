@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T06:28:03Z",
+  "updated_at": "2027-01-01T06:28:13Z",
   "deals": [
+    {
+      "title": "amazon basics Dual Monitor Stand - Height-Adjustable Arm Mount at 1200/",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B076B3Q8JR?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T06:28:13Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521043.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B076B3Q8JR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B076B3Q8JR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 199 reg: 399 VSK Professionals12% Glycolic Acid Cream Gel for Brightning, Anti-Pigmentation & Melasma Acne, Pimples & Dark Spots | Unclogs Pores, Smooth Skin Care With PDRN SPF50 Sunscreen Combo | 4 Tubes 20g eac",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GCNK81FR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GCNK81FR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "🔥🔥 Lenovo IdeaPad Slim 3 Smartchoice 13th Gen Intel Core i7-13620H 15.3 inch (38.8cm) WUXGA IPS Laptop @78,240",
-      "price": 78240,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H94K2RSC?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T04:56:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520021.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H94K2RSC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H94K2RSC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
