@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T05:42:52Z",
+  "updated_at": "2027-01-01T06:12:22Z",
   "deals": [
+    {
+      "title": "Fire-Boltt Fire-Lens F1 AI Camera Smart Glasses 8MP ₹5,999",
+      "price": 5999,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FWRRML32?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T06:12:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521031.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FWRRML32.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FWRRML32.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "TVS XPOD Aerodynamic Helmet @2,078.",
       "price": 2078,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C7MKCY5Y.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C7MKCY5Y.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Larah by Borosil 28 Pcs Opalware Dinner Set @1393.",
-      "price": 1393,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C7ML15TK?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T03:06:30Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0C7ML15TK.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C7ML15TK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C7ML15TK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
