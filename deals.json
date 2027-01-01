@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T08:35:36Z",
+  "updated_at": "2027-01-01T08:50:33Z",
   "deals": [
+    {
+      "title": "Havells Monza Pro 15L Storage Water Heater(Geyser) for ₹5,915 (Effectively) Apply 10% off Coupon + Collect Cashback Rewards",
+      "price": 5915,
+      "original_price": 6572,
+      "category": "Home",
+      "badge": "10% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FBLW9WD7?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T08:50:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521064.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FBLW9WD7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FBLW9WD7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Beco 2L Liquid Detergent at ₹229",
       "price": 229,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G4SFQGVF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G4SFQGVF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@10,999🔥🔥",
-      "price": 10999,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BBW22L41?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T06:26:28Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520042.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BBW22L41.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BBW22L41.01.LZZZZZZZ.jpg"
       ]
     }
   ]
