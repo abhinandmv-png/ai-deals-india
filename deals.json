@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T06:57:22Z",
+  "updated_at": "2027-01-01T07:22:52Z",
   "deals": [
+    {
+      "title": "73% Off : Zebronics Haa5020, 2.0, HDMI Cable at 399",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "73% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08WRFHBW2?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T07:22:51Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B08WRFHBW2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08WRFHBW2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08WRFHBW2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "GRAB : Halonix Jasper Glow 1200W Halogen Room Heater @1,999.",
       "price": 1999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CVTRQCM2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CVTRQCM2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Upto 90% Off Caprese Women Handbags @399",
-      "price": 399,
-      "original_price": 3990,
-      "category": "Fashion",
-      "badge": "90% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GWD7BMN7?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T05:56:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520034.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GWD7BMN7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GWD7BMN7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
