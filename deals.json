@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T08:19:47Z",
+  "updated_at": "2027-01-01T08:35:36Z",
   "deals": [
+    {
+      "title": "Beco 2L Liquid Detergent at ₹229",
+      "price": 229,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CH9SJVBP?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T08:35:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521063.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CH9SJVBP.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CH9SJVBP.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 82% Off On SUGAR POP Beauty Products. Wipro Northwest Nowa 6A Bell Push (Pack Of 10) @289.",
       "price": 289,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BBW22L41.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BBW22L41.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Mouse ₹89",
-      "price": 89,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CQTJLC78?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T06:12:15Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0CQTJLC78.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CQTJLC78.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CQTJLC78.01.LZZZZZZZ.jpg"
       ]
     }
   ]
