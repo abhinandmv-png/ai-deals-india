@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T03:42:20Z",
+  "updated_at": "2027-01-01T03:42:32Z",
   "deals": [
+    {
+      "title": "CG Electric Kettle 1.5L 1350W - with Dry Boil Protection — ₹383",
+      "price": 383,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GSQH6CSB?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T03:42:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521007.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GSQH6CSB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GSQH6CSB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "HRX Madrid Cabin Size Suitcase - with 8 Spinner Wheels — ₹1,399 Other colour costs more 🔥",
       "price": 1399,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HN52T31P.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HN52T31P.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 663 Prestige 1.5L PKOSS Stainless Steel Electric Kettle",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01MQZ7J8K?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T18:26:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519954.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01MQZ7J8K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01MQZ7J8K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
