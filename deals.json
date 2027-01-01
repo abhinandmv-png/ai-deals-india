@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T18:20:41Z",
+  "updated_at": "2027-01-01T18:50:39Z",
   "deals": [
+    {
+      "title": "Myntra Loot : Upto 85% Off On Cahoot Men’s Clothing. . Cabin Luggages 🔥 782₹ Apply Code : SAVE2TRAVEL . SignoraWare Stainless Steel Lunch Box With Steel Tumbler & Bag 486₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "85% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07TJB4D61?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T18:50:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07TJB4D61.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07TJB4D61.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07TJB4D61.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Canon PIXMA MegaTank G3010 All in One (Print Scan Copy) WiFi Inktank Colour Printer 13699",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DBZZ9VNJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DBZZ9VNJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "216:",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CPT5YCGR?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T13:06:38Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B0CPT5YCGR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CPT5YCGR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CPT5YCGR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
