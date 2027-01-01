@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T10:51:21Z",
+  "updated_at": "2027-01-01T11:35:36Z",
   "deals": [
+    {
+      "title": ". Skybags Network with (Rc) Rain Cover Grey 799₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09ZV9SLBJ?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T11:35:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521094.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09ZV9SLBJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09ZV9SLBJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "29",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B283T5L6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B283T5L6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@668",
-      "price": 668,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D31QS9RH?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T07:26:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520067.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D31QS9RH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D31QS9RH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
