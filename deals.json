@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T16:05:52Z",
+  "updated_at": "2027-01-01T16:06:05Z",
   "deals": [
+    {
+      "title": "Grab 🔥 999",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H4267PNT?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T16:06:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521152.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H4267PNT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H4267PNT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". LOOOOT 🔥 560 Reg: 1900+ Samsung 45W Official charger",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D2J11584.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D2J11584.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 💥💥💥 1,999₹ VIP Bastion Cabin Polycarbonate Hard Case 8-Wheel Trolley Bag, Sky Blue",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HCC2CHYH?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T11:11:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520130.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HCC2CHYH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HCC2CHYH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
