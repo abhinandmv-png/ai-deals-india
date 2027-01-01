@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T17:20:46Z",
+  "updated_at": "2027-01-01T17:35:38Z",
   "deals": [
+    {
+      "title": ". PharmEasy Memory Foam Back Support 349",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09VLKX4TB?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T17:35:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09VLKX4TB.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09VLKX4TB.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09VLKX4TB.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥💥💥 1,088₹ Puma Men's Cricket HighRun Cricket Shoe",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DVSW75R5.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DVSW75R5.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". RR Signature FLAREX Halogen Room Heater 1200 Watt 1,949₹",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DMT7WBXZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T12:11:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DMT7WBXZ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DMT7WBXZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DMT7WBXZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
