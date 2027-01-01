@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T03:42:32Z",
+  "updated_at": "2027-01-01T03:52:50Z",
   "deals": [
+    {
+      "title": "boAt Stone 350 Plus Bluetooth Speaker at ₹799",
+      "price": 799,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H367SSG2?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T03:52:49Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0H367SSG2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H367SSG2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H367SSG2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "CG Electric Kettle 1.5L 1350W - with Dry Boil Protection — ₹383",
       "price": 383,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DZCWLP31.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DZCWLP31.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 279 + 5% coupon 🔥 Floor Wiper with Long Handle, 50 cm Wide Silicone Floor Squeegee with 180 Degree Rotating Head, Adjustable 110 cm Handle for Bathroom and Home Cleaning, Floor Squeegee Wiper",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HN52T31P?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T18:26:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519955.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HN52T31P.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HN52T31P.01.LZZZZZZZ.jpg"
       ]
     }
   ]
