@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T08:50:45Z",
+  "updated_at": "2027-01-01T09:05:34Z",
   "deals": [
+    {
+      "title": "6819 Mumbai Available CG Beluga 115L Desert Air Cooler for Home",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GKH4HQBY?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T09:05:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521067.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GKH4HQBY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GKH4HQBY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "boAt Type-C to Type-C 65W Fast Charging Cable ₹179/- 👉🏻",
       "price": 179,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HFNZ23NQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HFNZ23NQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab @6999 Apply 1k off coupon",
-      "price": 6999,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CHMMVHQL?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T06:41:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520047.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CHMMVHQL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CHMMVHQL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
