@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T12:05:55Z",
+  "updated_at": "2027-01-01T12:07:55Z",
   "deals": [
+    {
+      "title": "Vector X Football Shin Guards at 151.",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CM6PRJ68?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T12:07:55Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0CM6PRJ68.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CM6PRJ68.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CM6PRJ68.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 550 Vilvah Goat Milk Body Wash | Gentle Hydrating Body Cleanser for Deep Cleansing & Skin Nourishment | Repairs Skin Barrier & Soothes Irritation | With Goat Milk, White Lily Oil & Coconut Oil | For All Skin Types",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HDPSPQ43.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HDPSPQ43.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "179 Vooki Eco-Friendly Floor & Surface Cleaner Liquid, Non-Toxic Cleaner for Floors, Hard Surfaces, Tiles, Marble, and Tough Stain Remover, Home and Commercial Use - 500ml (Pack of 1)",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BWJFB6RN?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T08:11:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520080.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BWJFB6RN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BWJFB6RN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
