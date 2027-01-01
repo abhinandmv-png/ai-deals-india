@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T12:05:45Z",
+  "updated_at": "2027-01-01T12:05:55Z",
   "deals": [
+    {
+      "title": "Grab 🔥 550 Vilvah Goat Milk Body Wash | Gentle Hydrating Body Cleanser for Deep Cleansing & Skin Nourishment | Repairs Skin Barrier & Soothes Irritation | With Goat Milk, White Lily Oil & Coconut Oil | For All Skin Types",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09TL118WM?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T12:05:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521101.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09TL118WM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09TL118WM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab Fast 🔥 311 Reg: 499 Dr. Vaidya's Apple Cider Vinegar Juice with Garcinia, Turmeric & Honey",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BWJFB6RN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BWJFB6RN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "309 Moha Herbal Hair Serum with Hibiscus, Flaxseed & Water Lily for Dry and Healthy Hair | Enhance Shine, Softness, & Smoothness, Reduces Hair Fall & Soothes Scalp | Clinically Proven Lightweight Formula, Non-Sticky Dail",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07QDPK9LH?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T07:56:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520079.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07QDPK9LH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07QDPK9LH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
