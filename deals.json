@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T13:04:51Z",
+  "updated_at": "2027-01-01T13:04:58Z",
   "deals": [
+    {
+      "title": "54% Off : Park Avenue Luxury Grooming Combo @356.",
+      "price": 356,
+      "original_price": 774,
+      "category": "Shopping",
+      "badge": "54% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00G23S4YS?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T13:04:58Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B00G23S4YS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00G23S4YS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00G23S4YS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "255",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FGXJQ9KF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FGXJQ9KF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "2999 InstaCuppa Portable Blender for Smoothies & Juices,Mixer Juicer that Crushes Ice,Electric Shaker USB Rechargeable Battery with 4000 mAh 230 Watts Motor,500 ML Juice Maker,Black",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B3G5XZN5?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T09:11:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520096.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B3G5XZN5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B3G5XZN5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
