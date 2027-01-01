@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T16:05:39Z",
+  "updated_at": "2027-01-01T16:05:52Z",
   "deals": [
+    {
+      "title": ". LOOOOT 🔥 560 Reg: 1900+ Samsung 45W Official charger",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DSFTRX77?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T16:05:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521150.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DSFTRX77.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DSFTRX77.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". LOTTO Women's Xwift Knit Running Shoes 1560",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HCC2CHYH.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HCC2CHYH.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". amazon basics 10000mAh 20W Fast Charging Power Bank 850₹",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DG2WDRCM?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T10:57:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520129.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DG2WDRCM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DG2WDRCM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
