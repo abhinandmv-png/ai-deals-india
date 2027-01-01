@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T15:35:58Z",
+  "updated_at": "2027-01-01T15:50:38Z",
   "deals": [
+    {
+      "title": "Grab. 💥 1274 RAMA Spirit 7 Inch Ceramic Water Filter Candle with Activated Carbon, Pack of 2 | Replacement Candles for Gravity Water Filters | Non-Electric",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B01B9SP2L8?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T15:50:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521145.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B01B9SP2L8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B01B9SP2L8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "6549 + 10% Coupon 💥 RAMA Gravity Water Filter for Home | 17 Litre Total, 8L Storage | 304 Stainless Steel Non-Electric Water Purifier | 2 Spirit 7-inch Ceramic Candles | Steel Tap | 10-Year Body Warranty",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C5J93ZHQ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C5J93ZHQ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 💥💥💥 2499 Reg: 3299 JBL Quantum 100M2 Wired Gaming Headphones, Supports Windows sonic spatial audio",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D6NKHNRP?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T10:41:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520124.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D6NKHNRP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D6NKHNRP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
