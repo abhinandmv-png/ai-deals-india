@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T00:36:34Z",
+  "updated_at": "2027-01-01T00:51:35Z",
   "deals": [
+    {
+      "title": "Philips 18 Watt Round Slim Surface Ceiling Light ,pack of 2 at Rs.1178.",
+      "price": 1178,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DV9RCZMW?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T00:51:35Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520990.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DV9RCZMW.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DV9RCZMW.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Uber gift card at 10% off Apply 10% off coupon",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GGYYG1VL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GGYYG1VL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab FAST 🔥 Pack of 2 at 198",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DNWG6KXJ?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T16:26:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519942.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DNWG6KXJ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DNWG6KXJ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
