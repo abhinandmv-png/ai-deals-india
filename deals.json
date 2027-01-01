@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-31T20:22:43Z",
+  "updated_at": "2027-01-01T00:36:34Z",
   "deals": [
+    {
+      "title": "Uber gift card at 10% off Apply 10% off coupon",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "10% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HMHJYN2J?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T00:36:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HMHJYN2J.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HMHJYN2J.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HMHJYN2J.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Huggies Baby Diaper, (L) Size, Pack of 144 @740. **Apply 36% Off Coupon **:",
       "price": 740,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DNWG6KXJ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DNWG6KXJ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 307 Reg: 599 Herbal Essences Moroccan Argan oil Shampoo for Frizz Free, Soft Hair. With Argan Oil for Hair. Paraben Free , 400 ml",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07PB4G6RG?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T16:11:52Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519941.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07PB4G6RG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07PB4G6RG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
