@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T04:37:49Z",
+  "updated_at": "2027-01-01T04:37:57Z",
   "deals": [
+    {
+      "title": "126 :",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H5R5M6P2?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T04:37:56Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0H5R5M6P2.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H5R5M6P2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H5R5M6P2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "167",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FKTTV7S4.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FKTTV7S4.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥️ 175 24 Mantra Organic Unbleached Jaggery Powder 1 Kg | Healthy Sugar Substitute, Unrefined & Unadulterated | Certified Organic & Chemical Free",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09F9BDMXZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T19:42:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519975.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09F9BDMXZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09F9BDMXZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
