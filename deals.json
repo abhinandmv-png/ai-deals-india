@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T03:57:24Z",
+  "updated_at": "2027-01-01T04:12:23Z",
   "deals": [
+    {
+      "title": "Mrp error🔥 Amazon Basics 18W LED Bulb | B22 Base Pack of 2 at 166",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D8WGFTXH?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T04:12:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521013.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D8WGFTXH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D8WGFTXH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Orient Electric Orbis Rechargeable Personal Fan, 1800mAh — ₹732.",
       "price": 732,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B000FCES6K.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B000FCES6K.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 169 Maharishi Ayurveda Ayurdent Classic Toothpaste|Unique Saliva Balancing Formula|For Toothache,Bleeding Gums,Sensitivity,Cavities,Plaque & Bad breath|Non Foaming,SLS & Fluoride Free|Pack of 1",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09XV6HMR7?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T18:41:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519958.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09XV6HMR7.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09XV6HMR7.01.LZZZZZZZ.jpg"
       ]
     }
   ]
