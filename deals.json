@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T15:20:38Z",
+  "updated_at": "2027-01-01T15:20:49Z",
   "deals": [
+    {
+      "title": "275",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FV8LB7JS?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T15:20:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521140.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FV8LB7JS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FV8LB7JS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "FAAAAASSSTTTT 🔥 Puma Unisex Adult Flair Running Shoe 1,709",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09C856GHV.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09C856GHV.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Nayasa 2 Compartment Lunch Box 73₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GW2WQBKT?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T10:26:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520118.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GW2WQBKT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GW2WQBKT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
