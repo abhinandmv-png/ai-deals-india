@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T09:35:35Z",
+  "updated_at": "2027-01-01T09:50:38Z",
   "deals": [
+    {
+      "title": "Treo By Milton Set Of 6 Tumbler @237.",
+      "price": 237,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F6YK12CG?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T09:50:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521072.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F6YK12CG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F6YK12CG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab faaaast 🔥 Safari Omega 30 Litres Formal Backpack @679. Other colours costs more 🔥",
       "price": 679,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FDFRGWN8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FDFRGWN8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Ant Esports KM1400 Pro Backlit Membrane Gaming Keyboard @599",
-      "price": 599,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BY2YM76S?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T06:41:57Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520050.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BY2YM76S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BY2YM76S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
