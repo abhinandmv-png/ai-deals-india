@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T04:12:23Z",
+  "updated_at": "2027-01-01T04:12:34Z",
   "deals": [
+    {
+      "title": "Grab faaaast 🔥 @2499 Other colour costs more 🔥",
+      "price": 2499,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D1CP5RMV?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T04:12:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521014.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D1CP5RMV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D1CP5RMV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Mrp error🔥 Amazon Basics 18W LED Bulb | B22 Base Pack of 2 at 166",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D314FYDY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D314FYDY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 🔥 199 Command Bath Hooks (Pack Of 2)",
-      "price": null,
-      "original_price": null,
-      "category": "Sports",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B000FCES6K?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T18:56:18Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519959.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B000FCES6K.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B000FCES6K.01.LZZZZZZZ.jpg"
       ]
     }
   ]
