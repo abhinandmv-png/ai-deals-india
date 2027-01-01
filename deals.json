@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T14:50:37Z",
+  "updated_at": "2027-01-01T15:05:39Z",
   "deals": [
+    {
+      "title": "🔥🔥 569₹ Havells Glace Plus 1000 Watts Dry Iron Press| 2X Non Stick Greblon Coating from Germany",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08WX6S5KF?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T15:05:39Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521137.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08WX6S5KF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08WX6S5KF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "FAAASSTT 💥 534₹ SPARX Mens Sm 735 Running Shoe",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08LDCNR97.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08LDCNR97.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "nexlev Steam Cleaner for Home @4099",
-      "price": 4099,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CDPP45BM?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T09:57:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520113.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CDPP45BM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CDPP45BM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
