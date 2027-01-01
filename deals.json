@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T12:21:19Z",
+  "updated_at": "2027-01-01T12:21:28Z",
   "deals": [
+    {
+      "title": ". adidas Men's Racard M Running Shoe 2000",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08TM5CZR3?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T12:21:27Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521105.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08TM5CZR3.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08TM5CZR3.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "334 Farmherbs 100% Herbal Baby Kajal for Newborn – Olive Wax & Organic Marigold",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FCXYN4T2.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FCXYN4T2.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "OnePlus CE2 Lite case at 299",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C86G2ZGS?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T08:41:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520091.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C86G2ZGS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C86G2ZGS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
