@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T09:05:34Z",
+  "updated_at": "2027-01-01T09:22:53Z",
   "deals": [
+    {
+      "title": "2L Desi Cow Ghee @ ₹1231 Apply ₹468 Off Coupon",
+      "price": 1231,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HRP3G8NY?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T09:22:52Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0HRP3G8NY.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HRP3G8NY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HRP3G8NY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "6819 Mumbai Available CG Beluga 115L Desert Air Cooler for Home",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DGV465ZW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DGV465ZW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "520",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HFNZ23NQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T06:41:36Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520048.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HFNZ23NQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HFNZ23NQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
