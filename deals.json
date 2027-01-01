@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T14:36:12Z",
+  "updated_at": "2027-01-01T14:50:37Z",
   "deals": [
+    {
+      "title": "FAAASSTT 💥 534₹ SPARX Mens Sm 735 Running Shoe",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BGQ55RXQ?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T14:50:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521133.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BGQ55RXQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BGQ55RXQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@285₹",
       "price": 285,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CDPP45BM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CDPP45BM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "SOULWIT Cooling Earpads for Bose 700(NC700) Headphones - Black @1500",
-      "price": 1500,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BWN4DKGS?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T09:56:43Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520111.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BWN4DKGS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BWN4DKGS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
