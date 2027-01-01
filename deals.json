@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T15:05:39Z",
+  "updated_at": "2027-01-01T15:20:38Z",
   "deals": [
+    {
+      "title": "FAAAAASSSTTTT 🔥 Puma Unisex Adult Flair Running Shoe 1,709",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08TRFD8TV?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T15:20:38Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521139.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08TRFD8TV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08TRFD8TV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 569₹ Havells Glace Plus 1000 Watts Dry Iron Press| 2X Non Stick Greblon Coating from Germany",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GW2WQBKT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GW2WQBKT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". MILTON Pro cook Induction Cookware 783₹",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08LDCNR97?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T10:26:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08LDCNR97.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08LDCNR97.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08LDCNR97.01.LZZZZZZZ.jpg"
       ]
     }
   ]
