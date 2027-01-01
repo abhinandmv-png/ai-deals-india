@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T06:27:53Z",
+  "updated_at": "2027-01-01T06:28:03Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 199 reg: 399 VSK Professionals12% Glycolic Acid Cream Gel for Brightning, Anti-Pigmentation & Melasma Acne, Pimples & Dark Spots | Unclogs Pores, Smooth Skin Care With PDRN SPF50 Sunscreen Combo | 4 Tubes 20g eac",
+      "price": null,
+      "original_price": null,
+      "category": "Beauty",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GVYTHS94?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T06:28:03Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521042.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GVYTHS94.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GVYTHS94.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 🔥 84 Reg: 150",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H94K2RSC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H94K2RSC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab faaaast 🔥🔥 @672 Other colours costs more 🔥",
-      "price": 672,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FYXT81KL?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T04:27:02Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520020.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FYXT81KL.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FYXT81KL.01.LZZZZZZZ.jpg"
       ]
     }
   ]
