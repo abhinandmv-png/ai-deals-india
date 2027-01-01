@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T09:22:53Z",
+  "updated_at": "2027-01-01T09:35:35Z",
   "deals": [
+    {
+      "title": "Grab faaaast 🔥 Safari Omega 30 Litres Formal Backpack @679. Other colours costs more 🔥",
+      "price": 679,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B097G5HWNY?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T09:35:34Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521069.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B097G5HWNY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B097G5HWNY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "2L Desi Cow Ghee @ ₹1231 Apply ₹468 Off Coupon",
       "price": 1231,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BY2YM76S.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BY2YM76S.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Noise Airwave Max 5 Wireless Over-Ear Headphones with Adaptive Hybrid ANC (up to 50dB), HFA Tech, 80H Playtime, Dual Pairing(Carbon Black)",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DGV465ZW?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T06:41:46Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520049.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DGV465ZW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DGV465ZW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
