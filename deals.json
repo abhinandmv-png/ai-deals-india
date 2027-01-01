@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T05:42:22Z",
+  "updated_at": "2027-01-01T05:42:31Z",
   "deals": [
+    {
+      "title": "Amazon Deal",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0B572XBNS?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T05:42:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521028.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0B572XBNS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0B572XBNS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Prestige Fry Pan at ₹955",
       "price": 955,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07GD36QFF.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07GD36QFF.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Portronics Conch Gamma in-Ear Wired Earphone, at Rs.299.",
-      "price": 299,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07ZH7X1P1?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T02:12:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520005.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07ZH7X1P1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07ZH7X1P1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
