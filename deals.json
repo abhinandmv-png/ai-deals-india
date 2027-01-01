@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T15:35:36Z",
+  "updated_at": "2027-01-01T15:35:48Z",
   "deals": [
+    {
+      "title": "799 HEELIUM Bamboo Bath Towel | Lightweight & Quick Drying | Ultra Absorbent Towel | 140 x 70 cm - 400 GSM | Pack of 1 - Grey",
+      "price": null,
+      "original_price": null,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B08VF35G1Q?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T15:35:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521142.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B08VF35G1Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B08VF35G1Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Giordano Analog Watch for Men 2,985",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F28YCYZX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F28YCYZX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "498 Kennel Kitchen Lamb Chunks in Gravy, 80g (Pack of 12) | Wet Dog Food for Adult & Puppy",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07TZSK3Z5?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T10:27:07Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520122.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07TZSK3Z5.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07TZSK3Z5.01.LZZZZZZZ.jpg"
       ]
     }
   ]
