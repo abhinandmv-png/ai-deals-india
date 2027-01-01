@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T05:12:33Z",
+  "updated_at": "2027-01-01T05:12:44Z",
   "deals": [
+    {
+      "title": "Grab FAST 🔥 boAt Rockerz Bold : ₹629 Coupon: JM10 Location Specific* Amazon Price: ₹899 Grab🔥🔥 Leader TORFIN 26T City/Hybrid Cycle ₹5,299",
+      "price": 899,
+      "original_price": 899,
+      "category": "Sports",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09LS6K1B6?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T05:12:43Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521023.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09LS6K1B6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09LS6K1B6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Apple 2026 MacBook Neo 13″ Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage, 1080p FaceTime HD Camera; Indigo ₹63900 Card offer ₹7000",
       "price": 63900,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HNKKPMM9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HNKKPMM9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Red Tape Solid Oxford Shirt for Men at Rs.643. Apply 2% coupon.",
-      "price": 643,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CY5J6F2Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T02:11:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520001.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CY5J6F2Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CY5J6F2Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
