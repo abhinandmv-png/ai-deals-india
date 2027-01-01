@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T02:21:38Z",
+  "updated_at": "2027-01-01T02:21:47Z",
   "deals": [
+    {
+      "title": "Grab🔥 LONGWAY Kiger P2 1200 mm/48 inch Ultra High Speed Ceiling Fan Pack of 2 @2399 Reg : 2,699+",
+      "price": 2399,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09Y3KCNY8?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T02:21:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520997.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09Y3KCNY8.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09Y3KCNY8.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab🔥🔥 2199₹ Reg : 2,500+",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HN1VNMQC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HN1VNMQC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "72% Off : HEMSHAIL Door Bottom Seal (2 Pcs) At 69 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "72% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GTHX1M39?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T16:41:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519945.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GTHX1M39.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GTHX1M39.01.LZZZZZZZ.jpg"
       ]
     }
   ]
