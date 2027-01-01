@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T09:50:49Z",
+  "updated_at": "2027-01-01T10:34:48Z",
   "deals": [
+    {
+      "title": "Dr. Fixit Plaster Master Advanced Liquid Waterproofing @899.",
+      "price": 899,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F6D6DHVF?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T10:34:47Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0F6D6DHVF.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F6D6DHVF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F6D6DHVF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@2115",
       "price": 2115,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HMRF3PF9.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HMRF3PF9.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "67% Off : Layer’r Shot Body Spray 120ml Pack Of 2 @164.",
-      "price": 164,
-      "original_price": 497,
-      "category": "Shopping",
-      "badge": "67% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C788J246?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T07:12:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0C788J246.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C788J246.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C788J246.01.LZZZZZZZ.jpg"
       ]
     }
   ]
