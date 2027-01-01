@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T07:57:24Z",
+  "updated_at": "2027-01-01T08:19:47Z",
   "deals": [
+    {
+      "title": "Upto 82% Off On SUGAR POP Beauty Products. Wipro Northwest Nowa 6A Bell Push (Pack Of 10) @289.",
+      "price": 289,
+      "original_price": 1606,
+      "category": "Beauty",
+      "badge": "82% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BNNKJBTL?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T08:19:47Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0BNNKJBTL.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BNNKJBTL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BNNKJBTL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Bigbanana Plus Size Men's Round Neck Tshirt, 2XL — ₹209.",
       "price": 209,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CQTJLC78.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CQTJLC78.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab faaaast 🔥 @2770 Other colour costs more 🔥",
-      "price": 2770,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FCR6XR99?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T06:12:08Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520040.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FCR6XR99.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FCR6XR99.01.LZZZZZZZ.jpg"
       ]
     }
   ]
