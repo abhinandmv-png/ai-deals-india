@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T10:51:08Z",
+  "updated_at": "2027-01-01T10:51:15Z",
   "deals": [
+    {
+      "title": ". Puma Men's Softride Rift Speedsters Running Shoe 2399",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F6VCP82D?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T10:51:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0F6VCP82D.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F6VCP82D.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F6VCP82D.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". MILTON Stacko 360 Modular Containers Set of 10 579₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08L5XK3QG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08L5XK3QG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@1,22,190",
-      "price": 122190,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GXKS5HN6?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T07:26:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520064.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GXKS5HN6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GXKS5HN6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
