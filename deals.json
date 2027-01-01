@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T02:21:47Z",
+  "updated_at": "2027-01-01T02:51:38Z",
   "deals": [
+    {
+      "title": "Milton Inner Stainless Steel Casserole @195",
+      "price": 195,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09J14KSZX?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T02:51:37Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520998.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09J14KSZX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09J14KSZX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab🔥 LONGWAY Kiger P2 1200 mm/48 inch Ultra High Speed Ceiling Fan Pack of 2 @2399 Reg : 2,699+",
       "price": 2399,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09W281YYN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09W281YYN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "96% Off : VEPROIX Mini USB Night Light At 26 👉",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "96% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HN1VNMQC?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T16:41:41Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HN1VNMQC.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HN1VNMQC.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HN1VNMQC.01.LZZZZZZZ.jpg"
       ]
     }
   ]
