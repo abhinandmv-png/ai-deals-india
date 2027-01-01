@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T12:07:55Z",
+  "updated_at": "2027-01-01T12:21:09Z",
   "deals": [
+    {
+      "title": "Grab 🔥 2499 Vedic Ghee Premium A2 Gir Cow Desi Ghee | Traditional Bilona Churned from Cultured Curd | Grass-Fed Gir Cow Milk | Non-GMO & Lab Tested | 1Liter",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07C7LR59W?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T12:21:08Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521103.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07C7LR59W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07C7LR59W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Vector X Football Shin Guards at 151.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GF7WBZ6S.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GF7WBZ6S.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@519",
-      "price": 519,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HDPSPQ43?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T08:41:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520089.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HDPSPQ43.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HDPSPQ43.01.LZZZZZZZ.jpg"
       ]
     }
   ]
