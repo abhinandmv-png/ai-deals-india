@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T09:50:38Z",
+  "updated_at": "2027-01-01T09:50:49Z",
   "deals": [
+    {
+      "title": "@2115",
+      "price": 2115,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HL8WCDJM?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T09:50:48Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521073.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HL8WCDJM.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HL8WCDJM.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Treo By Milton Set Of 6 Tumbler @237.",
       "price": 237,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0C788J246.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0C788J246.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab faaaast 🔥 boAt Airdopes Prime 412, 4Mics AI-ENx Tech Other colours costs more 🔥",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FDFRGWN8?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T06:42:06Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520051.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FDFRGWN8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FDFRGWN8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
