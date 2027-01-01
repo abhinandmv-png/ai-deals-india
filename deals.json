@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T05:27:23Z",
+  "updated_at": "2027-01-01T05:42:22Z",
   "deals": [
+    {
+      "title": "Prestige Fry Pan at ₹955",
+      "price": 955,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0G5Y7CBXY?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T05:42:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521026.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0G5Y7CBXY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0G5Y7CBXY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Treo by Milton Dinner Set Of 33 @1300. 4 Colours :",
       "price": 1300,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07ZH7X1P1.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07ZH7X1P1.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "PHILIPS LED Cove Light for Ceiling at Rs.2186.",
-      "price": 2186,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C6KX75PW?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T02:12:00Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520004.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C6KX75PW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C6KX75PW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
