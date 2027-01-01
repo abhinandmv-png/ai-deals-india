@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T17:05:42Z",
+  "updated_at": "2027-01-01T17:05:51Z",
   "deals": [
+    {
+      "title": ". TN-2570XL Toner Cartridge with up to 3,000 Pages Yield 990₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HMR4CSPC?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T17:05:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521165.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HMR4CSPC.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HMR4CSPC.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "324 Grab 🔥 636 AMRUTAM Kuntal Care Hair Spa Mask | 200 ml | Ayurvedic Hair Spa Mask for Women & Men | Helps Manage Hair Fall, Support Hair Growth & Nourish Dry, Frizzy Hair | With Hibiscus, Amla, Bhringraj & Brahmi",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GVJRVPH6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GVJRVPH6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "111",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HBKBQ98D?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T11:56:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HBKBQ98D.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HBKBQ98D.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HBKBQ98D.01.LZZZZZZZ.jpg"
       ]
     }
   ]
