@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T11:37:54Z",
+  "updated_at": "2027-01-01T11:50:33Z",
   "deals": [
+    {
+      "title": "FAAASSTT 💥 630₹ MRP ERROR Jaquar Polycarbonate 12W LED Gem Trimless Round | Pack Of 10 Pack Of 1 Price: 299₹",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CYT8FYGS?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T11:50:33Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CYT8FYGS.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CYT8FYGS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CYT8FYGS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Dabur Honey 750g Refill Pouch @ Rs.178",
       "price": 178,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F6K61LHR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F6K61LHR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "@3883 Arctic Hunter Office Laptop Backpack 27L Heavy Duty Expandable Design 16-inch Shockproof Pocket 1680D Polyester Water-resistant USB/Type-C Port Padded Daypack for Business Travel",
-      "price": 3883,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B6FNB898?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T07:27:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520071.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B6FNB898.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B6FNB898.01.LZZZZZZZ.jpg"
       ]
     }
   ]
