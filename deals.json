@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T08:50:33Z",
+  "updated_at": "2027-01-01T08:50:45Z",
   "deals": [
+    {
+      "title": "boAt Type-C to Type-C 65W Fast Charging Cable ₹179/- 👉🏻",
+      "price": 179,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FMRLJ9LF?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T08:50:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521065.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FMRLJ9LF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FMRLJ9LF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Havells Monza Pro 15L Storage Water Heater(Geyser) for ₹5,915 (Effectively) Apply 10% off Coupon + Collect Cashback Rewards",
       "price": 5915,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CHMMVHQL.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CHMMVHQL.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Sony LinkBuds Clip Open-Ear Truly Wireless Earbuds, Comfortable & Secure Fit, Lightweight Clip-On Design, Touch Controls, Ambient Sound Awareness, Water Resistant, Up to 37 Hrs of Playback, Greige Deal Price ₹14989 Coupo",
-      "price": 14989,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G4SFQGVF?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T06:26:38Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520046.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G4SFQGVF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G4SFQGVF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
