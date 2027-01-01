@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T05:12:22Z",
+  "updated_at": "2027-01-01T05:12:33Z",
   "deals": [
+    {
+      "title": "Apple 2026 MacBook Neo 13″ Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage, 1080p FaceTime HD Camera; Indigo ₹63900 Card offer ₹7000",
+      "price": 63900,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GR64G4H6?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T05:12:32Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521022.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GR64G4H6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GR64G4H6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Reffair Caligo 500 Smart Ultrasonic Humidifier 4L ₹3,980",
       "price": 3980,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CY5J6F2Y.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CY5J6F2Y.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Portronics Toad II Bluetooth Mouse at Rs.539.",
-      "price": 539,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BSGWLT5Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T02:11:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520000.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BSGWLT5Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BSGWLT5Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
