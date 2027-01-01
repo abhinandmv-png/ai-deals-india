@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T03:27:24Z",
+  "updated_at": "2027-01-01T03:42:20Z",
   "deals": [
+    {
+      "title": "HRX Madrid Cabin Size Suitcase - with 8 Spinner Wheels — ₹1,399 Other colour costs more 🔥",
+      "price": 1399,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HLQ5GXNS?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T03:42:20Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521005.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HLQ5GXNS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HLQ5GXNS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Revlon ColorStay Full Cover Concealer ₹328 👉🏻",
       "price": 328,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01MQZ7J8K.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01MQZ7J8K.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab FAST 🔥 275 Reg: 499 STRAW&WEAVE Electric Coffee Frother with Double Whisk - C-Type Rechargeable Handheld Milk Frother & Whisker for Cold Coffee, Latte, Matcha | 3 Speed Foam Maker Machine with 1 Year Warranty (Black",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0F4YPSLR8?tag=premiumde066c-21",
-      "posted_at": "2026-12-27T18:11:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_519951.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0F4YPSLR8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0F4YPSLR8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
