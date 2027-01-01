@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T05:42:31Z",
+  "updated_at": "2027-01-01T05:42:42Z",
   "deals": [
+    {
+      "title": "764",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GZ7V6KW4?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T05:42:41Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521029.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GZ7V6KW4.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GZ7V6KW4.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Amazon Deal",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H2FNQ33N.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H2FNQ33N.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Borosil KLIP-N-STORE Square Containers @467.",
-      "price": 467,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07GD36QFF?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T02:36:16Z",
-      "source": "Looterhub",
-      "image": "https://m.media-amazon.com/images/P/B07GD36QFF.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07GD36QFF.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07GD36QFF.01.LZZZZZZZ.jpg"
       ]
     }
   ]
