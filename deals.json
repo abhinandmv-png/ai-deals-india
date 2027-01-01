@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T06:42:51Z",
+  "updated_at": "2027-01-01T06:57:22Z",
   "deals": [
+    {
+      "title": "GRAB : Halonix Jasper Glow 1200W Halogen Room Heater @1,999.",
+      "price": 1999,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HCLLMTSH?tag=premiumde066c-21",
+      "posted_at": "2027-01-01T06:57:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521050.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HCLLMTSH.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HCLLMTSH.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@469",
       "price": 469,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GWD7BMN7.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GWD7BMN7.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "₹5",
-      "price": 5,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HWDT525F?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T05:41:32Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520032.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HWDT525F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HWDT525F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
