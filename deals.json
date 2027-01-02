@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T11:29:14Z",
+  "updated_at": "2027-01-02T11:29:26Z",
   "deals": [
+    {
+      "title": "Grab fast 💥💥💥💥 50% Off - Pigeon Hair Dryer 1600 W At Rs.1,029 (Effective) Regular Rs.2,042 Apply 48% Off Coupon",
+      "price": 1029,
+      "original_price": 2058,
+      "category": "Shopping",
+      "badge": "50% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DHD18STF?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T11:29:23Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521334.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DHD18STF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DHD18STF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@399₹",
       "price": 399,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HNVWHZGM.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HNVWHZGM.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "117",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FZK9K5BN?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T04:36:27Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520287.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FZK9K5BN.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FZK9K5BN.01.LZZZZZZZ.jpg"
       ]
     }
   ]
