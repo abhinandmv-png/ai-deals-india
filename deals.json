@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T03:51:19Z",
+  "updated_at": "2027-01-02T04:05:52Z",
   "deals": [
+    {
+      "title": "ACTIVA Inferno 3L Instant Water Heater ₹1,999/",
+      "price": 1999,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GCJKHFDJ?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T04:05:51Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521220.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GCJKHFDJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GCJKHFDJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "JIO JioBharat V4 4G Keypad Phone ₹899/",
       "price": 899,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FG36KWCB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FG36KWCB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". LG 126 cms 50inches NU87 AI Series Nano 4K Ultra HD 39,999",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0GTZ8M66Y?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T14:41:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0GTZ8M66Y.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0GTZ8M66Y.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0GTZ8M66Y.01.LZZZZZZZ.jpg"
       ]
     }
   ]
