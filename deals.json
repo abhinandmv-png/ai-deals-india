@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:29:19Z",
+  "updated_at": "2027-01-02T17:29:29Z",
   "deals": [
+    {
+      "title": "@229₹",
+      "price": 229,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CZP4ZQ47?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T17:29:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521398.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CZP4ZQ47.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CZP4ZQ47.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@399₹",
       "price": 399,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D78PYXNT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D78PYXNT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". adidas Men's Base-Strike 2.0 M Running Shoe 2130",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H1D6XFDH?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T11:06:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H1D6XFDH.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H1D6XFDH.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H1D6XFDH.01.LZZZZZZZ.jpg"
       ]
     }
   ]
