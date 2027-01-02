@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:28:53Z",
+  "updated_at": "2027-01-02T06:43:58Z",
   "deals": [
+    {
+      "title": "Grab faaaast 🔥🔥 @6199 Sony WF-C710NSA Other colour costs more 🔥",
+      "price": 6199,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FCLPQG26?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T06:43:57Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521269.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FCLPQG26.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FCLPQG26.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "IFB 60 cm 1800 m³/hr BLDC Smart Chimney @13,990 Apply ₹500 Coupon + ₹2500 Off With Axis CC",
       "price": 13990,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B07XTK9DMX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B07XTK9DMX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥️ 307 Maharishi Ayurveda Lipomap for Heart Health and Cholesterol Care | Ayurvedic Medicine for Cholesterol Management| Highly Effective Herbs | Assists in managing daily stress | 40 Tablets Pack of 1",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B075B68RTG?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T16:06:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520214.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B075B68RTG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B075B68RTG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
