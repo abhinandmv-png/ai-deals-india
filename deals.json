@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T14:29:05Z",
+  "updated_at": "2027-01-02T14:44:07Z",
   "deals": [
+    {
+      "title": ".. Loot 1KG Anjeer at 289 :",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HY5TGN9V?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T14:44:06Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521367.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HY5TGN9V.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HY5TGN9V.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "975",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08SQD95G6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08SQD95G6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "499 Namhya Period Care Herbal Mint Tea – 100g (50 Cups) – Mint Tea Leaves, Shatavari, Ashoka, Lodhra, Saffron – Relieves Cramps, PMS, Balances Hormones – Natural, No Preservatives",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CF1Z5DFM?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T09:36:16Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520338.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CF1Z5DFM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CF1Z5DFM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
