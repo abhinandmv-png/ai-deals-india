@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T12:59:11Z",
+  "updated_at": "2027-01-02T13:14:03Z",
   "deals": [
+    {
+      "title": "100",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B07XMM1RVF?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T13:14:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B07XMM1RVF.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B07XMM1RVF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B07XMM1RVF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Grab 🔥 1,549₹ Puma Unisex-Adult Robust Running Shoes",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B097GLN6WB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B097GLN6WB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Loot 100 :",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HQHSFXZS?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T07:51:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520321.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HQHSFXZS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HQHSFXZS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
