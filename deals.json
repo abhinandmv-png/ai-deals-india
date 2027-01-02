@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T09:44:28Z",
+  "updated_at": "2027-01-02T10:14:09Z",
   "deals": [
+    {
+      "title": "Deal Price ₹999",
+      "price": 999,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DMVV6XG2?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T10:14:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521316.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DMVV6XG2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DMVV6XG2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Loottt fasttt💥💥💥 Loot : Premium Quality Afghani Anjeer Dried Figs (1kg) – Only ₹599🤯 ✨Premium Quality | Good For Health ✨Naturally Sweet & Fruity Snack ✨1kg Pack of Premium Dry Fruits Buy Now👇🏻 🛒 BUY FAST BEFORE PRICE CH",
       "price": 599,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DK7J1L36.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DK7J1L36.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Faaaast 🔥 Milton Neom Mixer Grinder, ISI Certified, Grindstone Blade Technology, 4 Jar, 550 W (21000 RPM) at 2962",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0G2YHFZYT?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T03:36:10Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520262.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0G2YHFZYT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0G2YHFZYT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
