@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T10:14:45Z",
+  "updated_at": "2027-01-02T10:59:01Z",
   "deals": [
+    {
+      "title": "Grab 💥 1169 . AGARO 4.5L Galaxy Digital Air Fryer 4,350₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CBBLBDRK?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T10:59:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521328.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CBBLBDRK.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CBBLBDRK.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "999 + 2% Coupon ActiFiber Sugar Control | Food for Special Dietary Use for Diabetes Management | Manage Blood Sugar Fluctuations Better | Clinically Proven | Plant Origin | Easy to Use (150Gms, 30 sachets)",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HP9DQ7ST.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HP9DQ7ST.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "800watts @980",
-      "price": 980,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DMT832TZ?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T03:51:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520270.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DMT832TZ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DMT832TZ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
