@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T10:59:01Z",
+  "updated_at": "2027-01-02T11:29:02Z",
   "deals": [
+    {
+      "title": "Samsung Original 65W Tri Port,Type-C & USB-A,Super Fast Charger (Cable not Included),Black,Tablet Deal Price ₹993",
+      "price": 993,
+      "original_price": 993,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BG4JX79W?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T11:29:01Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521332.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BG4JX79W.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BG4JX79W.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥 1169 . AGARO 4.5L Galaxy Digital Air Fryer 4,350₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B012AU6PWY.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B012AU6PWY.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "72% off🔥 25 Ltr Vertical Storage Water Geyser @3535 Apply 1320₹ Off Coupon :",
-      "price": 3535,
-      "original_price": 12625,
-      "category": "Home",
-      "badge": "72% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HP9DQ7ST?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T04:06:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520277.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HP9DQ7ST.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HP9DQ7ST.01.LZZZZZZZ.jpg"
       ]
     }
   ]
