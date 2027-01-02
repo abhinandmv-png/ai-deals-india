@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:44:35Z",
+  "updated_at": "2027-01-02T17:59:10Z",
   "deals": [
+    {
+      "title": "120",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B00791CTU2?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T17:59:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521407.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B00791CTU2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B00791CTU2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Puma Unisex-Adult Cliff Shoes 983",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HFRK119V.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HFRK119V.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". ASUS TUF Gaming A15, Gaming Laptop, AMD Ryzen 7 155, RTX 3050 GPU 90,899",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HLSSC9LG?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T13:21:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HLSSC9LG.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HLSSC9LG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HLSSC9LG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
