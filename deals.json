@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:05:03Z",
+  "updated_at": "2027-01-02T05:05:10Z",
   "deals": [
+    {
+      "title": "65% Off : Livon Keratin Shampoo @277",
+      "price": 277,
+      "original_price": 791,
+      "category": "Beauty",
+      "badge": "65% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FNN4954M?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T05:05:09Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0FNN4954M.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FNN4954M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FNN4954M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Stainless Steel 3 PCS Knife Set at 199",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F8QDZVB8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F8QDZVB8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "169",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HN7HB3RT?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T14:56:40Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HN7HB3RT.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HN7HB3RT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HN7HB3RT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
