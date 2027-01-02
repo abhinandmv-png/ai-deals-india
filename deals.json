@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T07:43:56Z",
+  "updated_at": "2027-01-02T07:58:56Z",
   "deals": [
+    {
+      "title": "Min.70% Off - Dollar Men's Jackets @3082",
+      "price": 3082,
+      "original_price": 10273,
+      "category": "Fashion",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0BZWSB63M?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T07:58:56Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521282.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0BZWSB63M.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0BZWSB63M.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Upto 89% Off On HRX Footwear. Men's : Women's : Shoes : Milton Hydrameal Combo Set 490ml @ 210/",
       "price": 210,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B56YG338.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B56YG338.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". SignoraWare Plastic Square Dinner Set of 23 Pcs 712₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00JJH0P1O?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T18:06:01Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B00JJH0P1O.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00JJH0P1O.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00JJH0P1O.01.LZZZZZZZ.jpg"
       ]
     }
   ]
