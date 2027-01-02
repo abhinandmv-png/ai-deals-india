@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:29:37Z",
+  "updated_at": "2027-01-02T17:29:47Z",
   "deals": [
+    {
+      "title": "Ambrane 20000mAh Powerbank with in-Build Type C Cable, 22.5W Fast Charging, USB & Type C Output, Power Delivery, Quick Charge for iPhone, Android Mobile & Tablets, Earbuds, (Stylo N20, Green) @1899₹",
+      "price": 1899,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DZHGWLBG?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T17:29:46Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521400.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DZHGWLBG.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DZHGWLBG.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@280₹",
       "price": 280,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HY2VKN7W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HY2VKN7W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "599 61",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H5KXMSMP?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T11:21:49Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H5KXMSMP.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H5KXMSMP.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H5KXMSMP.01.LZZZZZZZ.jpg"
       ]
     }
   ]
