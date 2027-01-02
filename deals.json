@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T14:59:03Z",
+  "updated_at": "2027-01-02T14:59:12Z",
   "deals": [
+    {
+      "title": "@141₹",
+      "price": 141,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B082LMWFB2?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T14:59:12Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521369.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B082LMWFB2.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B082LMWFB2.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Tata Classic Instant Coffee, 200g 260₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BY37ML1B.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BY37ML1B.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "549 + 5% Coupon HIVADO Thick & Full Anti Hair Fall Shampoo for Men | 250ml | Biotin & Coconut Oil Enriched | Strengthens Hair Roots | Helps Reduce Hair Breakage | Boosts Hair Volume & Density | Nourishing Daily Hair Clea",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0BQ71VL2F?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T09:36:35Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520340.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0BQ71VL2F.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0BQ71VL2F.01.LZZZZZZZ.jpg"
       ]
     }
   ]
