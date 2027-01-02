@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:44:03Z",
+  "updated_at": "2027-01-02T06:13:54Z",
   "deals": [
+    {
+      "title": "CADLEC Cruise_5 Multi-Function OTG for Kitchen @ 1199/",
+      "price": 1199,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FM7QJGLT?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T06:13:54Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521256.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FM7QJGLT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FM7QJGLT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Longway Ember PTC Wall Mount Room Heater For Hot & Cool Air| 1600 Watts | Digital Display | Remote Control & Touch Panel | 1–6 Hours Timer | Overheat Protection | 1 Year Warranty | White Deal Price ₹2199",
       "price": 2199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H2VWLWLW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H2VWLWLW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". atomberg Zenova BLDC Mixer Grinder 7399",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H1BXTS5T?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T15:51:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H1BXTS5T.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H1BXTS5T.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H1BXTS5T.01.LZZZZZZZ.jpg"
       ]
     }
   ]
