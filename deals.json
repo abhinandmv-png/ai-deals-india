@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T14:44:07Z",
+  "updated_at": "2027-01-02T14:59:03Z",
   "deals": [
+    {
+      "title": ". Tata Classic Instant Coffee, 200g 260₹",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09VGRNCJ7?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T14:59:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B09VGRNCJ7.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09VGRNCJ7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09VGRNCJ7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ".. Loot 1KG Anjeer at 289 :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0BQ71VL2F.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0BQ71VL2F.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "595 Lo Foods - Keto Flour 1 Kg, No SOYA, 1g Net Carb Per Roti, Extremely Low Carb Atta, Lab Tested Food Products for Keto Smart Diet",
-      "price": null,
-      "original_price": null,
-      "category": "Grocery",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08SQD95G6?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T09:36:26Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520339.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08SQD95G6.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08SQD95G6.01.LZZZZZZZ.jpg"
       ]
     }
   ]
