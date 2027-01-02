@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T15:59:37Z",
+  "updated_at": "2027-01-02T16:29:09Z",
   "deals": [
+    {
+      "title": "@1566₹",
+      "price": 1566,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0D9S9TV5Q?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T16:29:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521385.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0D9S9TV5Q.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0D9S9TV5Q.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@399₹",
       "price": 399,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0F8Q58VV8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0F8Q58VV8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥️ 873 Ariel Power Gel Liquid Detergent for Top Load & Semi Auto – 6kg",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0D6MY6FMR?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T09:52:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520353.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0D6MY6FMR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0D6MY6FMR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
