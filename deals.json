@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T01:06:51Z",
+  "updated_at": "2027-01-02T01:50:47Z",
   "deals": [
+    {
+      "title": "Grab @11,733",
+      "price": 11733,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HK8B7V5C?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T01:50:47Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521203.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HK8B7V5C.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HK8B7V5C.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Myntra : Flat 70% Off On Levi's Men's Clothing. Jeans from 809 : Trousers from 659 : Sweatshirts : Tshirts : Shirts : Trackpants : Co-Ords : Flat 77% Off On Wiki by Wildcraft Luggage.",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GT9XLGKC.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GT9XLGKC.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AJIO : Upto 75% Off On DNMX Clothing. Men : Jeans : Shirts : Sweaters : Sweatshirt : Jackets : More : Women : Sweaters : Top : Shirts : Jeans : More : .. Loottt fasttt💥💥💥 Loot : MarwarBites Phool Makhana (1kg) – Only ₹70",
-      "price": 700,
-      "original_price": 2800,
-      "category": "Fashion",
-      "badge": "75% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FJ8S3Y1B?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T13:41:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520166.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FJ8S3Y1B.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FJ8S3Y1B.01.LZZZZZZZ.jpg"
       ]
     }
   ]
