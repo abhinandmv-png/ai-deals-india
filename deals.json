@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T05:29:09Z",
+  "updated_at": "2027-01-02T05:29:19Z",
   "deals": [
+    {
+      "title": "Loot Deal : IFB 241L 10 in 1 Convertible, Double Door Refrigerator @22,740 • Apply ₹1500 Coupon • Apply ₹1500 Off Code at Checkout IFBREF1500 • ₹3750 Off With Axis CC",
+      "price": 22740,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GXJWFR48?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T05:29:19Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521243.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GXJWFR48.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GXJWFR48.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "LOOOT 🔥 54",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0G52LM86X.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0G52LM86X.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "125",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DWXBHNVQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T15:11:30Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0DWXBHNVQ.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DWXBHNVQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DWXBHNVQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
