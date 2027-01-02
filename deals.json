@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T11:29:38Z",
+  "updated_at": "2027-01-02T11:44:04Z",
   "deals": [
+    {
+      "title": "🔥🔥 313₹ Ambrane 20W Type C Mobile Charger Adapter, Fast Charging",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B09PRJZPPQ?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T11:44:04Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521339.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B09PRJZPPQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B09PRJZPPQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Samsung Original 60W Power Adapter (Black), GaN Fast Charging, USB Power Delivery 3.1, Universal Compatibility (Without Cable) Deal Price ₹800 Reg: 2500+",
       "price": 800,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HWYL9KP8.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HWYL9KP8.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab @1905 Apply coupon",
-      "price": 1905,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B7BFZ31S?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T05:06:13Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520289.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B7BFZ31S.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B7BFZ31S.01.LZZZZZZZ.jpg"
       ]
     }
   ]
