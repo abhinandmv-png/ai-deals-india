@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T15:59:27Z",
+  "updated_at": "2027-01-02T15:59:37Z",
   "deals": [
+    {
+      "title": "@399₹",
+      "price": 399,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GR14ZJQD?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T15:59:36Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521381.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GR14ZJQD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GR14ZJQD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@199₹",
       "price": 199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0D6MY6FMR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0D6MY6FMR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab FAST 💥️ 315 Novel Baby Wet Wipes 80 Wipes x Pack of 6 (480 Wipes) | Aloe Vera, Chamomile, Vitamin E Enriched | pH Balanced, Alcohol, Hypoallergenic & Paraben-Free | Soft Gentle Baby Wipes with Lid",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09GP8BLSM?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T09:52:33Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520352.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09GP8BLSM.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09GP8BLSM.01.LZZZZZZZ.jpg"
       ]
     }
   ]
