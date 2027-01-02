@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T07:59:05Z",
+  "updated_at": "2027-01-02T07:59:16Z",
   "deals": [
+    {
+      "title": "IFB 187L 5 Star Advanced Inverter Direct-Cool Single Door Refrigerator at 14640 Effective Apply Coupon 1000 + Get 3250 Discount Using Axis",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GW2JYSDR?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T07:59:15Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521285.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GW2JYSDR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GW2JYSDR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Min.70% Off - Dollar Men's Jackets Milton Cold PU Insulated Water Bottle 560 ml at 93",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FJW6PC7R.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FJW6PC7R.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "158",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08G5V76PT?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T19:36:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B08G5V76PT.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08G5V76PT.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08G5V76PT.01.LZZZZZZZ.jpg"
       ]
     }
   ]
