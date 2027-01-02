@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T12:08:15Z",
+  "updated_at": "2027-01-02T12:14:00Z",
   "deals": [
+    {
+      "title": ". Portronics Apollo Plus Duo 40W HD Bluetooth Party Speaker 2,599₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HPT6NV2T?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T12:14:00Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0HPT6NV2T.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HPT6NV2T.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HPT6NV2T.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lowest : LEDURE Room Heater with Fan Blower (2000W) @ Rs.1089 Regular Price 1300+",
       "price": 1089,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FLY6BKJT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FLY6BKJT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "2958",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09Q9BMP7L?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T05:51:45Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520300.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09Q9BMP7L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09Q9BMP7L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
