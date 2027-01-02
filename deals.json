@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T11:29:02Z",
+  "updated_at": "2027-01-02T11:29:14Z",
   "deals": [
+    {
+      "title": "@399₹",
+      "price": 399,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GSX7G6HT?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T11:29:11Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521333.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GSX7G6HT.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GSX7G6HT.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Samsung Original 65W Tri Port,Type-C & USB-A,Super Fast Charger (Cable not Included),Black,Tablet Deal Price ₹993",
       "price": 993,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FZK9K5BN.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FZK9K5BN.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Pack of 6 less than pack of 4",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B012AU6PWY?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T04:21:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520280.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B012AU6PWY.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B012AU6PWY.01.LZZZZZZZ.jpg"
       ]
     }
   ]
