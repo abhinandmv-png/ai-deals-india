@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:13:54Z",
+  "updated_at": "2027-01-02T06:14:31Z",
   "deals": [
+    {
+      "title": "Lenovo Chromebook Intel Celeron Dual Core N4500 - (4 GB/64 GB) @12,549 ₹678 off with Flipkart Axis Credit Card Lenovo IdeaCentre Ryzen 5 (8 GB DDR5/512 GB SSD) @68,826 ₹3623 off with Flipkart Axis Credit Card ZEBRONICS H",
+      "price": 12549,
+      "original_price": 3623,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HF451MDX?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T06:14:31Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521260.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HF451MDX.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HF451MDX.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "CADLEC Cruise_5 Multi-Function OTG for Kitchen @ 1199/",
       "price": 1199,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B09QYS6XXS.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B09QYS6XXS.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 🔥 1,339₹ Aristocrat Altitude 8-Wheel Cabin Size Hard Case Trolley Bag",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H2VWLWLW?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T15:51:14Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520211.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H2VWLWLW.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H2VWLWLW.01.LZZZZZZZ.jpg"
       ]
     }
   ]
