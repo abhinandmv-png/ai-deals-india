@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T07:14:01Z",
+  "updated_at": "2027-01-02T07:28:59Z",
   "deals": [
+    {
+      "title": "Upto 85% Off On Kamiliant By American Tourister Suitcases Loot 90% Off 499 :",
+      "price": null,
+      "original_price": null,
+      "category": "Travel",
+      "badge": "85% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HSK588VF?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T07:28:59Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521278.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HSK588VF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HSK588VF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 87% Off On Footloose Women Slipper @2849",
       "price": 2849,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B591M2JK.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B591M2JK.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "350 KLEENEX® Pop Up Paper Towels 1701 - Premium Hand Paper Towel Box- 120 Paper Towels",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B01M2W9NSU?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T16:36:04Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520217.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B01M2W9NSU.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B01M2W9NSU.01.LZZZZZZZ.jpg"
       ]
     }
   ]
