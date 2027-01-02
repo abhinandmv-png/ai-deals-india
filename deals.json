@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T11:44:04Z",
+  "updated_at": "2027-01-02T11:59:02Z",
   "deals": [
+    {
+      "title": ". Havells Glaze 1250W Steam Iron 1,149₹",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FG7JPPVY?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T11:59:02Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521340.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FG7JPPVY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FG7JPPVY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "🔥🔥 313₹ Ambrane 20W Type C Mobile Charger Adapter, Fast Charging",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HKZB24SP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HKZB24SP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab :",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HWYL9KP8?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T05:21:12Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520291.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HWYL9KP8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HWYL9KP8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
