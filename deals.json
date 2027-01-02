@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:29:57Z",
+  "updated_at": "2027-01-02T17:44:11Z",
   "deals": [
+    {
+      "title": "PROWL SPF 50 PA++++ Body Lotion with 5% Niacinamide for Men by Tiger Shroff @449₹",
+      "price": 449,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HBB1Q9X6?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T17:44:10Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521402.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HBB1Q9X6.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HBB1Q9X6.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@239₹",
       "price": 239,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H9YM9D23.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H9YM9D23.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 💥💥💥 1269 630 Coupon Solimo Premium Faux Leather Muddha Bean Bag Filled",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B08GS6JLGR?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T12:21:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520386.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B08GS6JLGR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B08GS6JLGR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
