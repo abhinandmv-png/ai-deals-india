@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T16:29:18Z",
+  "updated_at": "2027-01-02T16:29:29Z",
   "deals": [
+    {
+      "title": "@102₹",
+      "price": 102,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0C42SYGXJ?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T16:29:28Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521387.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0C42SYGXJ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0C42SYGXJ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Dylect® Ultra Clean Plus High Pressure Car Washer, 1800W @5699₹",
       "price": 5699,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FCN9XB4C.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FCN9XB4C.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AJIO: Upto 75% Off On Branded Clothing. Master Link : Men's : Shirts : Jeans : T-shirts : Jackets: Sweatshirts : Sweaters : Blazers : Women's : Kids : . Secret Temptation Body Spray Women 120ml 100₹",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "75% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B071ZQ2MZ1?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T10:37:54Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B071ZQ2MZ1.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B071ZQ2MZ1.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B071ZQ2MZ1.01.LZZZZZZZ.jpg"
       ]
     }
   ]
