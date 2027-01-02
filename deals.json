@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T15:59:09Z",
+  "updated_at": "2027-01-02T15:59:17Z",
   "deals": [
+    {
+      "title": "@616₹",
+      "price": 616,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GSV9XZWR?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T15:59:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521379.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GSV9XZWR.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GSV9XZWR.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "@239₹",
       "price": 239,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DFYY3FTG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DFYY3FTG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "LOOT 💥️ 99 Reg: 349 EITHEO Geometric Angle Blocks for Kids | 26 Pcs Montessori Sorting & Stacking Educational Toy | Colorful Shape Sorter Puzzle 1-3 Years | Learning Activity Toy for Boys & Girls",
-      "price": null,
-      "original_price": null,
-      "category": "Toys",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FQCHD1DX?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T09:52:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520350.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FQCHD1DX.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FQCHD1DX.01.LZZZZZZZ.jpg"
       ]
     }
   ]
