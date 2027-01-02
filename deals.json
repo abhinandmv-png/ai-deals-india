@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T09:05:06Z",
+  "updated_at": "2027-01-02T09:20:06Z",
   "deals": [
+    {
+      "title": "Crompton Heater 800 Watt @849.",
+      "price": 849,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HQ6TL4WQ?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T09:20:06Z",
+      "source": "Looterhub",
+      "image": "https://m.media-amazon.com/images/P/B0HQ6TL4WQ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HQ6TL4WQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HQ6TL4WQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "59% Off : Dabur Gulabari Shower Gel, 250ml @89",
       "price": 89,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FL7ZJDDB.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FL7ZJDDB.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "60",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B00N2FOXD0?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T01:21:48Z",
-      "source": "Premium Deals",
-      "image": "https://m.media-amazon.com/images/P/B00N2FOXD0.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B00N2FOXD0.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B00N2FOXD0.01.LZZZZZZZ.jpg"
       ]
     }
   ]
