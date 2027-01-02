@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T11:59:09Z",
+  "updated_at": "2027-01-02T11:59:15Z",
   "deals": [
+    {
+      "title": "LOOOTT 💥 1682 adidas Men's Ultrarun 5 Running Shoes, Blue, UK-9",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0DRD9ZGRL?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T11:59:15Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0DRD9ZGRL.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0DRD9ZGRL.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0DRD9ZGRL.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Loot : IFB 197L 5 Star Advanced Inverter Refrigerator 12,240 Apply 1000 Coupon Apply 1500 Off Code at Checkout ➡️ IFBREFDC1500 3250 Off With Axis CC",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0H3THB3MX.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0H3THB3MX.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "INALSA steam iron handheld for clothes @1989",
-      "price": 1989,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HSRFSSWQ?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T05:36:22Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520297.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HSRFSSWQ.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HSRFSSWQ.01.LZZZZZZZ.jpg"
       ]
     }
   ]
