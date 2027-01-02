@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T07:58:56Z",
+  "updated_at": "2027-01-02T07:59:05Z",
   "deals": [
+    {
+      "title": "Min.70% Off - Dollar Men's Jackets Milton Cold PU Insulated Water Bottle 560 ml at 93",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F6MW65NF?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T07:59:05Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521283.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F6MW65NF.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F6MW65NF.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Min.70% Off - Dollar Men's Jackets @3082",
       "price": 3082,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08G5V76PT.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08G5V76PT.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". BAJAJ DX 7 Light Weight 1000W Dry Iron 799₹ . Puma Cliff Sneakers Quarry-White 983",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B56YG338?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T18:36:39Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0B56YG338.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B56YG338.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B56YG338.01.LZZZZZZZ.jpg"
       ]
     }
   ]
