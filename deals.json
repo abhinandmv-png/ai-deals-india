@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T18:38:22Z",
+  "updated_at": "2027-01-02T18:45:40Z",
   "deals": [
+    {
+      "title": ". Puma Unisex Adult Palermo Vintage Sneaker 3,899₹",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CMD5ZPQ7?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T18:45:40Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0CMD5ZPQ7.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CMD5ZPQ7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CMD5ZPQ7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab : Rubber Bath Mat Combo (Pack of 3) @ Rs.198 Apply 40% Off Coupon :",
       "price": 198,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FD3M1Z5W.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FD3M1Z5W.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Zebronics MU240 Micro USB charging cable 69",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0C6XK6RX9?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T14:21:19Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0C6XK6RX9.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0C6XK6RX9.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0C6XK6RX9.01.LZZZZZZZ.jpg"
       ]
     }
   ]
