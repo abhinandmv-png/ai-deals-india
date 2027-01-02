@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:44:11Z",
+  "updated_at": "2027-01-02T17:44:25Z",
   "deals": [
+    {
+      "title": ". Havells 1000W Hair Dryer 🔥 599₹",
+      "price": null,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0H5L55GJY?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T17:44:24Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521403.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0H5L55GJY.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0H5L55GJY.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "PROWL SPF 50 PA++++ Body Lotion with 5% Niacinamide for Men by Tiger Shroff @449₹",
       "price": 449,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0GXYT9XMR.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0GXYT9XMR.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Grab 🔥 2,621₹ Polycab Wizzy Plus BLDC 1200mm Remote Ceiling Fan",
-      "price": null,
-      "original_price": null,
-      "category": "Home",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H9YM9D23?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T12:21:37Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520387.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H9YM9D23.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H9YM9D23.01.LZZZZZZZ.jpg"
       ]
     }
   ]
