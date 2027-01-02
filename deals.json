@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T18:29:07Z",
+  "updated_at": "2027-01-02T18:29:14Z",
   "deals": [
+    {
+      "title": ". Philips 36W 3-in-1 Colour Changing LED Batten 360₹",
+      "price": null,
+      "original_price": null,
+      "category": "Electronics",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GGGXTRZQ?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T18:29:14Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GGGXTRZQ.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GGGXTRZQ.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GGGXTRZQ.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Adidas Men's Streetahead M Casual Shoe 1,440₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B08HZTK4HW.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B08HZTK4HW.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Havells Vitonica 500W Juicer Mixer Grinder 2 Stainless Steel Jars 2,890₹",
-      "price": 2890,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0H7SJM7PR?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T13:52:24Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0H7SJM7PR.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0H7SJM7PR.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0H7SJM7PR.01.LZZZZZZZ.jpg"
       ]
     }
   ]
