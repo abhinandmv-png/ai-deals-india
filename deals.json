@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T06:14:31Z",
+  "updated_at": "2027-01-02T06:28:53Z",
   "deals": [
+    {
+      "title": "IFB 60 cm 1800 m³/hr BLDC Smart Chimney @13,990 Apply ₹500 Coupon + ₹2500 Off With Axis CC",
+      "price": 13990,
+      "original_price": 2500,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0HMLLCG96?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T06:28:53Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521262.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0HMLLCG96.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0HMLLCG96.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Lenovo Chromebook Intel Celeron Dual Core N4500 - (4 GB/64 GB) @12,549 ₹678 off with Flipkart Axis Credit Card Lenovo IdeaCentre Ryzen 5 (8 GB DDR5/512 GB SSD) @68,826 ₹3623 off with Flipkart Axis Credit Card ZEBRONICS H",
       "price": 12549,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B075B68RTG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B075B68RTG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab 💥️ 545 Vilvah Goat Milk Shampoo | with Ceramides for Dry & Frizzy Hair | Nourishing Natural Shampoo that Strengthens, Smoothens & Adds Shine | Sulphate-Free Hair Cleanser for Men & Women | 250ml",
-      "price": null,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B09QYS6XXS?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T16:06:03Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520212.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B09QYS6XXS.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B09QYS6XXS.01.LZZZZZZZ.jpg"
       ]
     }
   ]
