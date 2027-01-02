@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T15:38:19Z",
+  "updated_at": "2027-01-02T15:53:20Z",
   "deals": [
+    {
+      "title": "**Lowest** : Panasonic Monster Series Powerful 2000W Motor Mixer Grinder @ Rs.5975* Apply ₹250 Coupon + ₹663 Off With Axis CC",
+      "price": 5975,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0FTSMTD1L?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T15:53:20Z",
+      "source": "Premium Deals",
+      "image": "https://m.media-amazon.com/images/P/B0FTSMTD1L.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0FTSMTD1L.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0FTSMTD1L.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab : Prayer Mat @ Rs.85",
       "price": 85,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0HL4JXNPP.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0HL4JXNPP.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "333",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B07KX1W5Q8?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T09:51:47Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520347.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B07KX1W5Q8.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B07KX1W5Q8.01.LZZZZZZZ.jpg"
       ]
     }
   ]
