@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-01T19:20:38Z",
+  "updated_at": "2027-01-02T01:06:23Z",
   "deals": [
+    {
+      "title": "Myntra : Flat 70% Off On Levi's Men's Clothing. Jeans from 809 : Trousers from 659 : Sweatshirts : Tshirts : Shirts : Trackpants : Co-Ords : FDUCE SL40+ Podcast Microphone Kit, USB/XLR Dynamic Vocal Mic ₹5,599/",
+      "price": 5599,
+      "original_price": 18663,
+      "category": "Electronics",
+      "badge": "70% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CRYM5NLS?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T01:06:22Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521200.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CRYM5NLS.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CRYM5NLS.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": ". Dabur Handwash, 1.5 Ltr 106₹",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0CQCPH14P.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0CQCPH14P.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". PUMA Men's Levyrun Running Shoe 1,349",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0CTZQ2Y7L?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T13:26:31Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520160.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0CTZQ2Y7L.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0CTZQ2Y7L.01.LZZZZZZZ.jpg"
       ]
     }
   ]
