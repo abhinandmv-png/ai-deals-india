@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T07:28:59Z",
+  "updated_at": "2027-01-02T07:43:56Z",
   "deals": [
+    {
+      "title": "Myntra : Upto 89% Off On HRX Footwear. Men's : Women's : Shoes : Milton Hydrameal Combo Set 490ml @ 210/",
+      "price": 210,
+      "original_price": 1909,
+      "category": "Fashion",
+      "badge": "89% OFF",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GHXRFWK7?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T07:43:55Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521280.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GHXRFWK7.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GHXRFWK7.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Upto 85% Off On Kamiliant By American Tourister Suitcases Loot 90% Off 499 :",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B00JJH0P1O.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B00JJH0P1O.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Oral B Toothbrush (Pack of 4) 135₹",
-      "price": null,
-      "original_price": null,
-      "category": "Shopping",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0B591M2JK?tag=premiumde066c-21",
-      "posted_at": "2026-12-28T17:21:05Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0B591M2JK.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0B591M2JK.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0B591M2JK.01.LZZZZZZZ.jpg"
       ]
     }
   ]
