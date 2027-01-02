@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T10:14:09Z",
+  "updated_at": "2027-01-02T10:14:21Z",
   "deals": [
+    {
+      "title": "Grab 💥️ 349 Namhya Diabetes Care Tea | Blood Sugar Balance Support | 25 Tea Bags",
+      "price": null,
+      "original_price": null,
+      "category": "Fashion",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0CGHSWVPD?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T10:14:18Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521317.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0CGHSWVPD.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0CGHSWVPD.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Deal Price ₹999",
       "price": 999,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0B8QC4TXG.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0B8QC4TXG.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "Grab🔥🔥 Bata Women's Sandals Stylish, Comfortable Breathable Footwear at 601 Other sizes costs more 🔥",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0DK7J1L36?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T03:36:20Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520263.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0DK7J1L36.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0DK7J1L36.01.LZZZZZZZ.jpg"
       ]
     }
   ]
