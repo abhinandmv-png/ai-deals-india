@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T17:59:10Z",
+  "updated_at": "2027-01-02T17:59:17Z",
   "deals": [
+    {
+      "title": ". Orient Electric Harrier BLDC Stand Fan Remote 2,881₹",
+      "price": null,
+      "original_price": null,
+      "category": "Home",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0GS5DSXC1?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T17:59:17Z",
+      "source": "TechFactsDeals",
+      "image": "https://m.media-amazon.com/images/P/B0GS5DSXC1.01._SL500_.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0GS5DSXC1.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0GS5DSXC1.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "120",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B01LSDZ4R6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B01LSDZ4R6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "AJIO Loot : Upto 90% Off On Buda Jeans Co Clothing. Men : Women : . Havells Enviro Pro Grid-Tied Inverter 3.3 kW 23,580",
-      "price": null,
-      "original_price": null,
-      "category": "Fashion",
-      "badge": "90% OFF",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0HFRK119V?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T13:21:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://m.media-amazon.com/images/P/B0HFRK119V.01._SL500_.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0HFRK119V.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0HFRK119V.01.LZZZZZZZ.jpg"
       ]
     }
   ]
