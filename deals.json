@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T16:29:42Z",
+  "updated_at": "2027-01-02T16:59:10Z",
   "deals": [
+    {
+      "title": ". Benito PRESSIO Nutri Mixer Grinder 550 watt with 2 Jars 1,155₹",
+      "price": 1155,
+      "original_price": null,
+      "category": "Shopping",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B0F888469D?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T16:59:09Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521391.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B0F888469D.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B0F888469D.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Essential Plus Stainless Steel Stripe Hot Pot 1500ml, Double Wall Insulated Casserole for Serving Food, Food-Grade Steel, Easy to Clean, Multi-Purpose Serveware for Home, Kitchen and Dining Table Set @649₹(Apply 250₹ cou",
       "price": 649,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0FFT7DWB6.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0FFT7DWB6.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": ". Giordano Analog Quartz Men Watch 2780",
-      "price": null,
-      "original_price": null,
-      "category": "Electronics",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B0FFBGV9SG?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T10:51:29Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520367.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B0FFBGV9SG.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B0FFBGV9SG.01.LZZZZZZZ.jpg"
       ]
     }
   ]
