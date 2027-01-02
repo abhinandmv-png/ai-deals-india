@@ -1,6 +1,22 @@
 {
-  "updated_at": "2027-01-02T10:14:32Z",
+  "updated_at": "2027-01-02T10:14:45Z",
   "deals": [
+    {
+      "title": "999 + 2% Coupon ActiFiber Sugar Control | Food for Special Dietary Use for Diabetes Management | Manage Blood Sugar Fluctuations Better | Clinically Proven | Plant Origin | Easy to Use (150Gms, 30 sachets)",
+      "price": null,
+      "original_price": null,
+      "category": "Grocery",
+      "badge": "DEAL",
+      "note": "Check Amazon for the latest price, availability and delivery details.",
+      "url": "https://www.amazon.in/dp/B082SHYSCV?tag=premiumde066c-21",
+      "posted_at": "2027-01-02T10:14:42Z",
+      "source": "TechFactsDeals",
+      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_521321.jpg",
+      "image_fallbacks": [
+        "https://images-na.ssl-images-amazon.com/images/P/B082SHYSCV.01._SL500_.jpg",
+        "https://m.media-amazon.com/images/P/B082SHYSCV.01.LZZZZZZZ.jpg"
+      ]
+    },
     {
       "title": "Grab 💥️ 235 Reg: 349 Mother Sparsh Nourishing Baby Hair Oil | Soothe & Nourishes Delicate Baby Scalp | Suitable Hair Oil for Newborns | Paraben Free, Sulphate Free- 100ml",
       "price": null,
@@ -7983,22 +7999,6 @@
       "image_fallbacks": [
         "https://images-na.ssl-images-amazon.com/images/P/B0DMT832TZ.01._SL500_.jpg",
         "https://m.media-amazon.com/images/P/B0DMT832TZ.01.LZZZZZZZ.jpg"
-      ]
-    },
-    {
-      "title": "POND'S Youthful Miracle Hexyl Retinol Cream 50g @330",
-      "price": 330,
-      "original_price": null,
-      "category": "Beauty",
-      "badge": "DEAL",
-      "note": "Check Amazon for the latest price, availability and delivery details.",
-      "url": "https://www.amazon.in/dp/B077NDKG7D?tag=premiumde066c-21",
-      "posted_at": "2026-12-29T03:51:21Z",
-      "source": "TechFactsDeals",
-      "image": "https://raw.githubusercontent.com/abhinandmv-png/ai-deals-india/main/deal-images/-1001422047391_520268.jpg",
-      "image_fallbacks": [
-        "https://images-na.ssl-images-amazon.com/images/P/B077NDKG7D.01._SL500_.jpg",
-        "https://m.media-amazon.com/images/P/B077NDKG7D.01.LZZZZZZZ.jpg"
       ]
     }
   ]
